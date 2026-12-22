@@ -1,0 +1,115 @@
+/* Interface strings: Italian (main language) and English. Act titles are always shown as published by IVASS. */
+(function (root) {
+  "use strict";
+  const S = {
+    it: {
+      skip: "Vai al contenuto", app_name: "IVASS Normativa secondaria",
+      tagline: "Catalogo non ufficiale di regolamenti e provvedimenti IVASS", theme: "Tema", loading: "Caricamento del catalogo…",
+      nav_dashboard: "Cruscotto", nav_explorer: "Elenco", nav_monitor: "Novità", nav_about: "Informazioni",
+      notice_auto_label: "Classificazione automatica.",
+      notice_auto: "Gli argomenti sono assegnati da regole, non da IVASS, e possono essere errati. L'elenco comprende anche atti abrogati: fa fede il documento sul sito IVASS.",
+      foot_unofficial: "Strumento non ufficiale, non approvato da IVASS.",
+      no_data: "File dei dati non trovato: esegui la pipeline (python scripts/update.py --full).",
+      dash_title: "Normativa secondaria IVASS",
+      dash_lead: "Catalogo aggiornato al {date}; atto più recente del {latest}. Ogni atto rimanda alla sua pagina sul sito IVASS.",
+      kpi_total: "Atti nel catalogo", kpi_reg: "Regolamenti", kpi_reg_note: "{ivass} IVASS, {isvap} ISVAP",
+      kpi_provv: "Provvedimenti", kpi_provv_note: "{n} modificano regolamenti", kpi_review: "Da rivedere",
+      kpi_review_note: "classificazione incerta", kpi_latest: "Atto più recente", kpi_open: "Apri nell'elenco",
+      chart_topic: "Atti per argomento principale", chart_time_year: "Atti per anno",
+      chart_time_month: "Atti per mese, {year}", chart_time_year_month: "Atti per anno, solo {month}",
+      series_reg: "Regolamenti", series_provv: "Provvedimenti",
+      show_table: "Tabella", hide_table: "Grafico", col_category: "Argomento", col_count: "Atti", col_year: "Anno", col_month: "Mese",
+      f_year: "Anno", f_month: "Mese", f_all_years: "Tutti gli anni", f_all_months: "Tutti i mesi", clear: "Azzera",
+      dash_filter_note: "Anno e mese si riferiscono alla data dell'atto. I filtri valgono per numeri e grafici.",
+      dash_filter_empty: "Nessun atto in questo periodo.",
+      search_ph: "Cerca nei titoli, oppure un numero (38, 38/2018, provv 179)…",
+      sort_newest: "Più recenti", sort_oldest: "Meno recenti", sort_relevance: "Pertinenza", sort_number: "Numero",
+      results: "{n} atti", filters: "Filtri", f_kind: "Tipo di atto", f_authority: "Autorità", f_topic: "Argomento",
+      f_primary: "Solo argomento principale", f_other: "Altro", f_review: "Solo da rivedere", f_amending: "Solo atti che modificano regolamenti",
+      kind_regolamento: "Regolamento", kind_provvedimento: "Provvedimento",
+      kinds_regolamento: "Regolamenti", kinds_provvedimento: "Provvedimenti",
+      open_ivass: "Pagina sul sito IVASS", documents: "Documenti", doc_document: "Testo", doc_consolidated: "Testo consolidato",
+      doc_report: "Relazione", doc_annex: "Allegato", doc_consultation: "Consultazione", doc_translation: "Traduzione",
+      amends: "Modifica", amended_by: "Modificato da", cites: "Regolamenti citati nel titolo",
+      repealed_by: "Abrogato da (secondo il titolo)", repeals: "Abroga", badge_repealed: "abrogato",
+      f_hide_repealed: "Escludi gli atti indicati come abrogati", not_in_catalogue: "non nel catalogo", explanation: "Cosa modifica", gu: "Gazzetta Ufficiale",
+      gu_value: "n. {n} del {date}", last_updated: "Ultimo aggiornamento della pagina", topics: "Argomenti",
+      method: "Come è stato assegnato", m_keywords: "parole chiave nel titolo", m_inherited: "dal regolamento modificato",
+      m_override: "correzione manuale", m_inherited_cited: "dall'atto citato nel titolo", evidence: "evidenze", badge_review: "da rivedere", not_listed: "non più nell'elenco IVASS",
+      derived: "Dati derivati in automatico - non ufficiali", official: "Dati della pagina IVASS",
+      no_results: "Nessun atto corrisponde ai filtri.", prev: "← Precedenti", next: "Successivi →", page: "Pagina {p} di {n}",
+      mon_title: "Novità", mon_lead: "Atti comparsi negli aggiornamenti del catalogo, dal più recente.",
+      mon_run: "Aggiornamento del {date}", mon_new: "{n} nuovi atti", mon_none: "Nessun nuovo atto.",
+      mon_first: "Costruzione iniziale del catalogo ({n} atti).", mon_recent: "Atti più recenti nel catalogo",
+      about_title: "Informazioni", unknown_date: "data non indicata",
+    },
+    en: {
+      skip: "Skip to content", app_name: "IVASS secondary regulation",
+      tagline: "Unofficial catalogue of the IVASS regulations and provvedimenti", theme: "Theme", loading: "Loading the catalogue…",
+      nav_dashboard: "Dashboard", nav_explorer: "Catalogue", nav_monitor: "What's new", nav_about: "About",
+      notice_auto_label: "Automatic classification.",
+      notice_auto: "Topics are assigned by rules, not by IVASS, and may be wrong. The list also includes repealed acts: the document on the IVASS website prevails.",
+      foot_unofficial: "Unofficial tool, not endorsed by IVASS.",
+      no_data: "Data file not found: run the pipeline (python scripts/update.py --full).",
+      dash_title: "IVASS secondary regulation",
+      dash_lead: "Catalogue updated on {date}; latest act dated {latest}. Each act links to its page on the IVASS website. Titles are in Italian, as published.",
+      kpi_total: "Acts in the catalogue", kpi_reg: "Regulations", kpi_reg_note: "{ivass} IVASS, {isvap} ISVAP",
+      kpi_provv: "Provvedimenti", kpi_provv_note: "{n} amend regulations", kpi_review: "To be reviewed",
+      kpi_review_note: "uncertain classification", kpi_latest: "Latest act", kpi_open: "Open in the catalogue",
+      chart_topic: "Acts by primary topic", chart_time_year: "Acts by year",
+      chart_time_month: "Acts by month, {year}", chart_time_year_month: "Acts by year, {month} only",
+      series_reg: "Regulations", series_provv: "Provvedimenti",
+      show_table: "Table", hide_table: "Chart", col_category: "Topic", col_count: "Acts", col_year: "Year", col_month: "Month",
+      f_year: "Year", f_month: "Month", f_all_years: "All years", f_all_months: "Any month", clear: "Clear",
+      dash_filter_note: "Year and month refer to the date of the act. Filters apply to the figures and charts.",
+      dash_filter_empty: "No act in this period.",
+      search_ph: "Search the titles (Italian), or a number (38, 38/2018, provv 179)…",
+      sort_newest: "Newest", sort_oldest: "Oldest", sort_relevance: "Relevance", sort_number: "Number",
+      results: "{n} acts", filters: "Filters", f_kind: "Type of act", f_authority: "Authority", f_topic: "Topic",
+      f_primary: "Primary topic only", f_other: "Other", f_review: "To be reviewed only", f_amending: "Only acts amending regulations",
+      kind_regolamento: "Regulation", kind_provvedimento: "Provvedimento",
+      kinds_regolamento: "Regulations", kinds_provvedimento: "Provvedimenti",
+      open_ivass: "Page on the IVASS website", documents: "Documents", doc_document: "Text", doc_consolidated: "Consolidated text",
+      doc_report: "Explanatory report", doc_annex: "Annex", doc_consultation: "Consultation", doc_translation: "Translation",
+      amends: "Amends", amended_by: "Amended by", cites: "Regulations cited in the title",
+      repealed_by: "Repealed by (according to the title)", repeals: "Repeals", badge_repealed: "repealed",
+      f_hide_repealed: "Exclude acts stated as repealed", not_in_catalogue: "not in the catalogue", explanation: "What it amends", gu: "Official Journal (GU)",
+      gu_value: "No {n} of {date}", last_updated: "Page last updated", topics: "Topics",
+      method: "How it was assigned", m_keywords: "keywords in the title", m_inherited: "from the amended regulation",
+      m_override: "manual correction", m_inherited_cited: "from the act cited in the title", evidence: "evidence", badge_review: "to be reviewed", not_listed: "no longer in the IVASS list",
+      derived: "Derived automatically - not official", official: "Data from the IVASS page",
+      no_results: "No act matches the filters.", prev: "← Previous", next: "Next →", page: "Page {p} of {n}",
+      mon_title: "What's new", mon_lead: "Acts that appeared in the catalogue updates, newest first.",
+      mon_run: "Update of {date}", mon_new: "{n} new acts", mon_none: "No new acts.",
+      mon_first: "Initial build of the catalogue ({n} acts).", mon_recent: "Latest acts in the catalogue",
+      about_title: "About", unknown_date: "date not stated",
+    },
+  };
+  let lang = "it";
+  try { lang = localStorage.getItem("ivass_lang") || "it"; } catch (e) { lang = "it"; }
+  if (!S[lang]) lang = "it";
+
+  function t(key, params) {
+    let s = (S[lang] && S[lang][key]) || S.it[key] || key;
+    if (params) for (const [k, v] of Object.entries(params)) s = s.split("{" + k + "}").join(v);
+    return s;
+  }
+  function setLang(l) {
+    lang = S[l] ? l : "it";
+    try { localStorage.setItem("ivass_lang", lang); } catch (e) { /* ignore */ }
+    document.documentElement.lang = lang;
+  }
+  function getLang() { return lang; }
+  function fmtDate(iso) {
+    if (!iso) return t("unknown_date");
+    const [y, m, d] = iso.split("-");
+    return lang === "it" ? `${d}/${m}/${y}` : iso;
+  }
+  function monthName(m, short) {
+    return new Date(2000, m - 1, 1).toLocaleString(lang === "it" ? "it-IT" : "en-GB", { month: short ? "short" : "long" });
+  }
+  function fmtNum(n) { return Number(n).toLocaleString(lang === "it" ? "it-IT" : "en-GB"); }
+  function fmtPct(x) { return x == null ? "-" : (x * 100).toFixed(1).replace(".", lang === "it" ? "," : ".") + "%"; }
+
+  root.I18N = { t, setLang, getLang, fmtDate, fmtNum, fmtPct, monthName };
+})(window);

@@ -1,0 +1,189 @@
+{
+  "version": "0.1.0",
+  "note": "Ids shared with EIOPA QA Explorer (config/taxonomy.json there) where the topic is the same; national topics added for IVASS. Draft reviewed on 2026-12-22. Topic crisis_resolution added on 2026-12-22 after the first full build.",
+  "macro_topics": [
+    {
+      "id": "governance",
+      "label": "Governance",
+      "label_it": "Governance",
+      "shared_with_eiopa": true,
+      "description_it": "Sistema di governo societario, funzioni fondamentali, ORSA, esternalizzazione, remunerazioni"
+    },
+    {
+      "id": "investments",
+      "label": "Investments",
+      "label_it": "Investimenti",
+      "shared_with_eiopa": true,
+      "description_it": "Investimenti e attivi a copertura delle riserve tecniche"
+    },
+    {
+      "id": "own_funds",
+      "label": "Own Funds",
+      "label_it": "Fondi propri",
+      "shared_with_eiopa": true,
+      "description_it": "Fondi propri e loro ammissibilità"
+    },
+    {
+      "id": "technical_provisions",
+      "label": "Technical Provisions",
+      "label_it": "Riserve tecniche",
+      "shared_with_eiopa": true,
+      "description_it": "Riserve tecniche Solvency II"
+    },
+    {
+      "id": "scr",
+      "label": "SCR",
+      "label_it": "SCR",
+      "shared_with_eiopa": true,
+      "description_it": "Requisito patrimoniale di solvibilità, formula standard, modelli interni"
+    },
+    {
+      "id": "mcr",
+      "label": "MCR",
+      "label_it": "MCR",
+      "shared_with_eiopa": true,
+      "description_it": "Requisito patrimoniale minimo"
+    },
+    {
+      "id": "group_solvency",
+      "label": "Group Solvency",
+      "label_it": "Solvibilità di gruppo",
+      "shared_with_eiopa": true,
+      "description_it": "Gruppo assicurativo e vigilanza di gruppo"
+    },
+    {
+      "id": "financial_conglomerates",
+      "label": "Financial Conglomerates",
+      "label_it": "Conglomerati finanziari",
+      "shared_with_eiopa": true,
+      "description_it": "Vigilanza supplementare sui conglomerati finanziari"
+    },
+    {
+      "id": "reinsurance",
+      "label": "Reinsurance",
+      "label_it": "Riassicurazione",
+      "shared_with_eiopa": true,
+      "description_it": "Riassicurazione"
+    },
+    {
+      "id": "reporting",
+      "label": "Reporting",
+      "label_it": "Segnalazioni e raccolte dati",
+      "shared_with_eiopa": true,
+      "description_it": "Segnalazioni di vigilanza Solvency II e raccolte dati nazionali"
+    },
+    {
+      "id": "disclosure",
+      "label": "Disclosure",
+      "label_it": "Informativa al pubblico",
+      "shared_with_eiopa": true,
+      "description_it": "SFCR e informativa al mercato"
+    },
+    {
+      "id": "insurance_distribution",
+      "label": "Insurance Distribution",
+      "label_it": "Distribuzione assicurativa",
+      "shared_with_eiopa": true,
+      "description_it": "Intermediari, RUI, regole di comportamento, POG, requisiti professionali"
+    },
+    {
+      "id": "dora",
+      "label": "ICT and Operational Resilience (DORA)",
+      "label_it": "ICT e resilienza operativa (DORA)",
+      "shared_with_eiopa": true,
+      "description_it": "Rischio ICT, incidenti informatici, resilienza operativa"
+    },
+    {
+      "id": "sustainable_finance",
+      "label": "Sustainable Finance",
+      "label_it": "Finanza sostenibile",
+      "shared_with_eiopa": true,
+      "description_it": "Sostenibilità e fattori ESG"
+    },
+    {
+      "id": "iorp_pensions",
+      "label": "Pensions",
+      "label_it": "Previdenza",
+      "shared_with_eiopa": true,
+      "description_it": "Forme pensionistiche gestite da imprese di assicurazione"
+    },
+    {
+      "id": "motor_tpl",
+      "label": "Motor Third-Party Liability",
+      "label_it": "RC auto e natanti",
+      "shared_with_eiopa": false,
+      "description_it": "Contratto e risarcimento RC auto, attestato di rischio, certificato e denuncia di sinistro, CARD e risarcimento diretto, periti, Centro di informazione"
+    },
+    {
+      "id": "consumer_protection",
+      "label": "Transparency and Consumer Protection",
+      "label_it": "Trasparenza e tutela del contraente",
+      "shared_with_eiopa": false,
+      "description_it": "Informativa precontrattuale e in corso di contratto, pubblicità, reclami, Arbitro assicurativo, mystery shopping, polizze dormienti"
+    },
+    {
+      "id": "life_products",
+      "label": "Life Products and Segregated Funds",
+      "label_it": "Prodotti vita e gestioni separate",
+      "shared_with_eiopa": false,
+      "description_it": "Gestioni separate, unit e index linked, fondi interni, riscatti"
+    },
+    {
+      "id": "aml",
+      "label": "Anti-Money Laundering",
+      "label_it": "Antiriciclaggio",
+      "shared_with_eiopa": false,
+      "description_it": "Organizzazione, procedure e controlli antiriciclaggio, adeguata verifica"
+    },
+    {
+      "id": "antifraud",
+      "label": "Anti-Fraud",
+      "label_it": "Antifrode",
+      "shared_with_eiopa": false,
+      "description_it": "Prevenzione e repressione delle frodi, archivio integrato antifrode"
+    },
+    {
+      "id": "statutory_accounts",
+      "label": "Statutory Accounts",
+      "label_it": "Bilancio civilistico",
+      "shared_with_eiopa": false,
+      "description_it": "Schemi di bilancio (anche IAS/IFRS), relazione semestrale, revisione, valutazione dei titoli"
+    },
+    {
+      "id": "market_access",
+      "label": "Market Access and Ownership",
+      "label_it": "Accesso all'attività e assetti proprietari",
+      "shared_with_eiopa": false,
+      "description_it": "Autorizzazioni, albo delle imprese, partecipazioni, operazioni straordinarie, denominazione"
+    },
+    {
+      "id": "ivass_procedures",
+      "label": "IVASS Procedures",
+      "label_it": "Procedimenti e organizzazione IVASS",
+      "shared_with_eiopa": false,
+      "description_it": "Procedimenti amministrativi, procedure sanzionatorie, produzione normativa, contributo di vigilanza"
+    },
+    {
+      "id": "nonlife_covers",
+      "label": "Non-Life and Mandatory Covers",
+      "label_it": "Rami danni e coperture obbligatorie",
+      "shared_with_eiopa": false,
+      "description_it": "Coperture catastrofali, RC sanitaria, cauzioni e altre coperture danni (escluso RC auto)"
+    },
+    {
+      "id": "crisis_resolution",
+      "label": "Crisis, Recovery and Liquidation",
+      "label_it": "Crisi, risanamento e liquidazione",
+      "shared_with_eiopa": false,
+      "description_it": "Piani di risanamento e di finanziamento, liquidazione coatta amministrativa, commissari e organi liquidatori"
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "label_it": "Altro",
+      "shared_with_eiopa": true,
+      "generic": true,
+      "description_it": "Nessun segnale sufficiente: da rivedere"
+    }
+  ]
+}

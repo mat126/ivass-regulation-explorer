@@ -1,0 +1,392 @@
+{
+  "version": "0.1.0",
+  "note": "Regular expressions on the folded text (lowercase, accents removed, apostrophes as spaces). Strong/medium/weak weights in config/settings.json.",
+  "topics": {
+    "governance": {
+      "strong": [
+        "governo societario",
+        "funzion[ei] fondamental",
+        "esternalizzazion",
+        "politiche di remunerazion",
+        "valutazione interna del rischio e della solvibilita",
+        "\\borsa\\b"
+      ],
+      "medium": [
+        "remunerazion",
+        "controlli interni",
+        "gestione dei rischi",
+        "organo amministrativo"
+      ]
+    },
+    "investments": {
+      "strong": [
+        "investiment[io]",
+        "attivi a copertura",
+        "partecipazioni assunte",
+        "terreni e fabbricati",
+        "\\bimmobil[ie]\\b"
+      ],
+      "medium": [
+        "derivat[io]",
+        "strumenti finanziari"
+      ]
+    },
+    "own_funds": {
+      "strong": [
+        "fondi propri"
+      ],
+      "medium": [
+        "elementi dei fondi propri",
+        "margine di solvibilita"
+      ]
+    },
+    "technical_provisions": {
+      "strong": [
+        "riserve tecniche",
+        "migliore stima",
+        "best estimate",
+        "margine di rischio"
+      ],
+      "medium": [
+        "riserv[ae] (premi|sinistri|matematich)"
+      ]
+    },
+    "scr": {
+      "strong": [
+        "requisito patrimoniale di solvibilita",
+        "formula standard",
+        "modell[io] intern[io]",
+        "parametri specifici",
+        "maggiorazione del capitale",
+        "capital add.?on"
+      ],
+      "medium": [
+        "\\bscr\\b"
+      ]
+    },
+    "mcr": {
+      "strong": [
+        "requisito patrimoniale minimo",
+        "quota di garanzia",
+        "fondo di garanzia minimo"
+      ],
+      "medium": [
+        "\\bmcr\\b"
+      ]
+    },
+    "group_solvency": {
+      "strong": [
+        "gruppo assicurativo",
+        "vigilanza (sul|di|del) gruppo",
+        "solvibilita (di|del) gruppo",
+        "capogruppo",
+        "partecipazion[ei] a valle",
+        "vigilanza supplementare"
+      ],
+      "medium": [
+        "operazioni infragruppo",
+        "\\bgruppo\\b",
+        "stretti legami"
+      ]
+    },
+    "financial_conglomerates": {
+      "strong": [
+        "conglomerat[io] finanziar[io]"
+      ]
+    },
+    "reinsurance": {
+      "strong": [
+        "riassicurazione passiva",
+        "cessioni in riassicurazione",
+        "imprese di riassicurazione",
+        "attivita di riassicurazione"
+      ],
+      "weak": [
+        "riassicurazion",
+        "riassicurativ"
+      ]
+    },
+    "reporting": {
+      "strong": [
+        "raccolt[ae] (di )?dati",
+        "trasmissione (dei |di |delle )?(dati|informazioni)",
+        "flussi (informativi|di dati)",
+        "segnalazion[ei] (di vigilanza|statistich|periodich)",
+        "comunicazioni? (all|alla) (ivass|istituto)",
+        "trasmissione digitalizzata",
+        "moduli di vigilanza",
+        "comunicazioni sistematiche"
+      ],
+      "medium": [
+        "segnalazion",
+        "\\bdati\\b",
+        "rilevazion",
+        "informazioni anagrafiche"
+      ]
+    },
+    "disclosure": {
+      "strong": [
+        "relazione sulla solvibilita e (sulla )?condizione finanziaria",
+        "\\bsfcr\\b",
+        "informativa al pubblico"
+      ]
+    },
+    "insurance_distribution": {
+      "strong": [
+        "distribuzione assicurativa",
+        "intermediazione assicurativa",
+        "intermediari assicurativi",
+        "registro unico (degli|elettronico degli) intermediari",
+        "\\brui\\b",
+        "requisiti professionali",
+        "fondo di garanzia per l.? ?attivita dei mediatori",
+        "governo e controllo dei? prodott",
+        "reti distributive"
+      ],
+      "medium": [
+        "intermediar[io]",
+        "collocamento",
+        "\\bagent[ei]\\b",
+        "\\bbroker\\b",
+        "mediator[ei]",
+        "vendita a distanza",
+        "aggiornamento professionale"
+      ]
+    },
+    "dora": {
+      "strong": [
+        "\\bdora\\b",
+        "resilienza operativa",
+        "incidenti (gravi )?informatici",
+        "rischio (ict|informatico)",
+        "sicurezza (informatica|cibernetica)"
+      ],
+      "medium": [
+        "\\bict\\b",
+        "cyber"
+      ]
+    },
+    "sustainable_finance": {
+      "strong": [
+        "\\besg\\b",
+        "fattori ambientali",
+        "rischi climatici",
+        "sostenibil"
+      ]
+    },
+    "iorp_pensions": {
+      "strong": [
+        "forme pensionistiche",
+        "previdenza complementare",
+        "piani individuali pensionistici",
+        "fond[io] pension"
+      ],
+      "medium": [
+        "previdenz",
+        "\\bpip\\b"
+      ]
+    },
+    "motor_tpl": {
+      "strong": [
+        "responsabilita civile (auto|autoveicol|veicol|derivante dalla circolazione)",
+        "\\brc ?auto\\b",
+        "\\brca\\b",
+        "attestat[oi] (sullo stato )?di rischio",
+        "denuncia di sinistro",
+        "certificato di assicurazione",
+        "risarcimento diretto",
+        "attivita peritale",
+        "\\bperit[io]\\b",
+        "natant[ei]",
+        "centro di informazione",
+        "bonus ?malus",
+        "scatol[ae] ner[ae]",
+        "dispositiv[io] elettronic[io]",
+        "sinistrosita",
+        "\\bcard\\b",
+        "veicol[io] a motore",
+        "circolazione dei veicoli",
+        "\\br\\.? ?c\\.? ?auto\\b",
+        "attestazion[ei] (di|sullo stato del) (rischio|sinistralita)",
+        "sinistralita pregressa",
+        "classe di merito",
+        "conversione universale",
+        "fondo di garanzia per le vittime della strada",
+        "incentivi\\W+(e\\W+)?(delle\\W+)?penalizzazioni",
+        "procedura card",
+        "compensazioni tra imprese",
+        "banca dati attestati"
+      ],
+      "medium": [
+        "veicol[io]",
+        "sinistr[io]",
+        "risarciment[io]",
+        "liquidazione dei sinistri"
+      ]
+    },
+    "consumer_protection": {
+      "strong": [
+        "m[iy]ster[iy] shopping",
+        "reclam[io]",
+        "arbitro assicurativo",
+        "polizze dormienti",
+        "documento unico di rendicontazione",
+        "informativa precontrattuale",
+        "pubblicita dei prodotti",
+        "tutela (del|dei) (contraent|consumator|assicurat)",
+        "oblio oncologico",
+        "comparazione informativa",
+        "parita di trattamento",
+        "sospensione .{0,40}pagamento dei premi",
+        "danneggiati colpiti",
+        "eventi sismici",
+        "rapporti assicurativi via web",
+        "divieto di commercializzazione"
+      ],
+      "medium": [
+        "trasparenza",
+        "informativ[ao]",
+        "pubblicita",
+        "obblighi informativi",
+        "contraent[ei]",
+        "consumator[ei]",
+        "realizzazione dei prodotti"
+      ]
+    },
+    "life_products": {
+      "strong": [
+        "gestion[ei] separat[ae]",
+        "unit.?linked",
+        "index.?linked",
+        "fondi interni",
+        "prodotti finanziari assicurativi",
+        "prestazioni direttamente collegate",
+        "collegat[ea] ad? (un )?indice"
+      ],
+      "medium": [
+        "rami? vita",
+        "assicurazion[ei] sulla vita",
+        "riscatt[io]",
+        "rendiment[io]"
+      ]
+    },
+    "aml": {
+      "strong": [
+        "antiriciclaggio",
+        "riciclaggio",
+        "finanziamento del terrorismo",
+        "adeguata verifica",
+        "titolare effettivo"
+      ]
+    },
+    "antifraud": {
+      "strong": [
+        "\\bfrod[ei]\\b",
+        "antifrode",
+        "archivio integrato antifrode",
+        "indicatori (e (i )?livelli )?di anomalia"
+      ]
+    },
+    "statutory_accounts": {
+      "strong": [
+        "\\bbilanc(io|i)\\b",
+        "schemi di bilancio",
+        "principi contabili",
+        "\\bias\\b",
+        "\\bifrs\\b",
+        "relazione semestrale",
+        "scritture contabili",
+        "revisione (legale|contabile)",
+        "minusvalenz[ae]",
+        "valutazione (dei )?titoli",
+        "registri assicurativi",
+        "non destinati a permanere durevolmente",
+        "titoli non durevoli"
+      ],
+      "medium": [
+        "conto economico",
+        "stato patrimoniale",
+        "rendiconto"
+      ]
+    },
+    "market_access": {
+      "strong": [
+        "accesso all.? ?attivita",
+        "albo delle imprese",
+        "partecipazion[ei] (qualificat|rilevant)",
+        "assetti proprietari",
+        "trasferiment[oi] di portafoglio",
+        "\\bfusion[ei]\\b",
+        "\\bscission[ei]\\b",
+        "denominazion[ei]",
+        "libera prestazione di servizi",
+        "diritto di stabilimento",
+        "autorizzazione all.? ?esercizio",
+        "imprese di assicurazione locali",
+        "classificazione dei rischi",
+        "rami di assicurazione"
+      ],
+      "medium": [
+        "autorizzazion[ei]",
+        "\\bsed[ei] secondari[ae]\\b",
+        "impres[ae] di paesi terzi"
+      ]
+    },
+    "ivass_procedures": {
+      "strong": [
+        "contributo di vigilanza",
+        "oneri di gestione",
+        "procediment[io] amministrativ[io]",
+        "procedura sanzionatoria",
+        "sanzioni (amministrative|disciplinari)",
+        "irrogazione",
+        "produzione (degli atti|normativa|della normativa)",
+        "atti di natura normativa",
+        "termini e (le )?unita organizzative",
+        "accesso ai documenti amministrativi",
+        "adozione degli atti (regolamentari|di natura normativa)"
+      ],
+      "medium": [
+        "procediment[io]",
+        "sanzion[ei]",
+        "aliquota",
+        "organizzazione dell.? ?(ivass|istituto)",
+        "trattamento dei dati (sensibili|personali|giudiziari)",
+        "trasparenza dei dati e delle informazioni concernenti l.? ?organizzazione"
+      ]
+    },
+    "nonlife_covers": {
+      "strong": [
+        "catastrofal[ei]",
+        "eventi naturali",
+        "rischi sanitari",
+        "responsabilita (civile )?sanitaria",
+        "(strutture|professionisti|esercenti) (sanitar|le professioni sanitarie)",
+        "\\bcauzion[ei]\\b",
+        "fideiussion[ei]",
+        "\\br\\.? ?c\\.? sanitaria",
+        "attivita venatoria",
+        "assicurazione obbligatoria"
+      ],
+      "medium": [
+        "rami? danni",
+        "assicurazioni contro i danni"
+      ]
+    },
+    "crisis_resolution": {
+      "strong": [
+        "liquidazione coatta",
+        "\\bl\\.? ?c\\.? ?a\\.?\\b",
+        "commissar[io] liquidator[ei]",
+        "organi .{0,60}in liquidazione",
+        "piani? di risanamento",
+        "piani? di finanziamento",
+        "amministrazione straordinaria"
+      ],
+      "medium": [
+        "liquidazion[ei] (delle|di) imprese",
+        "\\bcrisi\\b"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "pipeline_version": "0.1.1",
+  "classification_version": "0.1.1",
+  "source": {
+    "name": "IVASS - normativa secondaria",
+    "base_url": "https://www.ivass.it",
+    "listings": {
+      "regolamento": "/normativa/nazionale/secondaria-ivass/regolamenti/index.html",
+      "provvedimento": "/normativa/nazionale/secondaria-ivass/normativi-provv/index.html"
+    },
+    "page_param": "page",
+    "max_pages": 60,
+    "user_agent": "ivass-regulation-explorer (+https://github.com/mat126/ivass-regulation-explorer)",
+    "delay_seconds": 5,
+    "timeout_seconds": 60,
+    "attribution": "Fonte: IVASS - Istituto per la Vigilanza sulle Assicurazioni, https://www.ivass.it/"
+  },
+  "authority_switch_date": "2013-01-01",
+  "classification": {
+    "combine": "noisy_or",
+    "weights": {"strong": 0.7, "medium": 0.45, "weak": 0.2},
+    "secondary_min": 0.45,
+    "review_below": 0.45
+  },
+  "checks": {
+    "min_acts_ratio": 0.95
+  },
+  "disclaimers": [
+    "Strumento non ufficiale, non approvato da IVASS. Fa fede solo il testo pubblicato sul sito IVASS e in Gazzetta Ufficiale.",
+    "L'argomento è assegnato in automatico e può essere errato.",
+    "L'elenco IVASS comprende anche atti abrogati o superati: lo stato di vigenza non è indicato."
+  ]
+}

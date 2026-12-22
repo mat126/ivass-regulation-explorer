@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IVASS Normativa secondaria</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Catalogo classificato della normativa secondaria IVASS, con rimando ai documenti ufficiali (strumento non ufficiale).">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+  <header class="top">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">IV</span>
+      <div>
+        <div class="brand-name" data-i18n="app_name">IVASS Normativa secondaria</div>
+        <div class="brand-sub" data-i18n="tagline">Catalogo non ufficiale di regolamenti e provvedimenti IVASS</div>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="Sezioni">
+      <a href="#dashboard" data-view="dashboard" data-i18n="nav_dashboard">Cruscotto</a>
+      <a href="#explorer" data-view="explorer" data-i18n="nav_explorer">Elenco</a>
+      <a href="#monitor" data-view="monitor" data-i18n="nav_monitor">Novità</a>
+      <a href="#about" data-view="about" data-i18n="nav_about">Informazioni</a>
+    </nav>
+    <div class="top-tools">
+      <button type="button" id="lang-toggle" class="tool" aria-label="Lingua">EN</button>
+      <button type="button" id="theme-toggle" class="tool" data-i18n="theme">Tema</button>
+    </div>
+    <div class="top-notice" role="note">
+      <span class="notice-icon" aria-hidden="true">!</span>
+      <p><strong data-i18n="notice_auto_label">Classificazione automatica.</strong>
+      <span data-i18n="notice_auto">Gli argomenti sono assegnati da regole, non da IVASS, e possono essere errati. L'elenco comprende anche atti abrogati: fa fede il documento sul sito IVASS.</span></p>
+    </div>
+  </header>
+
+  <main id="main">
+    <div id="loading" class="loading" data-i18n="loading">Caricamento del catalogo…</div>
+    <section id="view-dashboard" class="view" hidden></section>
+    <section id="view-explorer" class="view" hidden></section>
+    <section id="view-monitor" class="view" hidden></section>
+    <section id="view-about" class="view" hidden></section>
+  </main>
+
+  <footer class="foot">
+    <span id="foot-source"></span>
+    <span data-i18n="foot_unofficial">Strumento non ufficiale, non approvato da IVASS.</span>
+  </footer>
+
+  <div id="tooltip" class="tooltip" role="status" hidden></div>
+
+  <script src="assets/data/catalog_data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/explorer.js"></script>
+  <script src="js/monitor.js"></script>
+</body>
+</html>

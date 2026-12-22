@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+.DS_Store
+
+# Generated export: rebuilt by the pipeline from data/processed/catalog.json
+data/processed/catalog.xlsx
+
+# Page cache of a crawl (HTML as downloaded): useful locally, not versioned
+data/cache/
+
+*.tmp
+
+# Local launchers with internal paths (kept outside the public repository)
+*.local.cmd
