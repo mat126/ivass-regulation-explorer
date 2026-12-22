@@ -6,9 +6,10 @@
 python scripts/update.py --full --cache data/cache
 ```
 
-It reads about 28 listing pages and about 280 act pages, 5 seconds apart, so it takes about
-25 minutes. `--cache` keeps the pages in `data/cache/` (not versioned), so that a second run,
-for example after changing a parser, does not download them again.
+It reads about 28 listing pages and about 280 act pages, 5 seconds apart (about 25 minutes),
+then the PDF of each act (about 270 PDFs, another 25-30 minutes; see *PDF excerpts* below).
+`--cache` keeps pages and PDFs in `data/cache/` (not versioned), so that a second run, for
+example after changing a parser or the extractor, does not download them again.
 
 Commit `data/`, `reports/` and `web/assets/data/catalog_data.js`.
 
@@ -21,17 +22,60 @@ python scripts/update.py
 1. Reads page 1 of each list, then the next pages while they contain new acts.
 2. Downloads the pages of the new acts and of the regulations they amend (their consolidated
    text changes).
-3. Classifies and exports the whole catalogue. This step is deterministic and quick.
+3. Reads the PDFs of the acts without an excerpt or whose document changed (see below).
+4. Classifies and exports the whole catalogue. This step is deterministic and quick.
 
-`data/history/runs.json` records only the runs that added acts, so a run with nothing new
-changes nothing that matters to Git.
+`data/history/runs.json` records only the runs that added acts or read PDFs, so a run with
+nothing new changes nothing that matters to Git.
+
+## PDF excerpts
+
+For each act the pipeline reads one PDF: for regulations the consolidated text if there is one
+in PDF, otherwise the act; for provvedimenti the act itself. `ivass_reg/excerpts.py` then copies,
+without rewording:
+
+| Field | From | Acts |
+|---|---|---|
+| `scope` | the "Oggetto" / "Ambito di applicazione" / "Finalità" article among the first six (about 600 characters, cut at the end of a sentence) | regulations |
+| `cap_articles` | the "Fonti normative" article: the articles listed before "del Codice" / "del decreto legislativo 7 settembre 2005, n. 209" | regulations based on the CAP |
+| `purpose` | the CONSIDERATO / RITENUTO clauses of the preamble (up to four) | where present |
+| `articles` | number and title of the act's own articles (the index and the articles quoted from an amended act are left out) | acts with titled articles |
+| `operative` | the start of the text after "Dispone" / "Adotta" | acts without titled articles (1990s provvedimenti) |
+
+Page headers and footers, page numbers, footnotes of the consolidated texts and note markers
+are removed; nothing else is changed. Everything is stored in the act (`excerpt` in
+`data/processed/catalog.json`) with the PDF address, its size label and SHA-256 and the
+extractor version.
+
+- **When a PDF is read again:** when the address or size of the chosen document changes on the
+  IVASS page (for example a new consolidated text), or when `EXTRACTOR_VERSION` in
+  `ivass_reg/excerpts.py` changes. After a change to the extractor, `--offline --cache data/cache`
+  recomputes the excerpts from the PDFs already downloaded.
+- **Errors:** a PDF that cannot be downloaded or read does not stop the run. The act keeps its
+  previous excerpt (if any) and is tried again at the next run. After three failed downloads in a
+  row, or if the site refuses the requests, the remaining PDFs wait for the next run.
+- **No text** (a scanned PDF): the act is listed in the update report.
+- `--no-pdf` skips the PDFs; `excerpts.max_downloads_per_run` in `config/settings.json` limits
+  the downloads of a single run (`null`: no limit).
+- The text is extracted with `pypdfium2` (PDFium). If it is not installed, the excerpts are
+  skipped with a message and everything else works.
+
+**Diagnosing an excerpt.** `python scripts/debug_excerpts.py KEY ... --out excerpt_debug.zip`
+saves the raw text of the PDFs of the given acts, read from the cache (nothing is downloaded).
+
+**Checking the excerpts.** The rules were written on 15 PDFs (regulations 2006-2026, consolidated
+and original texts, provvedimenti 1998-2026). After the first complete run, check a sample of
+about 30 acts not among those 15 against the PDF: start and end of the scope excerpt, page
+residues, missing or extra articles, CAP articles. The errors to expect are cuts and page
+residues, not invented content.
 
 ## Automatic update (GitHub Actions)
 
 `.github/workflows/update.yml` runs on weekday mornings (06:47 UTC) and can be started by hand
 from Actions -> Update from IVASS -> Run workflow (tick *full* for the first build).
 
-- **Normal run:** it runs the tests, then `update.py`, and commits only when there are new acts.
+- **Normal run:** it runs the tests, then `update.py`, and commits only when there are new acts
+  or new PDF excerpts. The first run after version 0.2.0 reads all the PDFs (about 30 minutes).
 - **Requests refused** (HTTP 429/503 after the retries, or 403): the run ends with a warning
   and changes nothing. In that case run `update.py` from a computer that reaches the site and
   push the result.

@@ -6,12 +6,15 @@ from collections import Counter
 from pathlib import Path
 
 from . import __version__
+from .documents import excerpt_counts
 
 WEB_FIELDS = ["key", "kind", "authority", "number", "date", "year", "month", "title", "url",
               "gu_number", "gu_date", "last_updated", "documents", "amends", "amends_unresolved",
               "amended_by", "cites", "repealed_by", "repealed_by_unresolved", "repeals", "explanation", "primary_topic", "secondary_topics", "classification_score",
               "classification_method", "classification_evidence", "inherited_from", "review_required",
-              "override_note", "first_seen", "listed"]
+              "override_note", "first_seen", "listed", "excerpt"]
+# internal bookkeeping of the excerpt, not needed by the web app
+EXCERPT_PRIVATE = {"signature", "sha256", "extractor_version", "error", "checked_at", "chars", "doc_type"}
 
 
 def write_json(path: Path, obj) -> None:
@@ -30,7 +33,21 @@ def counts(acts: list[dict]) -> dict:
         "repealed_in_title": sum(bool(a.get("repealed_by") or a.get("repealed_by_unresolved")) for a in acts),
         "review_required": sum(bool(a.get("review_required")) for a in acts),
         "by_topic": dict(Counter(a["primary_topic"] for a in acts).most_common()),
+        "excerpts": excerpt_counts(acts),
     }
+
+
+def web_act(a: dict) -> dict:
+    out = {k: a.get(k) for k in WEB_FIELDS if a.get(k) not in (None, [], "")}
+    ex = out.get("excerpt")
+    if ex:
+        ex = {k: v for k, v in ex.items() if k not in EXCERPT_PRIVATE}
+        if ex.get("status") != "ok":
+            ex = None
+        out["excerpt"] = ex
+        if not ex:
+            del out["excerpt"]
+    return out
 
 
 def web_data(cfg, acts: list[dict], runs: list[dict], now: str) -> dict:
@@ -50,7 +67,7 @@ def web_data(cfg, acts: list[dict], runs: list[dict], now: str) -> dict:
             "history": runs[-20:],
             "latest_act": max((a.get("date") or "" for a in acts), default=None),
         },
-        "acts": [{k: a.get(k) for k in WEB_FIELDS if a.get(k) not in (None, [], "")} for a in acts],
+        "acts": [web_act(a) for a in acts],
     }
 
 
@@ -68,19 +85,23 @@ def write_excel(path: Path, cfg, acts: list[dict]) -> None:
     ws = wb.active
     ws.title = "Atti"
     head = ["Chiave", "Tipo", "Autorità", "Numero", "Data", "Titolo", "Argomento principale",
-            "Argomenti secondari", "Modifica", "Modificato da", "Abrogato da (dal titolo)", "Da rivedere", "Pagina IVASS"]
+            "Argomenti secondari", "Modifica", "Modificato da", "Abrogato da (dal titolo)", "Da rivedere", "Pagina IVASS",
+            "Ambito di applicazione (estratto dal PDF)", "Motivazione (estratto dal PDF)", "Articoli CAP (Fonti normative)"]
     ws.append(head)
     for a in acts:
         ws.append([a["key"], a["kind"], a["authority"], a["number"], a.get("date"), a.get("title"),
                    labels.get(a["primary_topic"], a["primary_topic"]),
                    ", ".join(labels.get(t, t) for t in a.get("secondary_topics", [])),
                    ", ".join(a.get("amends", [])), ", ".join(a.get("amended_by", [])),
-                   ", ".join(a.get("repealed_by", [])), "sì" if a.get("review_required") else "", a["url"]])
+                   ", ".join(a.get("repealed_by", [])), "sì" if a.get("review_required") else "", a["url"],
+                   ((a.get("excerpt") or {}).get("scope") or {}).get("text"),
+                   " | ".join((a.get("excerpt") or {}).get("purpose") or []) or None,
+                   ", ".join((a.get("excerpt") or {}).get("cap_articles") or []) or None])
     ws.append([])
     ws.append([cfg.settings["source"]["attribution"]])
     ws.append(["Strumento non ufficiale: argomenti assegnati in automatico, possono essere errati."])
     ws.freeze_panes = "A2"
-    for col, width in zip("ABCDEFGHIJKLM", (18, 14, 9, 8, 11, 90, 28, 30, 24, 30, 24, 10, 60)):
+    for col, width in zip("ABCDEFGHIJKLMNOP", (18, 14, 9, 8, 11, 90, 28, 30, 24, 30, 24, 10, 60, 80, 80, 30)):
         ws.column_dimensions[col].width = width
     path.parent.mkdir(parents=True, exist_ok=True)
     wb.save(path)
@@ -96,6 +117,15 @@ def write_report(path: Path, run: dict, acts_by_key: dict) -> None:
             lines.append(f"| [{k}]({a['url']}) | {a.get('date') or ''} | {title} | {a['primary_topic']} |")
     else:
         lines.append("No new acts.")
+    ex = run.get("excerpts")
+    if ex:
+        lines += ["", "## PDF excerpts", "",
+                  f"Read in this run: {ex['extracted']} downloaded, {ex['from_cache']} from the cache; errors: {ex['errors']}; "
+                  f"left for the next run: {ex['pending']}." + (f" Skipped: {ex['skipped']}." if ex.get("skipped") else "")]
+        bad = [a for a in acts_by_key.values() if (a.get("excerpt") or {}).get("status") in ("no_text", "error")]
+        if bad:
+            lines += ["", "Acts whose PDF gave no text (scans?) or an error:", ""]
+            lines += [f"- [{a['key']}]({a['url']}): {a['excerpt']['status']}" for a in sorted(bad, key=lambda x: x["key"])]
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -108,7 +138,8 @@ def write_outputs(repo: Path, cfg, acts: list[dict], runs: list[dict], run: dict
     write_web_data(repo / "web" / "assets" / "data" / "catalog_data.js", web_data(cfg, acts, runs, now))
     write_excel(processed / "catalog.xlsx", cfg, acts)
     report = None
-    if run["new"] or run["mode"] == "full":
+    ex = run.get("excerpts") or {}
+    if run["new"] or run["mode"] == "full" or ex.get("extracted") or ex.get("errors"):
         report = repo / "reports" / f"update_{now[:10]}.md"
         write_report(report, run, {a["key"]: a for a in acts})
     return {"counts": counts(acts), "run": run, "report": str(report) if report else None}

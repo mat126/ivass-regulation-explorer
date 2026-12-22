@@ -65,6 +65,20 @@
     return det;
   }
 
+  // CAP article "30-septies" -> [30, 6]: numeric order with the Latin suffixes
+  const SUFFIX = ["", "bis", "ter", "quater", "quinquies", "sexies", "septies", "octies", "novies", "decies"];
+  function capOrder(c) { const m = String(c).match(/^(\d+)(?:-(\w+))?$/); return m ? [+m[1], Math.max(0, SUFFIX.indexOf(m[2] || ""))] : [9999, 0]; }
+
+  function capFilter(capCounts) {
+    const values = [...new Set([...capCounts.keys(), ...(state.cap ? [state.cap] : [])])]
+      .sort((a, b) => { const x = capOrder(a), y = capOrder(b); return x[0] - y[0] || x[1] - y[1]; });
+    if (!values.length) return null;
+    const sel = h("select", { "aria-label": t("f_cap") }, h("option", { value: "", text: t("f_cap_all") }),
+      values.map((c) => h("option", { value: c, selected: state.cap === c, text: `art. ${c} (${fmtNum(capCounts.get(c) || 0)})` })));
+    sel.addEventListener("change", () => { state.cap = sel.value; update(true); });
+    return h("div", { class: "facet" }, h("h3", { text: t("f_cap") }), sel, h("p", { class: "small muted", text: t("f_cap_note") }));
+  }
+
   function dateFilters(years) {
     const ys = h("select", { "aria-label": t("f_year") }, h("option", { value: "", text: t("f_all_years") }),
       years.slice().reverse().map((y) => h("option", { value: y, selected: String(state.year) === String(y), text: y })));
@@ -99,6 +113,29 @@
 
   function kv(rows) {
     return h("dl", { class: "kv" }, rows.filter(Boolean).map(([k, v]) => [h("dt", { text: k }), h("dd", null, v)]));
+  }
+
+  function textBlock(a) {
+    const ex = a.excerpt;
+    if (!ex) return null;
+    const rows = [];
+    if (ex.scope) rows.push([`${ex.scope.title} (art. ${ex.scope.article})`, h("span", { class: "ex-text", text: ex.scope.text })]);
+    if (ex.purpose && ex.purpose.length) rows.push([t("ex_purpose"), h("ul", { class: "ex-list" }, ex.purpose.map((x) => h("li", { class: "ex-text", text: x })))]);
+    if (ex.operative) rows.push([t("ex_operative"), h("span", { class: "ex-text", text: ex.operative.text })]);
+    if (ex.cap_articles && ex.cap_articles.length) rows.push([t("ex_cap"), h("span", { class: "cap-chips" }, ex.cap_articles.map((c) =>
+      h("button", { class: "cap-chip", type: "button", title: t("ex_cap_filter"), onclick: () => {
+        state = F.emptyState(); state.cap = c; update(true); window.scrollTo({ top: 0 });
+      } }, "art. " + c)))]);
+    if (ex.articles && ex.articles.length) rows.push([t("ex_structure"),
+      h("details", { class: "ex-articles", open: ex.articles.length <= 8 },
+        h("summary", { text: t("ex_articles", { n: fmtNum(ex.articles.length) }) }),
+        h("ol", { class: "ex-art-list" }, ex.articles.map((x) => h("li", null, h("span", { class: "code", text: "Art. " + x.n }), " ", x.title))))]);
+    if (!rows.length) return null;
+    return h("div", { class: "block-text" },
+      h("div", { class: "block-label", text: t("from_pdf") }),
+      kv(rows),
+      h("p", { class: "small muted ex-note" }, t("from_pdf_note"), " ",
+        App.safeUrl(ex.doc_url) ? h("a", { href: ex.doc_url, target: "_blank", rel: "noopener" }, (ex.doc_label || t("doc_document")) + " ↗") : null));
   }
 
   function cardBody(a) {
@@ -136,7 +173,7 @@
           ? [t("evidence"), h("span", { class: "small" }, Object.entries(a.classification_evidence)
             .map(([k, v]) => `${App.topicLabel(k)}: ${v.map((x) => x.split(": ")[1]).join(", ")}`).join(" · "))] : null,
       ]));
-    return h("div", { class: "card-body" }, official, derived);
+    return h("div", { class: "card-body" }, official, textBlock(a), derived);
   }
 
   function card(a, forceOpen) {
@@ -173,11 +210,17 @@
     const res = compute();
     const counts = F.facetCounts(App.acts, res.candidates, state);
     const years = [...new Set(App.acts.map((a) => a.year).filter(Boolean))].sort();
+    const capCounts = new Map();
+    for (const i of res.candidates) {
+      const a = App.acts[i];
+      if (!F.passes(a, state, "cap")) continue;
+      for (const c of F.capArticles(a)) capCounts.set(c, (capCounts.get(c) || 0) + 1);
+    }
     dom.filters.replaceChildren(
       h("h2", null, t("filters"), F.activeCount(state) ? h("button", { class: "linklike", type: "button", onclick: () => {
         const q = state.q; state = F.emptyState(); state.q = q; update(true);
       } }, t("clear")) : null),
-      ...FACETS.map((f) => facetBlock(f, counts)), ...dateFilters(years));
+      ...FACETS.map((f) => facetBlock(f, counts)), capFilter(capCounts), ...dateFilters(years));
     const total = res.filtered.length;
     const pages = Math.max(1, Math.ceil(total / PAGE));
     state.page = Math.min(state.page, pages);

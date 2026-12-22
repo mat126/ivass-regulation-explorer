@@ -1,5 +1,5 @@
 {
-  "pipeline_version": "0.1.1",
+  "pipeline_version": "0.2.2",
   "classification_version": "0.1.1",
   "source": {
     "name": "IVASS - normativa secondaria",
@@ -22,12 +22,17 @@
     "secondary_min": 0.45,
     "review_below": 0.45
   },
+  "excerpts": {
+    "enabled": true,
+    "max_downloads_per_run": null
+  },
   "checks": {
     "min_acts_ratio": 0.95
   },
   "disclaimers": [
     "Strumento non ufficiale, non approvato da IVASS. Fa fede solo il testo pubblicato sul sito IVASS e in Gazzetta Ufficiale.",
     "L'argomento è assegnato in automatico e può essere errato.",
-    "L'elenco IVASS comprende anche atti abrogati o superati: lo stato di vigenza non è indicato."
+    "L'elenco IVASS comprende anche atti abrogati o superati: lo stato di vigenza non è indicato.",
+    "Gli estratti (ambito di applicazione, motivazione, articoli, articoli del CAP) sono copiati in automatico dal PDF ufficiale, senza riformulazioni: il taglio o la pulizia del testo possono contenere errori."
   ]
 }

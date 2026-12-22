@@ -15,3 +15,11 @@ data/cache/
 
 # Local launchers with internal paths (kept outside the public repository)
 *.local.cmd
+
+# Local diagnosis and checking files (not versioned)
+*_keys.txt
+excerpt_debug*.zip
+ivass_pdf_samples/
+ivass_pdf_samples.zip
+ivass_samples.zip
+controllo_estratti_*.xlsx

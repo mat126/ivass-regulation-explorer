@@ -18,10 +18,19 @@
     for (const m of fold(text).matchAll(TOKEN_RE)) if (!STOPWORDS.has(m[0])) out.push(stem(m[0]));
     return out;
   }
+  // text of the PDF excerpts that is searched too (same as excerpt_text in ivass_reg/search.py)
+  function excerptText(a) {
+    const ex = a.excerpt || {};
+    if (ex.status !== "ok") return "";
+    const parts = [(ex.scope && ex.scope.text) || "", ...(ex.purpose || []),
+                   (ex.operative && ex.operative.text) || "", ...(ex.articles || []).map((x) => x.title)];
+    return parts.filter(Boolean).join("\n");
+  }
+
   function docText(a) {
     const kind = a.kind === "regolamento" ? "regolamento" : "provvedimento";
     const expl = (a.explanation && a.explanation.it) || "";
-    return `${kind} ${a.authority} ${a.number} ${a.year || ""}\n${a.title || ""}\n${expl}`;
+    return `${kind} ${a.authority} ${a.number} ${a.year || ""}\n${a.title || ""}\n${expl}\n${excerptText(a)}`;
   }
 
   class BM25 {
@@ -92,7 +101,7 @@
     }
   }
 
-  const api = { fold, stem, tokenize, docText, BM25, rank, ActSearch, STOPWORDS };
+  const api = { fold, stem, tokenize, docText, excerptText, BM25, rank, ActSearch, STOPWORDS };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.IvassSearch = api;
 })(typeof window !== "undefined" ? window : globalThis);

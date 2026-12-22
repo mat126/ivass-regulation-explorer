@@ -41,21 +41,36 @@ class Fetcher:
     def url(self, path_or_url: str) -> str:
         return urllib.parse.urljoin(self.base_url + "/", path_or_url)
 
-    def _cache_path(self, url: str) -> Path | None:
+    def _cache_path(self, url: str, suffix: str = ".html") -> Path | None:
         if not self.cache_dir:
             return None
-        return self.cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:20] + ".html")
+        return self.cache_dir / (hashlib.sha256(url.encode()).hexdigest()[:20] + suffix)
 
     def get(self, path_or_url: str, use_cache: bool = True) -> str:
         url = self.url(path_or_url)
         cp = self._cache_path(url)
         if use_cache and cp and cp.exists():
             return cp.read_text(encoding="utf-8")
-        text = self._download(url)
+        raw, charset = self._download(url)
+        text = raw.decode(charset or "utf-8", errors="replace")
         if cp:
             cp.parent.mkdir(parents=True, exist_ok=True)
             cp.write_text(text, encoding="utf-8")
         return text
+
+    def get_bytes(self, path_or_url: str, use_cache: bool = True, cache_only: bool = False) -> bytes:
+        """A document (PDF). cache_only=True: never download (FileNotFoundError if not cached)."""
+        url = self.url(path_or_url)
+        cp = self._cache_path(url, ".bin")
+        if use_cache and cp and cp.exists():
+            return cp.read_bytes()
+        if cache_only:
+            raise FileNotFoundError(url)
+        raw, _ = self._download(url)
+        if cp:
+            cp.parent.mkdir(parents=True, exist_ok=True)
+            cp.write_bytes(raw)
+        return raw
 
     def _wait_turn(self):
         if self._last is not None:
@@ -63,7 +78,7 @@ class Fetcher:
             if left > 0:
                 self.sleep(left)
 
-    def _download(self, url: str) -> str:
+    def _download(self, url: str) -> tuple[bytes, str | None]:
         req = urllib.request.Request(url, headers={"User-Agent": self.user_agent})
         for attempt in range(1, self.attempts + 1):
             self._wait_turn()
@@ -71,9 +86,9 @@ class Fetcher:
                 self.requests += 1
                 with self.opener(req, timeout=self.timeout) as resp:
                     raw = resp.read()
-                    charset = resp.headers.get_content_charset() or "utf-8"
+                    charset = resp.headers.get_content_charset()
                 self._last = time.monotonic()
-                return raw.decode(charset, errors="replace")
+                return raw, charset
             except urllib.error.HTTPError as exc:
                 self._last = time.monotonic()
                 if exc.code == 403:

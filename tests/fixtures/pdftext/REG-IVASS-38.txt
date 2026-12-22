@@ -1,0 +1,350 @@
+REGOLAMENTO IVASS N. 38 DEL 3 LUGLIO 2018
+REGOLAMENTO IVASS RECANTE DISPOSIZIONI IN MATERIA DI SISTEMA DI GOVERNO SOCIETARIO DI CUI 
+AL TITOLO III (ESERCIZIO DELL’ATTIVITÀ ASSICURATIVA) E IN PARTICOLARE AL CAPO I (DISPOSIZIONI 
+GENERALI), ARTICOLI 29-BIS, 30, 30-BIS, 30-QUATER, 30-QUINQUES, 30-SEXIES, 30-SEPTIES, NONCHÉ DI 
+CUI AL TITOLO XV (VIGILANZA SUL GRUPPO), E IN PARTICOLARE AL CAPO III (STRUMENTI DI VIGILANZA 
+SUL GRUPPO), ARTICOLO 215-BIS (SISTEMA DI GOVERNO SOCIETARIO DEL GRUPPO), DEL DECRETO 
+LEGISLATIVO 7 SETTEMBRE 2005, N. 209 - CODICE DELLE ASSICURAZIONI PRIVATE - MODIFICATO DAL 
+DECRETO LEGISLATIVO 12 MAGGIO 2015, N. 74, CONSEGUENTE ALL’ATTUAZIONE NAZIONALE DELLE
+LINEE GUIDA EMANATE DA EIOPA SUL SISTEMA DI GOVERNO SOCIETARIO.
+1
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 97 DEL 4 AGOSTO 2020. LE MODIFICHE E 
+INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 131 DEL 10 MAGGIO 2023. LE MODIFICHE E 
+INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO N. 142 DEL 5 MARZO 2024. LE MODIFICHE E INTEGRAZIONI 
+SONO RIPORTATE IN CORSIVO.
+L’ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI
+VISTA la legge 12 agosto 1982, n. 576 e successive modificazioni ed integrazioni, concernente la 
+riforma della vigilanza sulle assicurazioni e l’istituzione dell’ISVAP;
+VISTO l’articolo 13 del decreto legge 6 luglio 2012, n. 95, convertito con legge 7 agosto 2012, n. 
+135, concernente disposizioni urgenti per la revisione della spesa pubblica con invarianza dei 
+servizi ai cittadini e recante l’istituzione dell’IVASS;
+VISTO il decreto del Presidente della Repubblica 12 dicembre 2012, pubblicato nella Gazzetta 
+Ufficiale della Repubblica Italiana – Serie generale – n. 303 del 31 dicembre 2012, che ha 
+approvato lo Statuto dell’IVASS, entrato in vigore il 1° gennaio 2013;
+VISTO il regolamento di organizzazione dell’IVASS ed il relativo organigramma, approvati dal 
+Consiglio dell’Istituto con delibere n. 46 del 24 aprile 2013, n. 63 del 5 giugno 2013 e n. 68 del 10 
+giugno 2013 recanti il piano di riassetto organizzativo dell’IVASS, emanato ai sensi dell’articolo 13, 
+comma 34, del decreto-legge 6 luglio 2012, n. 95, convertito con modificazioni dalla legge 7 agosto 
+2012, n. 135, e ai sensi dell’articolo 5, comma 1, lettera a), dello Statuto dell’IVASS;
+VISTO il decreto legislativo 7 settembre 2005, n. 209 recante il Codice delle assicurazioni private e 
+successive modificazioni e, in particolare, gli articoli 29-bis, 30, 30-bis, 30-quater, 30-quinquies, 
+30-sexies, 30-septies e 215-bis;
+VISTO il Regolamento delegato (UE) 2015/35 della Commissione, del 10 ottobre 2014, che integra 
+la direttiva n. 2009/138/CE in materia di accesso ed esercizio delle attività di assicurazione e 
+riassicurazione ed, in particolare, gli articoli da 258 a 275;
+VISTE le Linee Guida emanate da EIOPA in tema di sistema di governance;
+VISTA la Circolare ISVAP n. 574/D del 23 dicembre 2005, recante disposizioni in materia di 
+riassicurazione passiva;
+ 
+1 La presente versione consolidata del Regolamento n. 38/2018 è pubblicata a fini esclusivamente 
+informativi e recepisce le modifiche di cui ai Provvedimenti n. 97/2020, n. 131/2023 e n. 142/2024.7
+VISTO il Regolamento ISVAP n. 20 del 26 marzo 2008, recante disposizioni in materia di controlli interni, 
+gestione dei rischi, compliance ed esternalizzazione delle attività delle imprese di assicurazione;
+VISTO il Regolamento ISVAP n. 39 del 9 giugno 2011, relativo alle politiche di remunerazione delle imprese 
+di assicurazione;
+VISTO il Regolamento IVASS n. 3 del 5 novembre 2013 sull’attuazione delle disposizioni di cui all’articolo 23 
+della legge 28 dicembre 2005, n. 262, in materia di procedimenti per l’adozione di atti regolamentari e generali 
+dell’Istituto;
+adotta il seguente
+REGOLAMENTO
+Art. 1 (Fontinormative) 
+Art. 2(Definizioni)
+ INDICE
+PARTE I – Disposizioni di carattere generale
+Art. 3 (Ambito di applicazione)
+PARTE II – Sistema di governo societario 
+Titolo I – Principi generali
+Art. 4 (Obiettivi del sistema di governo societario)
+Titolo II – Ruolo degli organi sociali
+Art. 5 (Organo amministrativo)
+Art. 6 (Comitato per il controllo interno e i rischi) 
+Art. 7 (Alta direzione)
+Art. 8 (Organo di controllo)
+Art. 9 (Formalizzazione degli atti)
+Titolo III – Disciplina del sistema di governo societario 
+Capo I – Sistema di controllo interno
+Art. 10 (Obiettivi del sistema di controllo interno) 
+Art. 11 (Cultura del controllo interno)
+Art. 12 (Attività di controllo e separazione dei compiti) 
+Art. 13 (Flussi informativi e canali di comunicazione) 
+Art. 14 (Sistema di gestione dei dati)
+Art. 15 (Produzione di dati e informazioni ai fini della vigilanza sul gruppo) Art. 16 (Sistemi informatici)
+Capo II - Sistema di gestione dei rischi
+Art. 17 (Obiettivi del sistema di gestione dei 
+rischi) Art. 18 (Obiettivo di solvibilità)
+Art. 19 (Individuazione e valutazione dei rischi)
+Capo III - Riassicurazione ed altre tecniche di mitigazione del rischio
+Art. 20 (Politica di riassicurazione e delle ulteriori tecniche di mitigazione del rischio) 
+Art. 21 (Formalizzazione dei rapporti contrattuali)
+Art. 22 (Informativa integrativa in caso di ricorso alla riassicurazione non tradizionale)
+Capo IV – Gestione del capitale
+Art. 23 (Principi della politica di gestione del capitale) 
+Art. 24 (Piano di gestione del capitale a medio termine)
+Capo V - Requisiti di professionalità, onorabilità e indipendenza 
+Art. 25 (Requisiti di professionalità, onorabilità e indipendenza) 
+CAPO V-bis - Procedure di valutazione dell’idoneità degli esponenti aziendali e dei titolari delle 
+funzioni fondamentali
+Art. 25-bis (Procedura per la valutazione dell’idoneità degli esponenti in caso di nomina assembleare)
+Art. 25-ter (Procedura per la valutazione dell’idoneità degli esponenti la cui nomina non spetta 
+all’assemblea e dei titolari delle funzioni fondamentali)
+Art. 25-quarter (Procedura per la valutazione dell’idoneità dei componenti supplenti dell’organo di 
+controllo)
+Art. 25-quinquies (Assunzione di un incarico aggiuntivo)
+Art. 25-sexies (Eventi sopravvenuti e rinnovi)
+Art. 25-septies (Sospensione dagli incarichi)
+Art. 25-octies (Decadenza)
+Capo VI – Funzioni fondamentali
+Sezione I – Disposizioni generali
+Art. 26 (Istituzione delle funzioni fondamentali) 
+Art. 27 (Struttura delle funzioni fondamentali) Art. 28 (Titolari delle funzioni fondamentali)
+Art. 29 (Piano di attività delle funzioni fondamentali)
+Art. 30 (Relazione dell’attività delle funzioni fondamentali)
+Art. 31 (Collaborazione tra funzioni e organi deputati al controllo)
+Sezione II - Funzione di gestione dei rischi
+Art. 32 (Compiti della funzione di gestione dei rischi)
+Sezione III - Funzione di verifica della conformità alle norme
+Art. 33 (Obiettivi della funzione di verifica della conformità) 
+Art. 34 (Compiti della funzione di verifica della conformità) 
+Sezione IV - Funzione di revisione interna
+Art. 35 (Obiettivi della funzione di revisione interna) 
+Art. 36 (Compiti della funzione di revisione interna)
+Art. 37 (Nomina e compiti del titolare della funzione di revisione interna)
+Sezione V - Funzione attuariale
+Art. 38 (Compiti della funzione attuariale)
+Capo VII - Politiche di remunerazione e 
+incentivazione Sezione I – Ambito di applicazione e 
+principi generali
+Art. 39 (Ambito di applicazione delle politiche di remunerazione) 
+Art. 40 (Principi generali delle politiche di remunerazione)
+Sezione II - Ruolo e responsabilità degli organi sociali in materia di politiche di 
+remunerazione
+Art. 41 (Ruolo dell’assemblea)
+Art. 42 (Ruolo del consiglio di amministrazione) 
+Art. 43 (Comitato remunerazioni)
+Art. 44 (Consulenti esterni)
+Art. 45 (Sistema di amministrazione dualistico)
+Sezione III – Remunerazione degli amministratori 
+Art. 46 (Bilanciamento delle componenti fisse e variabili) Art. 47 (Fissazione e misurazione dei risultati)
+Art. 48 (Pagamento della componente variabile)
+Art. 49 (Remunerazioni basate su strumenti finanziari)
+Art. 50 (Importi erogati in caso di anticipata cessazione dall’incarico)
+Sezione IV - Remunerazione degli organi di controllo
+Art. 51 (Limiti alla remunerazione variabile per gli organi di controllo)
+Sezione V - Remunerazione del personale rilevante
+Art. 52 (Disposizioni generali) 
+Art. 53 (Comunicazione interna)
+Art. 54 (Struttura della politica di remunerazione del personale rilevante) 
+Art. 55 (Remunerazione delle funzioni fondamentali)
+Sezione VI - Remunerazione di altri soggetti 
+Art. 56 (Intermediari assicurativi e riassicurativi) 
+Art. 57 (Fornitori di servizi esternalizzati)
+Sezione VII - Verifiche delle politiche di remunerazione
+Art. 58 (Verifica delle politiche di remunerazione)
+Sezione VIII - Obblighi di informativa
+Art. 59 (Informativa all’assemblea)
+Capo VIII - Disposizioni generali in materia di esternalizzazione 
+Sezione I - Condizioni per l’esternalizzazione
+Art. 60 (Esternalizzazione di attività o funzioni)
+Art. 61 (Politica di esternalizzazione e scelta dei fornitori)
+Sezione II - Disposizioni in materia di esternalizzazione di funzioni o attività essenziali 
+o importanti e di funzioni fondamentali
+Art. 62 (Esternalizzazione di funzioni o attività essenziali o importanti) 
+Art. 63 (Esternalizzazione delle funzioni fondamentali)
+Sezione III - Accordi di esternalizzazione di funzioni o attività essenziali o importanti e 
+funzioni fondamentali
+Art. 64 (Accordi di esternalizzazione delle funzioni o attività essenziali o importanti e delle funzioni 
+fondamentali)Sezione IV - Controlli dell’esternalizzazione
+Art. 65 (Controllo sulle funzioni o attività esternalizzate) 
+Art. 66 (Poteri di intervento dell’IVASS)
+Sezione V - Obblighi di comunicazione all’IVASS
+Art. 67 (Comunicazioni in caso di esternalizzazione di funzioni o attività essenziali o importanti) 
+Art. 68 (Comunicazioni in caso di esternalizzazione delle funzioni fondamentali)
+Art. 69 (Comunicazioni in caso di esternalizzazione di altre attività)
+PARTE III - Sistema di governo societario di 
+gruppo Titolo I – Principi generali
+Art. 70 (Elementi ed obiettivi del sistema di governo societario di gruppo)
+Titolo II – Ruolo degli organi sociali a livello di gruppo
+Art. 71 (Organo amministrativo dell’ultima società controllante italiana) 
+Art. 72 (Comitati consiliari)
+Art. 73 (Alta direzione dell’ultima società controllante italiana) 
+Art. 74 (Organo di controllo)
+Art. 75 (Formalizzazione degli atti)
+Titolo III - Disciplina del sistema di governo societario di gruppo 
+Capo I - Sistema di controllo interno di gruppo
+Art. 76 (Obiettivi del sistema di controllo interno di gruppo) 
+Art. 77 (Cultura del controllo interno di gruppo)
+Art. 78 (Attività di controllo e separazione dei compiti)
+Art. 79 (Flussi informativi e canali di comunicazione di gruppo)
+Capo II - Sistema di gestione dei rischi di gruppo
+Art. 80 (Obiettivi del sistema di gestione dei rischi di gruppo) 
+Art. 81 (Obiettivo di solvibilità di gruppo)
+Art. 82 (Individuazione e valutazione dei rischi a livello di gruppo)
+Art. 83 (Caratteristiche del piano di emergenza rafforzato di un gruppo rilevante a fini di stabilità 
+finanziaria)
+Art. 84 (Verifica del piano di emergenza rafforzato di gruppo rilevante a fini di stabilità finanziaria)Capo III - Riassicurazione di gruppo e altre tecniche di mitigazione del rischio
+Art. 85 (Politica di riassicurazione e delle ulteriori tecniche di mitigazione del rischio di gruppo)
+Capo IV - Gestione del capitale di gruppo
+Art. 86 (Principi della politica di gestione del capitale di gruppo)
+Capo V - Requisiti di professionalità, onorabilità, indipendenza a livello di
+gruppo 
+Art. 87 (Requisiti di professionalità, onorabilità e indipendenza a livello di gruppo) 
+Capo VI - Funzioni fondamentali di gruppo
+Art. 88 (Caratteristiche delle funzioni fondamentali di gruppo)
+Art. 89 (Obiettivi e compiti della funzione di gestione dei rischi a livello di gruppo) 
+Art. 90 (Obiettivi e compiti della funzione di verifica della conformità di gruppo) 
+Art. 91 (Obiettivi e compiti della funzione di revisione interna di gruppo)
+Art. 92 (Obiettivi e compiti della funzione attuariale di gruppo)
+Capo VII - Politiche di remunerazione di gruppo
+Art. 93 (Caratteristiche delle politiche di remunerazione di gruppo)
+Capo VIII –Disposizioni in materia di esternalizzazione
+Art. 94 (Esternalizzazione a livello di gruppo)
+PARTE IV – Disposizioni finali 
+Titolo I - Disposizioni transitorie e finali
+Art. 95 (Disposizioni transitorie) 
+Art. 96 (Abrogazioni)
+Art. 97 (Pubblicazione ed entrata in vigore)
+Elenco degli 
+allegati
+Allegato 1
+Allegato 2
+Allegato 3
+Allegato 42
+ 
+2 Allegato inserito dall’articolo 2, comma 13 del Provvedimento IVASS n. 142/2024.PARTE I
+Disposizioni di carattere generale
+Art. 1 
+(Fontinormative)
+1. Il Regolamento è adottato ai sensi degli articoli 5, comma 2, 30, comma 7, 30-septies, 
+comma 4, 190, comma 1, 191, comma 1, lettere b. 1), c), e) ed s), 213, comma 2, 214-
+bis, comma 1, 215-bis, comma 1, del decreto legislativo 7 settembre 2005, n. 209, come 
+modificato dal decreto legislativo 12 maggio 2015, n. 74.
+Art. 2 
+(Definizioni)
+1. Ai fini del presente Regolamento valgono le definizioni dettate dal decreto legislativo 7, 
+settembre 2005, n. 209 come novellato dal decreto legislativo 12 maggio 2015, n. 74 
+attuativo della direttiva n. 2009/138/CE e dal Regolamento delegato 2015/35 della 
+Commissione europea. In aggiunta si intende per:
+a) “alta direzione”: l’amministratore delegato, il direttore generale nonché la dirigenza 
+responsabile ad alto livello del processo decisionale e di attuazione delle strategie;
+b) “Atti delegati”: il Regolamento delegato 2015/35 della Commissione del 10 ottobre
+2014, che integra la direttiva n. 2009/138/CE in materia di accesso ed esercizio delle
+attività di assicurazione e riassicurazione;
+c) “attività o funzione essenziale o importante”: attività o funzione la cui mancata o 
+anomala esecuzione comprometterebbe gravemente la capacità dell’impresa di 
+continuare a conformarsi alle condizioni richieste per la conservazione
+dell’autorizzazione all’esercizio, oppure i risultati finanziari, la stabilità dell’impresa o 
+la continuità e qualità dei servizi verso gli assicurati;
+d) “componente variabile”: la componente della retribuzione concessa sulla base dei 
+risultati conseguiti, comprensiva di bonus, premi e altre forme incentivanti;
+e) “Codice”: il decreto legislativo 7 settembre 2005, n. 209 come modificato dal decreto
+legislativo 12 maggio 2015, n. 74;
+f) “cyber security aziendale”: condizione per la quale l’insieme delle infrastrutture 
+informatiche interconnesse, utilizzate dall’impresa, comprensivo di hardware, 
+software, dati e utenti, nonché delle relazioni logiche stabilite tra di essi, risulti protetto 
+grazie all’adozione di idonee misure di sicurezza fisica, logica e procedurale, rispetto ad eventi, di natura volontaria o accidentale, consistenti nell’acquisizione e nel 
+trasferimento indebito di dati, nella loro modifica o distruzione illegittima, ovvero nel 
+controllo indebito, danneggiamento, distruzione o blocco del regolare funzionamento 
+delle reti e dei sistemi informativi o dei loro elementi costitutivi;
+g) “Direttiva Solvency II”: la direttiva 2009/138/CE del Parlamento europeo e del 
+Consiglio del 25 novembre 2009 (Solvibilità II);
+h) “grave incidente di sicurezza informatica”: un evento, anche a seguito di ripetuti 
+incidenti di minore entità, che implica la violazione o l’imminente minaccia di violazione 
+delle norme e delle prassi aziendali in materia di sicurezza da cui derivi almeno una 
+delle seguenti conseguenze: i) perdite economiche elevate o prolungati disservizi; ii) 
+disservizi per la clientela e le controparti, considerati rilevanti sulla base del numero 
+dei clienti o controparti potenzialmente coinvolti e dell’ammontare a rischio; iii) il rischio 
+di inficiare la capacità dell’impresa di conformarsi alle condizioni e agli obblighi 
+regolamentari;
+i) “organo amministrativo”: il consiglio di amministrazione o, ove non diversamente 
+specificato, nelle imprese che hanno adottato il sistema di cui all’articolo 2409-octies 
+del codice civile, il consiglio di gestione ovvero, per le sedi secondarie, il 
+rappresentante generale;
+l) “organo di controllo”: il collegio sindacale o, nelle imprese che hanno adottato un 
+sistema diverso da quello di cui all’articolo 2380, comma 1, del codice civile, il consiglio 
+di sorveglianza o il comitato per il controllo sulla gestione;
+l-bis) “organo competente”: l'organo del quale l'esponente è componente; per i titolari delle 
+funzioni fondamentali e per il direttore generale, l'organo che conferisce il rispettivo 
+incarico o ufficio; nelle imprese che adottano il sistema monistico di amministrazione 
+e controllo, il comitato per il controllo sulla gestione per i componenti del comitato 
+stesso3
+; 
+m) “personale rilevante”: i direttori generali, i dirigenti con compiti strategici, i titolari e il 
+personale di livello più elevato delle funzioni fondamentali e le altre categorie del 
+personale la cui attività può avere un impatto significativo sul profilo di rischio 
+dell’impresa, identificato dall’impresa, in base a scelte motivate ed adeguatamente 
+formalizzate, nel documento di cui all’articolo 5, comma 2, lettera i), punto i);
+m-bis) “Regolamento (UE) 2019/2088”: il Regolamento (UE) 2019/2088 del Parlamento 
+europeo e del Consiglio del 27 novembre 2019 relativo all’informativa sulla 
+sostenibilità nel settore dei servizi finanziari;4
+m-ter) “rischi di sostenibilità”: rischi di sostenibilità ai sensi dell’articolo 1, punto 55-quater, del 
+ 
+3 Lettera inserita dall’articolo 2, comma 1, lett. b) del Provvedimento IVASS n. 142/2024.
+4 Lettera inserita dall’articolo 2, comma 1, lett. a) del Provvedimento IVASS n. 131/2023.Regolamento delegato (UE) 2015/35;5
+m-quater) “Regolamento requisiti esponenti”: il decreto del Ministero dello sviluppo economico 
+del 2 maggio 2022, n. 88, recante il Regolamento in materia di requisiti e criteri di idoneità 
+allo svolgimento dell’incarico degli esponenti aziendali e di coloro che svolgono funzioni 
+fondamentali ai sensi dell’articolo 76, del Codice6
+;
+n) “rischi emergenti”: i rischi di nuova insorgenza o sviluppo, difficili da quantificare e 
+potenzialmente significativi per l’impresa. Sono tali anche i rischi di cui all’articolo 4,
+comma 4, del Regolamento di attuazione degli articoli 30-ter e 215-ter del Codice 
+recante disposizioni in materia di valutazione interna del rischio e della solvibilità 
+dell’impresa;
+o) “rischi significativi”: si intendono per tali i rischi di cui all’articolo 4, comma 3, del 
+Regolamento di attuazione degli articoli 30-ter e 215-ter del Codice recante 
+disposizioni in materia di valutazione interna del rischio e della solvibilità dell’impresa;
+p) “S.E.E.”: lo Spazio Economico Europeo di cui all’accordo di estensione della 
+normativa dell’Unione europea agli Stati appartenenti all’Associazione europea di 
+libero scambio, firmato ad Oporto il 2 maggio 1992 e ratificato con legge 28 luglio 
+1993, n. 300;
+q) “società quotate”: le società quotate di cui all’articolo 119 del decreto legislativo 24 
+febbraio 1998, n. 58;
+r) “società di revisione”: il revisore esterno incaricato dell’attività di revisione di cui 
+all’articolo 102 del Codice o alle disposizioni attuative di cui agli articoli 47-septies, 
+comma 7, e 191, comma 1, lettera b), punto 3, del Codice;
+s) “stress test”: analisi finalizzata a valutare l’impatto sulla situazione finanziaria delle 
+imprese di andamenti sfavorevoli dei fattori di rischio, singolarmente considerati o 
+combinati in un unico scenario;
+t) “ultima società controllante italiana”: la società di cui all’articolo 210, comma 2, del 
+Codice o la società individuata dall’IVASS ai sensi dell’articolo 210, comma 3, del 
+Codice.
+Art. 3
+(Ambito di applicazione)
+1. Le disposizioni del presente Regolamento si applicano:
+a) alle imprese di assicurazione e di riassicurazione con sede legale nel territorio della 
+RepubblicaItaliana;
+ 
+5 Lettera inserita dall’articolo 2, comma 1, lett. b) del Provvedimento IVASS n. 131/2023.
+6 Lettera inserita dall’articolo 2, comma 1, lett. a) del Provvedimento IVASS n. 142/2024.b) alle sedi secondarie nel territorio della Repubblica Italiana di imprese di assicurazione e 
+di riassicurazione con sede legale in uno Stato terzo;
+c) alle imprese di riassicurazione con sede legale nel territorio della Repubblica Italiana;
+d) alle ultime società controllanti italiane, limitatamente alle disposizioni di cui alle Parti I, III 
+e IV. Se tali società sono a loro volta controllate da un’impresa di assicurazione o 
+riassicurazione, una società di partecipazione assicurativa, o di partecipazione 
+finanziaria mista con sede in uno Stato membro, le disposizioni in argomento si applicano 
+nell’ipotesi in cui l’IVASS applichi la vigilanza a livello del sottogruppo nazionale, ai sensi 
+dell’articolo 220-bis, comma 3, del Codice e dell’articolo 12 delle relative disposizioni di
+attuazione in materia di vigilanza sul gruppo.
+PARTE II
+Sistema di governo societario 
+Titolo I – Principi generali
+Art. 4
+(Obiettivi del sistema di governo societario)
+1. Ai fini di cui all’articolo 30 del Codice, le imprese si dotano di un adeguato sistema di 
+governo societario, proporzionato alla natura, alla portata e alla complessità dei rischi, 
+attuali e prospettici, inerenti all’attività svolta, operando a tali fini scelte applicative 
+adeguatamente formalizzate e motivate. Tale sistema assicura, mediante un efficace 
+sistema di controllo interno e gestione dei rischi di cui agli articoli 10 e 17 del presente 
+Regolamento:
+a) l’efficienza e l’efficacia dei processi aziendali;
+b) l’identificazione, la valutazione anche prospettica, la gestione e l’adeguato controllo dei 
+rischi, in coerenza con gli indirizzi strategici e la propensione al rischio dell’impresa 
+anche in un’ottica di medio-lungo periodo;
+c) la tempestività del sistema di reporting delle informazioni aziendali nonché
+d) l’attendibilità e l’integrità delle informazioni contabili e gestionali;
+e) la salvaguardia del patrimonio anche in un’ottica di medio-lungo periodo;
+f) la conformità dell’attività dell’impresa alla normativa vigente, alle direttive e alle procedure
+aziendali.
+2. I presidi relativi al sistema di governo societario coprono ogni tipologia di rischio aziendale, 

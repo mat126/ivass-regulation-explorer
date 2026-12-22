@@ -38,10 +38,20 @@ def tokenize(text: str) -> list[str]:
     return [stem(t) for t in TOKEN_RE.findall(fold(text)) if t not in STOPWORDS]
 
 
+def excerpt_text(act: dict) -> str:
+    """Text of the PDF excerpts that is searched too: scope, reasons, operative part, article titles."""
+    ex = act.get("excerpt") or {}
+    if ex.get("status") != "ok":
+        return ""
+    parts = [(ex.get("scope") or {}).get("text") or "", *(ex.get("purpose") or []),
+             (ex.get("operative") or {}).get("text") or "", *(x["title"] for x in ex.get("articles") or [])]
+    return "\n".join(p for p in parts if p)
+
+
 def doc_text(act: dict) -> str:
     kind = "regolamento" if act["kind"] == "regolamento" else "provvedimento"
     expl = (act.get("explanation") or {}).get("it") or ""
-    return f"{kind} {act['authority']} {act['number']} {act.get('year') or ''}\n{act.get('title') or ''}\n{expl}"
+    return f"{kind} {act['authority']} {act['number']} {act.get('year') or ''}\n{act.get('title') or ''}\n{expl}\n{excerpt_text(act)}"
 
 
 class BM25:

@@ -1,0 +1,252 @@
+1
+REGOLAMENTO N. 7 DEL 13 LUGLIO 2007
+REGOLAMENTO CONCERNENTE GLI SCHEMI PER IL BILANCIO DELLE IMPRESE DI
+ASSICURAZIONE E DI RIASSICURAZIONE CHE SONO TENUTE ALL'ADOZIONE DEI
+PRINCIPI CONTABILI INTERNAZIONALI DI CUI AL TITOLO VIII (BILANCIO E
+SCRITTURE CONTABILI), CAPO I (DISPOSIZIONI GENERALI SUL BILANCIO), CAPO
+II (BILANCIO DI ESERCIZIO), CAPO III (BILANCIO CONSOLIDATO) E CAPO V
+(REVISIONE LEGALE DEI CONTI 1 DEL DECRETO LEGISLATIVO 7 SETTEMBRE 2005,
+N. 209 – CODICE DELLE ASSICURAZIONI PRIVATE
+MODIFICATO ED INTEGRATO DAL PROVVEDIMENTO ISVAP N. 2784 DELL’8 MARZO
+2010, DAL PROVVEDIMENTO IVASS N. 14 DEL 28 GENNAIO 2014, DAL
+PROVVEDIMENTO IVASS N. 21 DEL 21 OTTOBRE 2014, DAL PROVVEDIMENTO IVASS
+N. 29 DEL 27 GENNAIO 2015, DAL PROVVEDIMENTO IVASS N. 53 DEL 6 DICEMBRE
+2016, DAL PROVVEDIMENTO IVASS N. 74 DELL’8 MAGGIO 2018, DAL
+PROVVEDIMENTO IVASS N. 109 DEL 27 GENNAIO 2021, DAL PROVVEDIMENTO IVASS 
+N. 121 DEL 7 GIUGNO 2022, DAL PROVVEDIMENTO IVASS N. 152 DEL 26 NOVEMBRE 
+2024 E DAL PROVVEDIMENTO IVASS N. 172 DEL 2 SETTEMBRE 2026.
+LE MODIFICHE O INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+VISTA la legge 12 agosto 1982, n. 576, recante la riforma della vigilanza sulle 
+assicurazioni e le successive disposizioni modificative ed integrative;
+VISTO il decreto legislativo 28 febbraio 2005, n. 38, recante l’esercizio delle opzioni 
+previste dall'articolo 5 del regolamento (CE) n. 1606/2002 del Parlamento Europeo e del 
+Consiglio del 19 luglio 2002 relativo all’applicazione dei principi contabili internazionali 
+(IAS/IFRS);
+VISTO il decreto legislativo 30 maggio 2005, n. 142, recante attuazione della direttiva 
+2002/87/CE relativa alla vigilanza supplementare sugli enti creditizi, sulle imprese di 
+assicurazione e sulle imprese di investimento appartenenti ad un conglomerato finanziario, 
+nonché all'istituto della consultazione preliminare in tema di assicurazioni;
+VISTO il decreto legislativo 7 settembre 2005, n. 209, approvativo del Codice delle 
+Assicurazioni Private;
+VISTO il Provvedimento ISVAP 1 aprile 1998, n. 845 riguardante le istruzioni di 
+carattere esplicativo e applicativo in merito alla certificazione del bilancio delle imprese di 
+assicurazione per la parte relativa agli adempimenti dell’attuario revisore;
+VISTO il Provvedimento ISVAP 4 dicembre 1998, n. 1059-G riguardante i moduli di 
+vigilanza da allegare al bilancio di esercizio e consolidato delle imprese di assicurazione e 
+riassicurazione;
+VISTO il Provvedimento ISVAP 5 febbraio 1999, n. 1111 riguardante l’individuazione 
+dei soggetti tenuti alla redazione del bilancio consolidato, a fini di vigilanza, ai sensi dell’articolo 
+1 Titolo modificato dall’articolo 30 del Provvedimento IVASS n. 53 del 6 dicembre 2016.2
+62, comma 1, del decreto legislativo 26 maggio 1997, n. 173;
+VISTO il Provvedimento ISVAP 6 luglio 1999, n. 1207-G riguardante la relazione 
+semestrale delle imprese di assicurazione e riassicurazione;
+VISTO il Provvedimento ISVAP 10 aprile 2003, n. 2184 recante modifiche ai 
+provvedimenti ISVAP 4 dicembre 1998, n. 1059-G e 6 luglio 1999, n. 1207-G;
+VISTO il Provvedimento ISVAP 22 dicembre 2005, n. 2404 riguardante le disposizioni 
+in materia di forme tecniche del bilancio consolidato redatto in base ai principi contabili 
+internazionali;
+VISTO il Provvedimento ISVAP 10 agosto 2006, n. 2460 riguardante le disposizioni in 
+materia di relazione semestrale e in materia di moduli di vigilanza da allegare al bilancio 
+consolidato;
+RITENUTA la necessità di fornire indicazioni in ordine agli schemi che le imprese 
+devono adottare nella redazione dei bilanci di esercizio in base ai principi contabili internazionali, 
+in modo da garantire un adeguato livello di comparabilità dei dati di settore, in conformità 
+all'articolo 90, commi 1 e 4, del decreto legislativo 7 settembre 2005, n. 209;
+RITENUTA la necessità di fornire un quadro regolamentare omogeneo in ordine agli 
+schemi, già emanati, che le imprese devono adottare nella redazione dei bilanci consolidati e 
+nella redazione, a fini di vigilanza, della relazione semestrale e della relazione semestrale 
+consolidata in base ai principi contabili internazionali, in conformità all'articolo 90, commi 1, 2 e 
+4, del decreto legislativo 7 settembre 2005, n. 209;
+RITENUTA la necessità di fornire indicazioni al revisore legale o alla società di 
+revisione legale in ordine alle modalità per il rilascio del giudizio in merito alla sufficienza delle 
+riserve tecniche, in conformità all’articolo 102, comma 2 del decreto legislativo 7 settembre 2005, 
+n. 209, e all’articolo 190, commi 1 e 2, del decreto legislativo 7 settembre 2005, n. 2092
+;
+CONSIDERATO che la formulazione del giudizio sulla sufficienza delle riserve 
+tecniche da parte del revisore legale o della società di revisione legale, ai sensi dell’articolo 102, 
+comma 2 del decreto legislativo 7 settembre 2005, n. 209, costituisce un incarico autonomo e 
+differente da quello relativo allo svolgimento della revisione legale3
+.
+adotta il seguente:
+REGOLAMENTO
+INDICE
+Titolo I – Disposizioni di carattere generale
+Art. 1 (Fonti normative)
+Art. 2 (Definizioni)
+Art. 3 (Ambito di applicazione)
+Art. 4 (Principi di redazione)
+2 Ritenuta modificata dall’articolo 31, comma 1, del Provvedimento IVASS n. 53 del 6 dicembre 2016.
+3 Considerato inserito dall’articolo 31, comma 2, del Provvedimento IVASS n. 53 del 6 dicembre 2016.3
+Art. 5 (Vigilanza prudenziale)
+Titolo II – Bilancio di esercizio e relazione semestrale IAS/IFRS
+Capo I – Disposizioni di carattere generale
+Art. 6 (Imprese obbligate)
+Capo II – Bilancio di esercizio IAS/IFRS
+Art. 7 (Bilancio di esercizio IAS/IFRS)
+Art. 8 (Informativa in materia di condizioni di esercizio) (abrogato)
+Art. 9 (Relazione del revisore legale o della società di revisione)
+Art. 10 (Area di intervento e relazione del revisore legale o della società di revisione)
+Art. 11 (Resoconto analitico del revisore legale o della società di revisione)
+Art. 11-bis (Riserve tecniche e giudizio della funzione attuariale)
+Art. 12 (Trasmissione all’IVASS del bilancio di esercizio IAS/IFRS)
+Capo III – Relazione semestrale IAS/IFRS
+Art. 13 (Relazione semestrale IAS/IFRS)
+Art. 14 (Termine di approvazione)
+Art. 15 (Relazione della società di revisione) (abrogato)
+Art. 16 (Osservazioni del collegio sindacale)
+Art. 17 (Giudizio dell’attuario incaricato) (abrogato)
+Art. 18 (Trasmissione all’IVASS della relazione semestrale IAS/IFRS)
+Titolo III – Bilancio consolidato e relazione semestrale consolidata
+Capo I – Disposizioni di carattere generale
+Art. 19 (Imprese obbligate)
+Art. 20 (Imprese obbligate a esclusivi fini di vigilanza)
+Art. 21 (Imprese esonerate)
+Art. 22 (Area di consolidamento)
+Art. 23 (Obblighi delle imprese controllate)
+Capo II – Bilancio consolidato
+Art. 24 (Bilancio consolidato)
+Art. 25 (Relazione del revisore legale o della società di revisione)
+Art. 26 (Informazioni aggiuntive relative al bilancio consolidato)
+Art. 27 (Trasmissione all’IVASS del bilancio consolidato)
+Capo III – Relazione semestrale consolidata
+Art. 28 (Relazione semestrale consolidata)
+Art. 29 (Termine di approvazione)
+Art. 30 (Relazione della società di revisione) (abrogato)
+Art. 31 (Trasmissione all’IVASS della relazione semestrale consolidata)
+Titolo IV – Disposizioni transitorie e finali
+Art. 32 (Abrogazioni)4
+Art. 33 (Modifiche al provvedimento ISVAP 1 aprile 1998, n. 845)
+Art. 34 (Modifiche al provvedimento ISVAP 6 luglio 1999, n. 1207-G)
+Art. 35 (Entrata in vigore)
+Art. 36 (Pubblicazione)
+Titolo I
+Disposizioni di carattere generale
+Art. 1
+(Fonti normative)4
+1. Il presente Regolamento è adottato ai sensi degli articoli 5, comma 2, 90, commi 1 e 2,
+98, 102, comma 2, 190 e 191, comma 1, lettere h) e i), del decreto legislativo 7 settembre
+2005, n. 209 e successive modifiche e integrazioni.
+Art. 2
+(Definizioni)5
+1. Ai fini del presente Regolamento valgono le definizioni adottate dal decreto legislativo
+7 settembre 2005, n. 209 e successive modifiche e integrazioni. In aggiunta, si intende:
+a) (abrogata);
+b) “bilancio di esercizio”: il bilancio redatto in conformità al decreto legislativo 26
+maggio 1997, n. 173;
+c) “bilancio di esercizio IAS/IFRS”: il bilancio redatto in conformità ai principi
+contabili internazionali;
+d) “Codice o decreto”: il decreto legislativo 7 settembre 2005, n. 209 e 
+successive modifiche e integrazioni;
+d-bis) “corrette tecniche attuariali”: metodi attuariali normalmente applicati dalla
+professione attuariale, secondo le migliori pratiche e principi riconosciuti in
+ambito internazionale e nazionale, nonché nel rispetto dei principi di cui al
+presente Regolamento;
+e) “relazione semestrale IAS/IFRS”: la relazione sull’andamento della gestione
+dell’impresa relativa al primo semestre dell’esercizio redatta in conformità ai
+principi contabili internazionali;
+f) “società di revisione”: la società iscritta nell’albo speciale previsto dal decreto
+legislativo 24 febbraio 1998, n. 58 incaricata della revisione contabile del
+bilancio;
+f-bis) “sufficienza delle riserve tecniche”: si considerano sufficienti le riserve tecniche,
+determinate secondo corrette tecniche attuariali, che conducano ad una
+valutazione prudente che consenta di far fronte agli impegni derivanti dai
+contratti di assicurazione, per quanto ragionevolmente prevedibile;
+g) (abrogata);
+g-bis) (abrogata);
+g-ter) “ISVAP” o “Autorità” o “IVASS”: l’Istituto per la vigilanza sulle assicurazioni
+private e di interesse collettivo6
+.
+4 Articolo modificato dall’articolo 32 del Provvedimento IVASS n. 53 del 6 dicembre 2016 e dall’articolo 1 del Provvedimento 
+IVASS n. 121 del 7 giugno 2022.
+5 Articolo modificato dall’articolo 33 del Provvedimento IVASS n. 53 del 6 dicembre 2016 e dall’articolo 2 del Provvedimento 
+IVASS n. 121 del 7 giugno 2022 ove non diversamente indicato.
+6 Lettera inserita dall’articolo 37, comma 1, lettera b), del Provvedimento IVASS n. 21 del 21 ottobre 2014.5
+Art. 3
+(Ambito di applicazione)7
+1. Il presente Regolamento si applica, secondo le disposizioni di carattere generale di cui al
+capo I dei titoli II e III del presente Regolamento,
+a) alle imprese di cui all’articolo 88 comma 1 del Codice;
+b) alle imprese di cui all’articolo 95 comma 2 del Codice;
+c) alle imprese di partecipazione finanziaria mista di cui all’art. 95 comma 2-bis
+del Codice8
+;
+c-bis) alle imprese di partecipazione finanziaria mista diverse da quelle di cui alla
+precedente lett. c) a capo di un conglomerato finanziario9
+;
+che adottano i principi contabili internazionali nella redazione del bilancio di esercizio
+IAS/IFRS, della relazione semestrale IAS/IFRS, del bilancio consolidato e della relazione
+semestrale consolidata.
+2. Le imprese di cui al primo comma, punto a), che non adottano i principi contabili
+internazionali continuano ad applicare nella redazione del bilancio di esercizio e della
+relazione semestrale le disposizioni di cui al decreto legislativo 26 maggio 1997, n. 173,
+al provvedimento ISVAP 1 aprile 1998, n. 845 e al provvedimento ISVAP 6 luglio 1999
+n. 1207-G10
+.
+2-bis. L’IVASS può individuare, in presenza di uno specifico accordo di coordinamento con le
+altre Autorità competenti rilevanti, i casi in cui una o più disposizioni adottate ai sensi del
+presente Regolamento non si applicano all’impresa di partecipazione finanziaria mista11
+.
+Art. 4
+(Principi di redazione)12
+1. Le imprese di cui all'articolo 3, comma 1, del presente Regolamento seguono le Istruzioni
+contenute nell’allegato 1
+13 per la compilazione delle voci e delle tabelle di cui agli allegati 
+2 e 3. Tali istruzioni di norma indicano, per ciascuna voce e tabella, il riferimento ai principi 
+contabili internazionali attualmente in vigore. Detti riferimenti devono intendersi
+automaticamente aggiornati in virtù delle successive modifiche introdotte
+nell’ordinamento comunitario ai sensi del Regolamento (CE) n. 1606/2002 del Parlamento
+Europeo e del Consiglio del 19 luglio 2002.
+7 Articolo modificato dall’articolo 34 del Provvedimento IVASS n. 53 del 6 dicembre 2016 ove non diversamente indicato.
+8 Lettera modificata dall’articolo 38, comma 1, lettera a), del Provvedimento IVASS n. 21 del 21 ottobre 2014. La precedente 
+versione recitava: “alle società di partecipazione finanziaria mista di cui all’articolo 1, lettera v), del decreto legislativo 30 
+maggio 2005, n.142 a capo di un conglomerato finanziario per il quale l’ISVAP è stato individuato come coordinatore ai sensi 
+del medesimo decreto”.
+9 Lettera inserita dall’articolo 38, comma 1, lettera b), del Provvedimento IVASS n. 21 del 21 ottobre 2014.
+10 I provvedimenti ISVAP 1 aprile 1998, n. 845 e 6 luglio 1999 n. 1207-G sono stati abrogati dal Regolamento ISVAP 4 aprile 
+2008, n. 22.
+11 Comma inserito dall’articolo 38, comma 1, lettera c), del Provvedimento IVASS n. 21 del 21 ottobre 2014.
+12 Articolo modificato dall’articolo 35 del Provvedimento IVASS n. 53 del 6 dicembre 2016, dagli articoli 3 e 12 del 
+Provvedimento IVASS n. 121 del 7 giugno 2022, dall’articolo 1 del Provvedimento IVASS n. 172 del 2 settembre 2026 ove 
+non diversamente indicato.
+13 L’allegato 1 è stato modificato dall’articolo 1 del Provvedimento ISVAP n. 2784 dell’8 marzo 2010, dall’articolo 1 del 
+Provvedimento IVASS n. 14 del 28 gennaio 2014, dall’articolo 43 del Provvedimento IVASS n. 21 del 21 ottobre 2014, 
+successivamente sostituito dall’articolo 5 del Provvedimento IVASS n. 29 del 27 gennaio 2015 e modificato dall’articolo 1 del 
+Provvedimento IVASS n. 152 del 26 novembre 2024 e dall’articolo 8, comma 1, lettera a), del Provvedimento IVASS n. 172
+del 2 settembre 2026.6
+2. (abrogato)
+2-bis. (abrogato)
+2-ter. (abrogato)
+2-quater. (abrogato)
+3. Le imprese di cui all'articolo 3, comma 1, del presente Regolamento conservano, secondo
+le disposizioni di cui all’articolo 2220 del codice civile, le evidenze gestionali interne
+relative agli importi del bilancio di esercizio IAS/IFRS, della relazione semestrale
+IAS/IFRS, del bilancio consolidato e della relazione semestrale consolidata non
+direttamente rilevabili dalla contabilità.
+4. Le imprese di cui all'articolo 3, comma 1, del presente Regolamento trasmettono
+all’IVASS le informazioni contenute negli schemi del bilancio seguendo le istruzioni per la 
+trasmissione informatica dei dati fornite dall’IVASS.
+Art. 5
+(Vigilanza prudenziale)
+1. Al fine di salvaguardare l’efficacia degli istituti prudenziali attualmente in vigore, resta
+ferma la facoltà dell’ISVAP di richiedere alle imprese di cui all'articolo 3, comma 1, del
+presente Regolamento che adottano i principi contabili internazionali, i dati e le informazioni
+integrative nonché la documentazione necessaria all’espletamento delle proprie funzioni
+istituzionali.
+Titolo II
+Bilancio di esercizio e relazione semestrale IAS/IFRS
+Capo I
+Disposizioni di carattere generale
+Art. 6
+(Imprese obbligate)14
+1. Le imprese di cui all’articolo 3, comma 1, lettera a) del presente Regolamento che, in
+base all’articolo 91, comma 1, del Codice, redigono il bilancio e la relazione semestrale in
+conformità ai principi contabili internazionali, seguono la disciplina prevista nel presente
+titolo.
+Capo II
+Bilancio di esercizio IAS/IFRS
+Art. 7
+(Bilancio di esercizio IAS/IFRS)15
+14 Articolo modificato dall’articolo 36 del Provvedimento IVASS n. 53 del 6 dicembre 2016.
+15 Articolo modificato dall’articolo 37 del Provvedimento IVASS n. 53 del 6 dicembre 2016 ove non diversamente indicato e 
+succesivamente modificato dall’articolo 2 del Provvedimento IVASS n. 74 dell’8 maggio 2018, dagli articoli 4 e 12 del 
+Provvedimento IVASS n. 121 del 7 giugno 2022 e dall’articolo 2 del Provvedimento IVASS n. 172 del 2 settembre 2026.

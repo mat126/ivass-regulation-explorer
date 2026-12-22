@@ -1,6 +1,82 @@
 # Changelog
 
-## Unreleased
+## 0.2.2 - 2026-12-22 (after the first sample check)
+
+A random sample of 30 acts (not used to write the rules) was checked by hand against the PDFs
+on version 0.2.0: errors in 6 of 18 scope excerpts, 3 of 15 CAP lists, 3 of 17 reason lists and
+7 of 30 article lists (two of these were caused by the checking sheet, which cut long lists).
+Those 30 acts have now been used to fix the rules, so a new sample is needed for the final
+measurement. Extractor version 3.
+
+- **Cut of the excerpts:** never after a paragraph number ("3.") or an abbreviation ("n.", "art.",
+  "lett."); if no sentence ends within the limit, the first end within 1.6 times the limit, then
+  the last comma. Reason clauses up to 600 characters.
+- **CAP articles:** when "Fonti normative" first cites another law and then the CAP, the list
+  starts after the other law (Reg. IVASS 6/2014 showed "22, 18, 2012"); "lettera b), numero 2
+  e 216-ter" keeps 216-ter (Reg. IVASS 14 and 15/2015); a second CAP reference in the same
+  article is read from the right position.
+- **Reasons:** only CONSIDERATO, RITENUTO and RAVVISATO clauses, as stated in the documentation;
+  TENUTO CONTO, PRESO ATTO and similar are no longer shown.
+- **Footnotes:** a note number alone on its line ("7" / "Lettera inserita ...") is recognised,
+  and a note marker printed after a number is removed ("n. 1429;" -> "n. 142;", "n. 2092" -> "n. 209").
+- **Signatures** ("Per il Direttorio Integrato Il Presidente ...") no longer end up in an article.
+- **Headings:** "(Modifiche all'articolo 2, comma 1, lettera n), del Regolamento ...)" is no
+  longer cut at "lettera n"; "Art. 25-bis72" (note marker after the suffix) is read.
+- Checked and correct: article titles that differ between the index and the body of the act
+  (e.g. Reg. IVASS 21/2016, art. 14): the title of the body is used, as it should be.
+- 7 more real texts in the tests (82 tests).
+
+## 0.2.1 - 2026-12-22 (after the first complete reading of the PDFs)
+
+First complete run: 268 PDFs read, 265 acts with an excerpt, 3 PDFs without text (scans:
+Provv. ISVAP 1377/1999, 2171/2003, 2768/2009), 1 act without a PDF. The anomalies were checked
+on the text of 53 acts (`scripts/debug_excerpts.py`); extractor version 2.
+
+- **Wrong document** for 2 acts: the FAQ of Provv. IVASS 97/2020 and the technical specifications
+  of Reg. ISVAP 24/2008 were labelled by IVASS as text / consolidated text. Documents whose label
+  says FAQ, chiarimenti, caratteristiche tecniche, documento tecnico, allegato, istruzioni,
+  relazione and the like are now used only when there is nothing else.
+- **Footnotes:** a paragraph written "1 Le disposizioni ..." (number without the dot) at the
+  bottom of a page was taken for a footnote and cut (Reg. IVASS 5/2014). A footnote must now read
+  like an amendment note ("Lettera inserita ...", "Comma sostituito ...") or have its marker on the page.
+- **Titles without parentheses** ("Art. 1" / "Ambito di applicazione" on the next line), as in
+  many ISVAP provvedimenti: read when the act has no titled articles in parentheses.
+- **Inline "DISPONE:"** in the middle of a line (1990s provvedimenti): reasons and operative part are now found.
+- **Headings:** titles over up to five lines, "(Art. 2)", and articles whose heading is unreadable
+  in the body but present in the index.
+- **CAP articles:** ISVAP regulations that define "decreto" as the d.lgs. 209/2005 and write
+  "... del decreto." (e.g. Reg. ISVAP 36/2011, 33/2010).
+- **Scope:** titles such as "Fonti normative, finalità e ambito di applicazione" (Reg. IVASS 58/2025).
+- ISVAP letterhead and ".doc" page footers removed; the word "PROVVEDIMENTO" no longer opens the operative part.
+- Checked and correct: 8 regulations whose "Fonti normative" cite other laws (d.lgs. 231/2007,
+  decree-laws on accounting), long article titles.
+- Not fixable from the text: three provvedimenti whose PDF text is garbled (Provv. IVASS 7/2014
+  and 12/2014, Provv. ISVAP 9/2013) miss one article title.
+- New `scripts/debug_excerpts.py`: saves the text of chosen acts' PDFs from the cache.
+- 9 more real texts in the tests (76 tests).
+
+## 0.2.0 - 2026-12-22
+
+**Excerpts from the PDF of each act**, copied verbatim (no generated text):
+- regulations: the "Ambito di applicazione" / "Oggetto" / "Finalità" article, and the articles of
+  the CAP listed in "Fonti normative" (new filter "Articolo del CAP" in the catalogue);
+- all acts: the CONSIDERATO / RITENUTO clauses of the preamble, and the act's own articles
+  (number and title), without the index and without the articles quoted from an amended act;
+- provvedimenti without titled articles: the start of the operative part.
+
+Details:
+- PDF chosen per act: consolidated text for regulations, the act itself for provvedimenti.
+- Page headers and footers, page numbers and footnotes of the consolidated texts are removed.
+- A PDF is downloaded only for acts without an excerpt, when the document address or size changes,
+  or when the extractor version changes. A failed PDF does not stop the run and is retried next time.
+- The excerpts are in the act cards, in the search, in the Excel export and in the update report
+  (acts whose PDF has no text are listed there).
+- New option `--no-pdf`; new setting `excerpts` in `config/settings.json`.
+- New dependency `pypdfium2`; without it the excerpts are skipped and the rest works.
+- The first run after the upgrade reads about 270 PDFs (25-30 minutes); the workflow timeout is now 120 minutes.
+- Tests on the text of 14 real IVASS PDFs and on one real PDF; the search parity test covers the excerpts.
+
+**Web app in the HDI corporate colours.**
 
 - Web app in the HDI corporate colours. Verde HDI is used for accents, titles and the first chart
   series, and Verde Chiaro for the second; text is grigio antracite; the notice uses Rosso HDI,

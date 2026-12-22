@@ -227,3 +227,17 @@ button.linklike:hover { text-decoration: underline; }
 .doc-list li { margin: 2px 0; }
 .explanation { font-size: 13.5px; }
 .act-links { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; }
+
+/* ---------------------------------------------------------------- excerpts from the PDF */
+.block-text { border-left: 3px solid var(--accent); padding-left: 12px; }
+.ex-text { font-size: 13.5px; line-height: 1.55; }
+.ex-list { margin: 0; padding-left: 18px; }
+.ex-list li { margin: 2px 0; }
+.cap-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.cap-chip { font: inherit; font-size: 12px; border: 1px solid var(--border-strong); background: var(--surface-1); color: var(--accent-ink);
+            border-radius: 4px; padding: 0 6px; cursor: pointer; }
+.cap-chip:hover, .cap-chip:focus-visible { background: var(--accent-soft); }
+.ex-articles summary { cursor: pointer; color: var(--accent-ink); font-size: 13px; }
+.ex-art-list { list-style: none; margin: 4px 0 0; padding: 0; max-height: 280px; overflow: auto; font-size: 13px; }
+.ex-art-list li { margin: 1px 0; }
+.ex-note { margin: 8px 0 0; }

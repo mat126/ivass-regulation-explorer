@@ -1,0 +1,335 @@
+1
+REGOLAMENTO N. 36 DEL 31 GENNAIO 2011
+(ABROGATO SECONDO QUANTO PREVISTO DAL REGOLAMENTO IVASS N. 24 DEL 6 GIUGNO 2016)
+REGOLAMENTO CONCERNENTE LE LINEE GUIDA IN MATERIA DI INVESTIMENTI E DI ATTIVI A 
+COPERTURA DELLE RISERVE TECNICHE DI CUI AGLI ARTICOLI 38, COMMA 2, 39, COMMA 3, 40,
+COMMA 3, 42, COMMA 3 E 191, COMMA 1, LETTERA D) DEL DECRETO LEGISLATIVO 7 SETTEMBRE 
+2005, N. 209 - CODICE DELLE ASSICURAZIONI PRIVATE.
+MODIFICATO ED INTEGRATO DAL PROVVEDIMENTO ISVAP N. 2896 DEL 26 MAGGIO 2011, DAL PROVVEDIMENTO ISVAP 
+N. 2992 DEL 18 LUGLIO 2012, DAL PROVVEDIMENTO IVASS N. 17 DEL 15 APRILE 2014 E DAL PROVVEDIMENTO IVASS N. 
+22 DEL 21 OTTOBRE 2014. LE MODIFICHE O INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+L’ISVAP
+(Istituto per la vigilanza sulle assicurazioni private e di interesse collettivo)
+VISTA la legge 12 agosto 1982, n. 576 e successive modificazioni ed integrazioni, concernente 
+la riforma della vigilanza sulle assicurazioni;
+VISTO il decreto legislativo 7 settembre 2005, n. 209, e successive modificazioni ed 
+integrazioni, recante il Codice delle Assicurazioni Private;
+VISTO il Regolamento ISVAP n. 20 del 26 marzo 2008 recante disposizioni in materia di 
+controlli interni, gestione dei rischi, compliance ed esternalizzazione delle attività delle imprese 
+di assicurazione. 
+adotta il seguente:
+REGOLAMENTO
+INDICE
+PARTE I - Disposizioni di carattere generale
+Art. 1 (Fonti normative)
+Art. 2 (Definizioni)
+Art. 3 (Ambito di applicazione)
+PARTE II – Linee guida in materia di investimenti
+Titolo I – Politica degli investimenti
+Capo I – Disposizioni di carattere generale
+Art. 4 (Principi generali nella gestione degli investimenti) 2 
+Capo II – Ruolo degli organi sociali
+Art. 5 (Organo amministrativo) 
+Art. 6 (Alta direzione)
+Art. 7 (Organo di controllo)
+Capo III – Delibera quadro sugli investimenti
+Art. 8 (Oggetto della delibera)
+Art. 8 bis (Piano dei finanziamenti)
+Art. 8 ter (Potere di intervento dell’IVASS)
+Art. 9 (Obblighi informativi)
+Titolo II – Sistema dei controlli interni e gestione dei rischi sugli investimenti
+Art. 10 (Sistema dei controlli interni sull'area patrimoniale e finanziaria)
+Art. 11 (Sistema di gestione dei rischi di investimento)
+Art. 12 (Attività della funzione di risk management nell'area patrimoniale e finanziaria)
+Titolo III – Disposizioni in materia di utilizzo di strumenti finanziari derivati e di 
+operazioni su titoli assegnati al comparto durevole
+Art. 13 (Operazioni su strumenti finanziari derivati)
+Art. 14 (Classificazione del portafoglio titoli)
+Art. 15 (Operazioni su titoli assegnati al comparto durevole)
+PARTE III – Disposizioni in materia di copertura delle riserve tecniche 
+Titolo I – Disposizioni in materia di copertura delle riserve tecniche dell’assicurazione 
+diretta sulla vita di cui all’articolo 36 del decreto
+Art. 16 (Attività ammissibili)
+Art. 17 (Categoria A - Investimenti)
+Art. 18 (Categoria B - Crediti)
+Art. 19 (Categoria C - Altri Attivi)
+Art. 20 (Categoria D - Depositi)
+Art. 21 (Limiti comuni a più classi di attività)
+Titolo II – Disposizioni in materia di copertura delle riserve tecniche
+dell’assicurazione diretta diversa dall’assicurazione sulla vita di cui 
+all’articolo 37 del decreto
+Art. 22 (Attività ammissibili)
+Art. 23 (Categoria A - Investimenti)
+Art. 24 (Categoria B - Crediti)
+Art. 25 (Categoria C - Altri Attivi)
+Art. 26 (Categoria D - Depositi)
+Art. 27 (Limiti comuni a più classi di attività)3 
+Titolo III – Disposizioni comuni in materia di ammissibilità e di valutazione degli attivi a 
+copertura delle riserve tecniche di cui agli articoli 36 e 37 del decreto
+Capo I – Criteri di investimento e di valutazione
+Art. 28 (Criteri generali)
+Art. 29 (Localizzazione degli attivi a copertura delle riserve tecniche)
+Art. 30 (Inosservanza delle disposizioni e poteri dell’ISVAP)
+Art. 31 (Deroghe al rispetto del principio della congruenza)
+Art. 32 (Regole sulla congruenza per le imprese che esercitano attività assicurativa diversa 
+dall’assicurazione sulla vita)
+Capo II – Disposizioni in materia di utilizzo di strumenti finanziari derivati in relazione
+agli attivi a copertura delle riserve tecniche
+Art. 33 (Condizioni per l’utilizzo)
+Art. 34 (Criteri di valutazione)
+Titolo IV – Obblighi informativi
+Art. 35 (Comunicazioni periodiche relative alle coperture delle riserve tecniche del lavoro diretto)
+PARTE IV - Disposizioni finali
+Art. 36 (Altre disposizioni)
+Art. 37 (Abrogazioni)
+Art. 38 (Entrata in vigore) 
+Art. 39 (Pubblicazione)4 
+PARTE I
+Disposizioni di carattere generale
+Art. 1
+(Fonti normative)
+1. Il presente Regolamento è adottato ai sensi degli articoli 5, comma 2, 38, comma 2, 39, 
+comma 3, 40, comma 3, 42, comma 3 e 191, comma 1, lettera d) del decreto.
+Art. 2
+(Definizioni)
+1. Ai fini del presente Regolamento si intende per:
+a) “alta direzione”: l’amministratore delegato, il direttore generale, nonché l’alta dirigenza 
+che svolge compiti di sovrintendenza gestionale;
+b) “capogruppo”: l’impresa di assicurazione o di riassicurazione o l’impresa di 
+partecipazione assicurativa con sede legale in Italia come definita dall’articolo 83 del 
+decreto legislativo 7 settembre 2005 n. 209 e dalle relative disposizioni di attuazione;
+c) “decreto”: il decreto legislativo 7 settembre 2005, n. 209, recante il Codice delle 
+Assicurazioni Private;
+c-bis) “ECAI” o “agenzia esterna di valutazione del merito di credito”: un'agenzia di rating 
+creditizio registrata o certificata in conformità al regolamento (CE) n. 1060/2009 del 
+Parlamento europeo e del Consiglio o una banca centrale che emette rating creditizi 
+esenti dall'applicazione di tale regolamento;1
+d) “fondo comune di investimento”: l’Oicr costituito in forma di patrimonio autonomo, 
+suddiviso in quote, istituito e gestito da un gestore2
+;
+d-bis) “Organismo di investimento collettivo del risparmio” (Oicr): l’organismo istituito per la 
+prestazione del servizio di gestione collettiva del risparmio, il cui patrimonio è raccolto tra 
+una pluralità di investitori mediante l’emissione e l’offerta di quote o azioni, gestito in 
+monte nell’interesse degli investitori e in autonomia dai medesimi nonché investito in 
+strumenti finanziari, crediti, partecipazioni o altri beni mobili o immobili, in base a una 
+politica di investimento predeterminata3
+;
+d-ter) “Organismi di investimento collettivo in valori mobiliari italiani” (OICVM italiani): il 
+fondo comune di investimento e la Sicav rientranti nell’ambito di applicazione della 
+direttiva 2009/65/CE4
+;
+d-quater) “Organismi di investimento collettivo in valori mobiliari UE” (OICVM UE): gli Oicr 
+rientranti nell’ambito di applicazione della direttiva 2009/65/CE, costituiti in uno Stato 
+dell’UE diverso dall’Italia5
+;
+ 
+1
+Lettera inserita dall’articolo 1, comma 1, lettera a), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+2
+Lettera sostituita dall’articolo 1, comma 1, lettera b), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La 
+versione precedente della lettera d) recitava: “‘fondo comune di investimento’: il patrimonio autonomo, suddiviso in 
+quote, di pertinenza di una pluralità di partecipanti, gestito in monte; il patrimonio del fondo, sia aperto che chiuso, 
+può essere raccolto mediante una o più emissioni di quote”.
+3
+Lettera inserita dall’articolo 1, comma 1, lettera c), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+4
+Lettera inserita dall’articolo 1, comma 1, lettera d), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+5
+Lettera inserita dall’articolo 1, comma 1, lettera e), del Provvedimento IVASS n. 22 del 21 ottobre 2014.5 
+d-quinquies) “Oicr alternativo italiano” (fondo di investimento alternativo italiano o FIA 
+italiano): il fondo comune di investimento, la Sicav e la Sicaf rientranti nell’ambito di 
+applicazione della direttiva 2011/61/UE6
+;
+d-sexies) “Oicr alternativi UE (FIA UE)”: gli Oicr rientranti nell’ambito di applicazione della 
+direttiva 2011/61/UE, costituiti in uno Stato dell’UE diverso dall’Italia7
+;
+d-septies) “Oicr alternativi non UE (FIA non UE)”: gli Oicr rientranti nell’ambito di 
+applicazione della direttiva 2011/61/UE, costituiti in uno Stato non appartenente all’UE8
+;
+e) “OICR aperto”: l’Oicr i cui partecipanti hanno il diritto di chiedere il rimborso delle quote 
+o azioni a valere sul patrimonio dello stesso, secondo le modalità e con la frequenza 
+previste dal regolamento, dallo statuto e dalla documentazione d’offerta dell’Oicr9
+;
+f) “OICR chiuso”: l’Oicr diverso da quello aperto10;
+g) FIA immobiliari italiani”: i fondi e le Sicaf che investono in beni immobili, diritti reali 
+immobiliari, ivi inclusi quelli derivanti da contratti di leasing immobiliare con natura 
+traslativa e da rapporti concessori, partecipazioni in società immobiliari, costituiti ai 
+sensi dell’articolo 39 del TUF e delle relative disposizioni di attuazione, parti di altri fondi 
+immobiliari, anche esteri11;
+g-bis) “investitori professionali”: i clienti professionali ai sensi dell’articolo 6, commi 2-
+quinquies e 2-sexies, del decreto legislativo 24 febbraio 1998, n. 5812;
+h) “FIA italiano riservato”: il FIA italiano la cui partecipazione è riservata a investitori 
+professionali e alle categorie di investitori individuate dal regolamento di cui all’art. 39 
+del decreto legislativo 24 febbraio 1998, n. 5813;
+i) (abrogata)
+14
+j) “funzione di risk management”: la funzione di cui all’articolo 21 del Regolamento ISVAP 
+n. 20 del 26 marzo 2008;
+ 
+6
+Lettera inserita dall’articolo 1, comma 1, lettera f), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+7
+Lettera inserita dall’articolo 1, comma 1, lettera g), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+8
+Lettera inserita dall’articolo 1, comma 1, lettera h), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+9
+Lettera sostituita dall’articolo 1, comma 1, lettera i), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La 
+versione precedente della lettera e) recitava: “‘fondo aperto’: il fondo comune di investimento i cui partecipanti hanno 
+diritto di chiedere, in qualsiasi tempo, il rimborso delle quote secondo le modalità previste dalle regole di 
+funzionamento del fondo”.
+10 Lettera sostituita dall’articolo 1, comma 1, lettera j), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La 
+versione precedente della lettera f) recitava: “‘‘fondo chiuso’: il fondo comune di investimento, mobiliare od 
+immobiliare, in cui il diritto al rimborso delle quote viene riconosciuto ai partecipanti solo a scadenze predeterminate”.
+11 Lettera sostituita dall’articolo 1, comma 1, lettera k), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La 
+versione precedente della lettera g) recitava: “‘fondo immobiliare”: il fondo comune che investe esclusivamente o 
+prevalentemente in beni immobili, diritti reali immobiliari e partecipazioni in società immobiliari, secondo quanto 
+previsto dall’articolo 12-bis del decreto del Ministro del Tesoro, del Bilancio e della Programmazione Economica del 
+24 maggio 1999, n. 228 e successive modifiche ed integrazioni”.
+12 Lettera inserita dall’articolo 1, comma 1, lettera l), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+13 Lettera sostituita dall’articolo 1, comma 1, lettera m), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La 
+versione precedente della lettera h) recitava: “‘fondo riservato’: il fondo aperto e chiuso la cui partecipazione è 
+riservata ad investitori qualificati ai sensi del decreto del Ministro del Tesoro, del Bilancio e della Programmazione 
+Economica del 24 maggio 1999, n. 228 e successive modifiche ed integrazioni”.
+14 Lettera abrogata dall’articolo 1, comma 1, lettera n), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La lettera 
+i) recitava: “‘fondo speculativo”: il fondo il cui patrimonio è investito in beni, anche diversi da quelli previsti per i fondi 
+di investimento, in deroga alle norme prudenziali di contenimento e frazionamento del rischio stabilite dalla Banca 
+d'Italia, ai sensi del decreto del Ministro del Tesoro, del Bilancio e della Programmazione Economica del 24 maggio 
+1999, n. 228 e successive modifiche ed integrazioni”.6 
+k) “gruppo assicurativo”: il gruppo di cui all’articolo 82 del decreto legislativo 7 settembre 
+2005, n. 209 e relative disposizioni di attuazione;
+l) "impresa": l’impresa di assicurazione con sede legale in Italia o con sede legale in uno 
+Stato terzo autorizzate all’esercizio delle assicurazioni o delle operazioni di cui 
+all’articolo 2 del decreto legislativo 7 settembre 2005, n. 209; 
+m) “ISVAP” o “IVASS” o Autorità: l’Istituto per la vigilanza sulle assicurazioni private e di 
+interesse collettivo a cui è succeduto l’IVASS, Istituto per la vigilanza sulle 
+assicurazioni, ai sensi dell'art. 13 del Decreto legge 6 luglio 2012, n. 95 convertito con 
+legge 7 agosto 2012 n. 13515;
+n) "mercato regolamentato": un mercato finanziario autorizzato o riconosciuto ai sensi 
+della Parte III, Titolo I, Capo I, del testo unico dell’intermediazione finanziaria, nonché i 
+mercati di Stati appartenenti all'OCSE che sono istituiti, organizzati e disciplinati da 
+disposizioni adottate o approvate dalle competenti autorità nazionali e che soddisfano 
+requisiti analoghi a quelli dei mercati regolamentati di cui al testo unico 
+dell’intermediazione finanziaria;
+o) “organo amministrativo”: il consiglio di amministrazione o, nelle imprese che hanno 
+adottato il sistema di cui all’articolo 2409 octies del codice civile, il consiglio di 
+gestione, nonché il rappresentante generale per le sedi secondarie nella Repubblica di 
+imprese di assicurazione con sede legale in uno Stato terzo;
+p) “organo di controllo”: il collegio sindacale o, nelle imprese che hanno adottato un 
+sistema diverso da quello di cui all’articolo 2380, comma 1, del codice civile, il 
+consiglio di sorveglianza o il comitato per il controllo sulla gestione; 
+q) “organismi di investimento collettivo del risparmio italiani” (OICR): i Fondi comuni di 
+investimento, le Sicav e le Sicaf16;
+r) (abrogata)
+17
+s) (abrogata)
+18
+t) "partecipazioni": i diritti, rappresentati da azioni o quote, nel capitale di un'altra società i 
+quali, realizzando una situazione di legame durevole con essa, sono destinati a 
+sviluppare l'attività del partecipante. Si presume che sussista partecipazione quando 
+un soggetto è titolare di almeno il 10% del capitale della società partecipata o dei diritti 
+di voto esercitabili nell'assemblea ordinaria; 
+u) “polizze di tipo previdenziale”: le forme pensionistiche individuali attuate medianti i 
+contratti di assicurazione sulla vita di cui all’articolo 13 del decreto legislativo 5 
+dicembre 2005, n. 252 e successive modificazioni ed integrazioni;
+v) “sede secondaria”: una sede che costituisce parte, sprovvista di personalità giuridica, di 
+un’impresa di assicurazione o riassicurazione e che effettua direttamente, in tutto o in 
+parte, l’attività assicurativa o riassicurativa;
+w) “società di investimento a capitale variabile” (SICAV): l’Oicr aperto costituito in forma di 
+società per azioni a capitale variabile con sede legale e direzione generale in Italia 
+ 
+15 Lettera integrata dall’articolo 1, comma 1, lettera o), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+16 Lettera integrata dall’articolo 1, comma 1, lettera p), del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+17 Lettera abrogata dall’articolo 1, comma 1, lettera q), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La lettera 
+r) recitava: “‘OICR armonizzati’: i fondi comuni di investimento e le SICAV, rientranti nell’ambito di applicazione della 
+Direttiva 85/611 CEE e successive modifiche ed integrazioni, che possono essere commercializzati nel territorio 
+dell'Unione europea in regime di mutuo riconoscimento”.
+18 Lettera abrogata dall’articolo 1, comma 1, lettera r), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La lettera 
+s) recitava: “‘OICR aperti non armonizzati’: gli OICR aperti diversi da quelli armonizzati”.7 
+avente per oggetto esclusivo l’investimento collettivo del patrimonio raccolto mediante 
+l’offerta di proprie azioni19;
+w-bis) “società di investimento a capitale fisso” (SICAF): l’Oicr chiuso costituito in forma di 
+società per azioni a capitale fisso con sede legale e direzione generale in Italia avente 
+per oggetto esclusivo l’investimento collettivo del patrimonio raccolto mediante l’offerta 
+di proprie azioni e di altri strumenti finanziari partecipativi20;
+x) “Stato aderente allo Spazio economico europeo”: uno Stato aderente all’accordo di 
+estensione della normativa dell’Unione europea agli Stati appartenenti 
+all’Associazione europea di libero scambio, firmato ad Oporto il 2 maggio 1992 e 
+ratificato con legge 28 luglio 1993, n. 300;
+y) “Stato membro”: uno Stato membro dell’Unione europea o uno Stato aderente allo 
+Spazio economico europeo, come tale equiparato allo Stato membro dell’Unione 
+europea;
+z) “Stato terzo”: uno Stato che non è membro dell’Unione Europea o non è aderente allo 
+Spazio economico europeo;
+aa)“strumenti finanziari”: gli strumenti definiti all’articolo 1, comma 2 del decreto legislativo 
+24 febbraio 1998, n. 58 e successive modifiche e integrazioni;
+bb)“strumenti finanziari derivati”: gli strumenti definiti all’articolo 1, comma 3 del decreto 
+legislativo 24 febbraio 1998, n. 58 e successive modifiche e integrazioni;
+cc) “testo unico dell’intermediazione finanziaria” (TUF): il decreto legislativo 24 febbraio 
+1998, n. 58 e successive modifiche e integrazioni; 
+dd)“testo unico bancario” (TUB): il decreto legislativo 1 settembre 1993, n. 385 e 
+successive modifiche e integrazioni;
+ee)"titoli assegnati al comparto durevole": i titoli che sono destinati ad essere mantenuti nel 
+patrimonio aziendale a scopo di stabile investimento, coerentemente con l'andamento 
+economico e finanziario dell'impresa.
+Art. 3
+(Ambito di applicazione)
+1. Le disposizioni del presente Regolamento si applicano:
+a) alle imprese di assicurazione con sede legale nel territorio della Repubblica italiana;
+b) alle sedi secondarie nel territorio della Repubblica italiana di imprese di assicurazione 
+con sede legale in uno Stato terzo.
+PARTE II
+Linee guida in materia di investimenti
+Titolo I – Politica degli investimenti
+Capo I – Disposizioni di carattere generale
+ 
+19 Lettera sostituita dall’articolo 1, comma 1, lettera s), del Provvedimento IVASS n. 22 del 21 ottobre 2014. La 
+versione precedente della lettera w) recitava: “‘società di investimento a capitale variabile’ (SICAV): la società per 
+azioni a capitale variabile avente per oggetto esclusivo l’investimento collettivo del patrimonio raccolto mediante 
+l’offerta al pubblico di proprie azioni”.
+20 Lettera inserita dall’articolo 1, comma 1, lettera t), del Provvedimento IVASS n. 22 del 21 ottobre 2014.8 
+Art. 4
+(Principi generali nella gestione degli investimenti)
+1. Le imprese definiscono, in funzione della natura, della portata e della complessità dei rischi 
+inerenti all’attività aziendale svolta, politiche di investimento sull’intero patrimonio coerenti 
+con il profilo di rischio delle passività detenute, in modo tale da assicurare la continua 
+disponibilità di attivi idonei e sufficienti a coprire le passività, nonché la sicurezza, la 
+redditività e la liquidità degli investimenti, provvedendo ad una adeguata diversificazione e 
+dispersione degli stessi21
+. La politica degli investimenti include la definizione del piano dei 
+finanziamenti di cui all’articolo 8 bis22
+.
+1bis. Nel caso sussista un conflitto di interessi nell’attività di investimento, l’impresa assicura che 
+l’investimento sia effettuato nel miglior interesse degli assicurati e dei beneficiari23
+.
+2. Le politiche di investimento sono adottate tenendo conto che agli attivi a copertura delle 
+riserve tecniche si applicano i limiti previsti dalla Parte III del presente Regolamento.
+Capo II – Ruolo degli organi sociali
+Art. 5
+(Organo amministrativo)
+1. Nell’ambito dei compiti di indirizzo strategico ed organizzativo di cui all’articolo 2381 del 
+codice civile l’organo amministrativo definisce, con la delibera di cui all’articolo 8, la politica 
+degli investimenti prevista dall’articolo 4 e ne valuta, con cadenza almeno annuale, 
+l’adeguatezza in relazione alla complessiva attività svolta dall’impresa, alla tolleranza al 
+rischio ed al livello di patrimonializzazione posseduto.
+2. L’organo amministrativo assicura, anche con riguardo alle attività esternalizzate, la 
+conformità della gestione patrimoniale e finanziaria dell’impresa alla politica di gestione 
+degli investimenti e dei rischi adottata, alle leggi e ai regolamenti, richiedendo che i sistemi 
+impiegati forniscano accurate e tempestive analisi sulle esposizioni al rischio derivanti dalle 
+scelte d’investimento effettuate anche in strumenti finanziari derivati.
+3. L’organo amministrativo richiede di essere informato, secondo cadenze fissate in base alla 
+complessità della gestione del portafoglio, sulle esposizioni e sui rischi degli investimenti e 
+che gli siano riferite con tempestività le criticità più significative, impartendo le direttive per 
+l’adozione di misure correttive. L’informativa è resa attraverso l’impiego di una reportistica 
+adeguata, che permetta una corretta valutazione dell’effettivo livello di rischio cui è esposta 
+l’impresa. Specifica e separata evidenza è fornita con riguardo all’esposizione complessiva 
+in strumenti finanziari derivati nonché sulle esposizioni individuali di importo rilevante, 
+tenuto conto delle correlazioni con gli altri strumenti finanziari in portafoglio.
+Art. 6
+(Alta direzione)
+ 
+21 Comma modificato dall’articolo 39, comma 1, lettera a), del Provvedimento IVASS n. 17 del 15 aprile 2014. La 
+versione precedente recitava: “Le imprese definiscono, in funzione della dimensione, della natura e della complessità 
+dell’attività svolta, politiche di investimento sull’intero patrimonio coerenti con il profilo di rischio delle passività 
+detenute, in modo tale da assicurare la continua disponibilità di attivi idonei e sufficienti a coprire le passività”.
+22 Periodo inserito dall’articolo 2 del Provvedimento IVASS n. 22 del 21 ottobre 2014.
+23 Comma inserito dall’articolo 39, comma 1, lettera b), del Provvedimento IVASS n. 17 del 15 aprile 2014.

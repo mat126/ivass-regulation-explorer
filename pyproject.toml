@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ivass-regulation-explorer"
-version = "0.1.1"
+version = "0.2.2"
 description = "Classified catalogue of the IVASS secondary regulation, with links to the official documents"
 readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [{name = "Matteo Morella"}]
-dependencies = ["openpyxl>=3.1"]
+dependencies = ["openpyxl>=3.1", "pypdfium2>=4.30"]
 
 [project.optional-dependencies]
 test = ["pytest>=8"]

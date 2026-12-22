@@ -109,3 +109,27 @@ class FakeFetcher:
         if path not in self.pages:
             raise KeyError(f"no synthetic page for {path}")
         return self.pages[path]
+
+
+class PdfFakeFetcher(FakeFetcher):
+    """Also serves the PDFs: every document is the real Provvedimento ISVAP n. 844/1998 (tests/fixtures/pdf)."""
+
+    def __init__(self, pages, pdf_bytes, fail=(), cache=None):
+        super().__init__(pages)
+        self.pdf_bytes = pdf_bytes
+        self.fail = set(fail)
+        self.cache = cache if cache is not None else {}
+        self.pdf_requests = []
+
+    def get_bytes(self, path_or_url, use_cache=True, cache_only=False):
+        url = self.url(path_or_url)
+        if use_cache and url in self.cache:
+            return self.cache[url]
+        if cache_only:
+            raise FileNotFoundError(url)
+        self.requests += 1
+        self.pdf_requests.append(url)
+        if url in self.fail:
+            raise OSError(f"simulated failure for {url}")
+        self.cache[url] = self.pdf_bytes
+        return self.pdf_bytes

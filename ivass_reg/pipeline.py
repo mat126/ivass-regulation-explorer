@@ -4,6 +4,8 @@ update (default): reads the listings from the first page until a page with only 
 downloads the pages of the new acts (and of the regulations they amend, whose consolidated
 text changes), then classifies and exports the whole catalogue.
 full: reads every listing page and every act page (first build, about 25 minutes at 5 s per request).
+Then the PDF of every act without an excerpt (or whose document changed) is read, and the
+deterministic excerpts are stored in the act (ivass_reg/documents.py).
 """
 from __future__ import annotations
 
@@ -16,6 +18,7 @@ from .acts import act_key, authority_for, find_refs, parse_heading, resolve_refs
 from .classify import classify_catalog
 from .config import load_config
 from .crawl import crawl_listing, fetch_details
+from .documents import update_excerpts
 from .explain import explain
 from .export import write_outputs
 from .parse import split_title
@@ -76,9 +79,11 @@ def entry_to_act(e: dict, switch_date: str) -> dict:
 
 
 def run_pipeline(repo_dir, fetcher, full: bool = False, now: str | None = None, log=print,
-                 offline: bool = False) -> dict:
+                 offline: bool = False, excerpts: bool = True) -> dict:
     """offline=True: no request at all; references, topics and outputs are recomputed from the
-    catalogue already saved (after a change to the rules or to the overrides)."""
+    catalogue already saved (after a change to the rules or to the overrides); PDF excerpts are
+    recomputed only from PDFs already in the cache.
+    excerpts=False: PDFs are not read (the excerpts already stored are kept)."""
     repo = Path(repo_dir)
     cfg = load_config(repo / "config")
     s = cfg.settings
@@ -171,6 +176,13 @@ def run_pipeline(repo_dir, fetcher, full: bool = False, now: str | None = None, 
                 a["amended_by"].append(k)
         a["amended_by"].sort(key=lambda k: (acts[k].get("date") or "", k))
 
+    # ------------------------------------------------------------ 4b. PDF excerpts
+    ex_cfg = s.get("excerpts", {})
+    ex_stats = None
+    if excerpts and ex_cfg.get("enabled", True):
+        ex_stats = update_excerpts(acts, fetcher, today, log, offline=offline,
+                                   max_downloads=ex_cfg.get("max_downloads_per_run"))
+
     # ------------------------------------------------------------ 5. topics and explanations
     ordered = sorted(acts.values(), key=lambda a: (a.get("date") or "", a["key"]), reverse=True)
     classify_catalog(ordered, cfg, overrides)
@@ -182,9 +194,11 @@ def run_pipeline(repo_dir, fetcher, full: bool = False, now: str | None = None, 
     runs = _read_json(history_dir / "runs.json", [])
     run = {"run_at": now, "mode": "offline" if offline else ("full" if full or not prev_acts else "update"), "new": sorted(new_keys),
            "acts_total": len(ordered), "requests": getattr(fetcher, "requests", None),
-           "pipeline_version": s["pipeline_version"], "classification_version": s["classification_version"]}
-    if new_keys or not runs or run["mode"] == "full":
+           "pipeline_version": s["pipeline_version"], "classification_version": s["classification_version"],
+           "excerpts": ex_stats}
+    if new_keys or not runs or run["mode"] == "full" or (ex_stats and ex_stats["extracted"]):
         runs.append(run)
     summary = write_outputs(repo, cfg, ordered, runs, run, now)
+    summary["excerpts_changed"] = bool(ex_stats and (ex_stats["extracted"] or ex_stats["from_cache"] or ex_stats["errors"]))
     summary["new_keys"] = sorted(new_keys, key=lambda k: (by_key[k].get("date") or "", k), reverse=True)
     return summary

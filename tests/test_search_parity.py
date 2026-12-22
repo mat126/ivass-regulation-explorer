@@ -8,15 +8,20 @@ import pytest
 from conftest import NOW, REPO, quiet
 from ivass_reg.pipeline import run_pipeline
 from ivass_reg.search import ActSearch, tokenize
-from synthetic_site import FakeFetcher, build_site
+from ivass_reg import pdftext
+from synthetic_site import FakeFetcher, PdfFakeFetcher, build_site
 
 QUERIES = ["governo societario", "frodi", "frode", "RC auto sinistro", "bilanci imprese", "38", "38/2018",
-           "provv 179", "reg isvap 5", "regolamenti intermediazione", "contributo di vigilanza", "attività peritale"]
+           "provv 179", "reg isvap 5", "regolamenti intermediazione", "contributo di vigilanza", "attività peritale",
+           "tasso massimo di interesse", "contratti di puro rischio"]
 
 
 @pytest.fixture
 def acts(temp_repo):
-    run_pipeline(temp_repo, FakeFetcher(build_site()), now=NOW, log=quiet)
+    # with pypdfium2 every act also gets the excerpts of a real PDF, so that their text is searched too
+    pdf = (REPO / "tests/fixtures/pdf/PROVV-ISVAP-844.pdf").read_bytes()
+    f = PdfFakeFetcher(build_site(), pdf) if pdftext.available() else FakeFetcher(build_site())
+    run_pipeline(temp_repo, f, now=NOW, log=quiet)
     return json.loads((temp_repo / "data/processed/catalog.json").read_text(encoding="utf-8"))["acts"]
 
 

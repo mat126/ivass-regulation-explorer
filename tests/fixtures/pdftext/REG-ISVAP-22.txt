@@ -1,0 +1,304 @@
+1
+REGOLAMENTO N. 22 DEL 4 APRILE 2008
+REGOLAMENTO CONCERNENTE LE DISPOSIZIONI E GLI SCHEMI PER LA REDAZIONE DEL BILANCIO
+DI ESERCIZIO E DELLA RELAZIONE SEMESTRALE DELLE IMPRESE DI ASSICURAZIONE E DI 
+RIASSICURAZIONE DI CUI AL TITOLO VIII (BILANCIO E SCRITTURE CONTABILI) CAPO I (DISPOSIZIONI 
+GENERALI SUL BILANCIO), CAPO II (BILANCIO DI ESERCIZIO) E CAPO V (REVISIONE LEGALE DEI
+CONTI1
+) DEL DECRETO LEGISLATIVO 7 SETTEMBRE 2005, N. 209 – CODICE DELLE ASSICURAZIONI 
+PRIVATE.
+MODIFICATO ED INTEGRATO DAL PROVVEDIMENTO ISVAP DEL 29 GENNAIO 2010 N. 2771, DAL 
+PROVVEDIMENTO ISVAP DEL 17 NOVEMBRE 2010 N. 28452
+, DAL PROVVEDIMENTO IVASS DEL 6 DICEMBRE 
+2016 N. 53 E DAL PROVVEDIMENTO IVASS DEL 14 FEBBRAIO 2018 N. 68. LE MODIFICHE O INTEGRAZIONI SONO 
+RIPORTATE IN CORSIVO.
+L’ISVAP
+(Istituto per la vigilanza sulle assicurazioni private e di interesse collettivo)
+VISTA la legge 12 agosto 1982, n. 576, e le successive modificazioni ed integrazioni, 
+recante la riforma della vigilanza sulle assicurazioni;
+VISTO il decreto legislativo 26 maggio 1997, n. 173, e le successive modificazioni e 
+integrazioni, recante l’attuazione della direttiva 91/674/CEE in materia di conti annuali e 
+consolidati delle imprese di assicurazione;
+VISTO il decreto legislativo 24 febbraio 1998, n. 58, e le successive modificazioni e 
+integrazioni, approvativo del testo unico delle disposizioni in materia di intermediazione 
+finanziaria, ai sensi degli articoli 8 e 21 della legge 6 febbraio 1996, n. 52;
+VISTO il decreto legislativo 7 settembre 2005, n. 209, e le successive modificazioni e 
+integrazioni, recante il Codice delle Assicurazioni Private;
+CONSIDERATO che la formulazione del giudizio sulla sufficienza delle riserve tecniche da 
+parte del revisore legale o della società di revisione legale, ai sensi dell’articolo 102, comma 
+2, del decreto legislativo 7 settembre 2005, n. 209, costituisce un incarico autonomo e 
+differente da quello relativo allo svolgimento della revisione legale;
+3
+adotta il seguente:
+REGOLAMENTO
+INDICE
+Titolo I – Disposizioni di carattere generale
+Art. 1 (Fonti normative)
+ 
+1
+Titolo modificato dall’articolo 1 del Provvedimento IVASS n. 53 del 6 dicembre 2016.
+2
+Il Provvedimento ISVAP del 17 novembre 2010 n. 2845 ha sostituito, a decorrere dal bilancio 
+dell’esercizio 2010, i moduli 37 e 40 di cui all’allegato 3 del presente Regolamento.
+3 Considerato introdotto dall’articolo 2 del Provvedimento IVASS n. 53 del 6 dicembre 2016.2
+Art. 2 (Definizioni)
+Art. 3 (Ambito di applicazione)
+Titolo II – Bilancio di esercizio, relazione semestrale e piano dei conti
+Capo I – Bilancio di esercizio
+Art. 4 (Bilancio di esercizio)
+Art. 5 (Relazione delle imprese che esercitano il ramo assistenza)
+Art. 6 (Informazioni aggiuntive relative al bilancio di esercizio)
+Art. 7 (Trasmissione all’IVASS del bilancio di esercizio)
+Art. 8 (Trasmissione di dati alla CONSAP)
+Capo II – Relazione semestrale
+Art. 9 (Relazione semestrale)
+Art. 10 (Termine di approvazione)
+Art. 11 (Osservazioni dell’organo di controllo)
+Art. 12 (Informazioni aggiuntive relative alla relazione semestrale)
+Art. 13 (Trasmissione all’IVASS della relazione semestrale)
+Capo III - Strutturazione del sistema contabile
+Art. 14 (Piano dei conti)
+Art. 15 (Modalità di redazione dell’informativa contabile)
+Titolo III - Disposizioni attuative del decreto legislativo 26 maggio 1997, n. 173
+Capo I – Valore di mercato dei terreni e fabbricati 
+Art. 16 (Ambito di applicazione dei criteri di valutazione dei terreni e fabbricati)
+Art. 17 (Valore di mercato dei terreni e fabbricati)
+Art. 18 (Criteri per la determinazione del valore di mercato dei terreni e fabbricati)
+Art. 19 (Criteri particolari per la determinazione del valore di mercato dei terreni e fabbricati 
+locati e in costruzione)
+Art. 20 (Relazione di stima del valore di mercato dei terreni e fabbricati)
+Capo II – Trasferimento di investimenti dalla classe D alla classe C dell’attivo
+Art. 21 (Condizioni e modalità del trasferimento)
+Capo III – Assegnazione di quote dell’utile degli investimenti 
+Art. 22 (Assegnazione di quote dell’utile degli investimenti – Gestione danni)
+Art. 23 (Assegnazione di quote dell’utile degli investimenti – Gestione vita)
+Titolo III bis - Disposizioni per il calcolo delle riserve tecniche di cui all’articolo 90, 
+comma 1, lettera c) del Codice per la redazione della relazione tecnica 3
+Art. 23-bis (Riserve tecniche dei rami vita - lavoro diretto italiano)
+Art. 23-ter (Riserve tecniche dei rami danni – lavoro diretto italiano)
+Art. 23-quater (Riserve tecniche dell’attività di riassicurazione)
+Titolo III ter - Disposizioni in materia di investimenti, di operazioni su titoli assegnati al 
+comparto durevole e valutazione di strumenti finanziari derivati
+Art 23-quinquies (Classificazione del portafoglio titoli)
+Art. 23-sexies (Operazioni su titoli assegnati al comparto durevole)
+Art. 23-septies (Disposizioni in materia di valutazione di strumenti finanziari derivati)
+Titolo IV – Revisione legale dei conti
+Art. 24 (Relazione del revisore legale o della società di revisione sul bilancio)
+Art. 25 (Attuario revisore) (abrogato)
+Art. 26 (Area di intervento, relazione e resoconto analitico del revisore legale o della società 
+di revisione)
+Art. 27 (Relazione della società di revisione sulla relazione semestrale) (abrogato)
+Titolo V – Disposizioni transitorie e finali
+Art. 28 (Abrogazioni)
+Art. 29 (Disposizioni transitorie)
+Art. 30 (Pubblicazione)
+Art. 31 (Entrata in vigore)
+Elenco degli allegati
+Titolo I
+Disposizioni di carattere generale
+Art. 1
+(Fonti normative)4
+1. Il presente regolamento è adottato ai sensi degli articoli 5, comma 2, 67, comma 1, 89, 
+comma 2, 90, commi 1, 2 e 3, 102, comma 2, 190, commi 1 e 2, 191, comma 1, lettera 
+h), 349, comma 1, del decreto legislativo 7 settembre 2005, n. 209, come novellato dal 
+decreto legislativo 12 maggio 2015, n. 74, nonché degli articoli 18, comma 2, 20, comma 
+5, e 55, comma 3, del decreto legislativo 26 maggio 1997, n. 173.
+Art. 2
+(Definizioni)5
+ 
+4
+Articolo modificato dall’articolo 3 del Provvedimento IVASS n. 53 del 6 dicembre 2016.
+5
+Articolo modificato dall’articolo 4 del Provvedimento IVASS n. 53 del 6 dicembre 2016.4
+1. Ai fini del presente Regolamento valgono le definizioni dettate dal decreto legislativo 7 
+settembre 2005, n. 209, come novellato dal decreto legislativo 12 maggio 2015, n. 74. In 
+aggiunta, si intende per:
+a) (abrogata);
+a-bis) “altre basi tecniche”: ogni altra analisi statistica, diversa dalle basi demografiche, 
+utilizzata per il calcolo del premio o per il calcolo delle riserve tecniche;
+a-ter) “altre spese di acquisizione”: spese derivanti dalla conclusione di un contratto di 
+assicurazione diverse dalle provvigioni di acquisizione, come definite dall’articolo 52 del 
+decreto legislativo 26 maggio 1997, n. 173;
+a-quater) ”basi demografiche”: ogni statistica sulla mortalità/longevità degli assicurati 
+utilizzata per il calcolo del premio o per il calcolo delle riserve tecniche;
+a-quinquies) “basi finanziarie”: il tasso tecnico di interesse utilizzato per il calcolo del 
+premio e ogni altra ipotesi finanziaria utilizzata per il calcolo del premio o per il calcolo 
+delle riserve tecniche;
+a-sexies) “basi tecniche: tutti gli elementi statistici, demografici, finanziari nonché ogni 
+altra ipotesi utilizzata per il calcolo del premio o per il calcolo delle riserve tecniche;
+b) “CARD”: la Convenzione tra assicuratori per il risarcimento diretto e per la 
+regolazione dei rimborsi e delle compensazioni conseguenti ai risarcimenti operati ai 
+sensi degli articoli 141, 149 e 150 del decreto legislativo 7 settembre 2005, n. 209, e 
+del decreto del Presidente della Repubblica del 18 luglio 2006, n. 254;
+c) “CARD-CID”: la parte seconda della CARD per l’indennizzo diretto dei danni relativi 
+ai conducenti, ai veicoli ed alle cose trasportate di proprietà dei conducenti o dei 
+proprietari dei veicoli;
+d) “CARD-CTT”: la parte terza della CARD per l’esercizio del diritto di rivalsa per i 
+danni relativi ai terzi trasportati ed alle cose di proprietà dei terzi trasportati;
+d-bis) “caricamento”: la quota delle spese di gestione (acquisizione, incasso e spese 
+amministrative) ed ogni altro onere considerato dall’impresa nel processo di costruzione 
+della tariffa nonchè il margine industriale compensativo dell’alea di impresa;
+e) “CID”: Convenzione Indennizzo Diretto in vigore per i sinistri con data di 
+accadimento fino al 31 gennaio 2007;
+e-bis) “Codice o decreto”: il decreto legislativo 7 settembre 2005, n. 209 come novellato 
+dal decreto legislativo 12 maggio 2015, n. 74;
+e-ter) “contratti index linked”: i contratti di cui all’articolo 41, comma 2, del decreto 
+legislativo 7 settembre 2005, n. 209 le cui prestazioni sono direttamente collegate a 
+indici o ad altri valori di riferimento;
+e-quater) “contratti unit linked”: i contratti di cui all’articolo 41, comma 1, del decreto 
+legislativo 7 settembre 2005, n. 209 le cui prestazioni sono direttamente collegate a 
+quote di organismi di investimento collettivo del risparmio o al valore di attivi contenuti in 
+un fondo interno;
+e-quinquies) “corrette tecniche attuariali”: metodi attuariali normalmente applicati dalla 
+professione attuariale, secondo le migliori pratiche e principi riconosciuti in ambito 
+internazionale e nazionale, nonché nel rispetto dei principi di cui al presente 
+regolamento;
+e-sexies) “costo dei sinistri”: somme pagate e riservate per i sinistri comprensive delle 
+relative spese di liquidazione;
+f) (abrogata)
+g) “forfait gestionaria”: il forfait e i rimborsi, dovuti all’impresa ai sensi della CARD per i 
+sinistri e/o partite di danno trattati in qualità di gestionaria per conto di altre imprese;
+h) “forfait debitrice”: il forfait e i rimborsi, dovuti dall’impresa ai sensi della CARD in 
+qualità di debitrice a fronte dei sinistri e/o partite di danno gestiti da altre imprese di 
+cui sono responsabili, in tutto o in parte, i propri assicurati;5
+i) “fondo comune di investimento”: l’Oicr costituito in forma di patrimonio autonomo, 
+suddiviso in quote, istituito e gestito da un gestore;
+i-bis) “fondi pensione”: le forme pensionistiche complementari istituite ai sensi 
+dell’articolo 3, comma 1, lettere da a) a h) e ai sensi dell’articolo 9 del decreto legislativo 
+5 dicembre 2005, n. 252, nonché le forme pensionistiche complementari istituite alla 
+data di entrata in vigore della legge n. 421 del 23 ottobre 1992;
+j) “fondi pensione aperti”: i fondi istituiti da imprese di assicurazione disciplinati ai 
+sensi dell’articolo 12 del decreto legislativo 5 dicembre 2005, n. 252 destinati alla 
+gestione di forme pensionistiche complementari, aperti all’adesione su base 
+individuale e collettiva;
+k) “forme pensionistiche individuali”: le forme pensionistiche individuali di cui all’articolo 
+13, comma 1, lettere a) e b), del decreto legislativo 5 dicembre 2005, n. 252;
+l) “gestione danni”: l’attività assicurativa nei rami danni di cui all’articolo 2, comma 3, 
+del decreto legislativo 7 settembre 2005, n. 209;
+l-bis) “gestione interna separata”: il portafoglio di investimenti gestito separatamente 
+dagli altri attivi detenuti dall’impresa, in funzione del cui rendimento si rivalutano le 
+prestazioni dei contratti ad esso collegati;
+m) “gestione vita”: l’attività assicurativa nei rami vita di cui all’articolo 2, comma 1, del 
+decreto legislativo 7 settembre 2005, n. 209;
+n) “impresa debitrice”: l’impresa per la quale i danni provocati, in tutto o in parte, dai 
+propri assicurati sono risarciti da altre imprese per suo conto;
+o) “impresa gestionaria”: l’impresa che effettua un risarcimento per conto dell’impresa 
+assicuratrice del veicolo, in tutto o in parte, civilmente responsabile del sinistro;
+o-bis) ipotesi finanziarie”: le previsioni di natura finanziaria, quali ad esempio quelle 
+relative all'andamento dei tassi di rendimento derivanti dagli investimenti dell'impresa, 
+utilizzate ai fini della costruzione della tariffa nonché ipotesi di natura inflativa adottate ai 
+fini delle valutazioni delle riserve tecniche;
+o-ter) “ipotesi tecniche”: tutti gli elementi presi in considerazione nella stima del costo 
+futuro dei sinistri generati dai rischi che verranno assicurati nel periodo di validità della 
+tariffa ed i relativi valori attribuiti;
+p) “ISVAP” o “IVASS” o “Autorità”: l’Istituto per la vigilanza sulle assicurazioni private e 
+di interesse collettivo;
+p-bis) “long term care o LTC”: le assicurazioni per il rischio di non autosufficienza nel 
+compimento degli atti della vita quotidiana, classificate nell'ambito dei rami vita, che 
+prevedono il pagamento di prestazioni in forma di rendita;
+q) “organismi di investimento collettivo del risparmio” (Oicr): i fondi comuni di 
+investimento e le Sicav;
+r) “organo amministrativo”: il consiglio di amministrazione o, nelle imprese che hanno 
+adottato il sistema di cui all’articolo 2409 octies del codice civile, il consiglio di 
+gestione ovvero, per le sedi secondarie, il rappresentante generale;
+s) “organo di controllo”: il collegio sindacale o, nelle imprese che hanno adottato il 
+sistema di cui all’articolo 2409 octies del codice civile, il consiglio di sorveglianza o il 
+comitato per il controllo sulla gestione;
+t) (abrogata);
+t-bis): “piani individuali pensionistici”: le forme pensionistiche complementari individuali 
+attuate mediante contratti di assicurazione sulla vita di cui all’articolo 13, comma 1, 
+lettera b) del decreto legislativo 5 dicembre 2005, n. 252;
+t-ter) “provvigioni di acquisizione”: compensi spettanti per l’acquisizione ed il rinnovo dei 
+contratti di assicurazione, come definiti all’articolo 51 del decreto legislativo 26 maggio 
+1997, n. 173;6
+t-quater) “rapporto sinistri a premi”: l’incidenza percentuale, rispetto ai premi di 
+competenza, delle somme pagate e riservate per i sinistri accaduti nell’esercizio 
+comprensive delle relative spese dirette e delle spese di liquidazione;
+u) “relazione semestrale”: la relazione sull’andamento della gestione dell’impresa 
+relativa al primo semestre dell’esercizio;
+u-bis) “retrocessione”: cessione dei rischi assunti in riassicurazione;
+v) “risarcimento diretto”: la procedura per la regolazione dei risarcimenti prevista dagli 
+articoli 141, 149 e 150 del decreto legislativo 7 settembre 2005, n. 209, e dal 
+decreto del Presidente della Repubblica del 18 luglio 2006, n. 254;
+w) “riscatto del contratto”: il diritto del contraente di chiedere il rimborso anticipato del 
+capitale maturato relativo ad un contratto sulla vita ai sensi dell’articolo 1925 del 
+codice civile;
+x) “riscatto del sinistro”: il diritto dell’assicurato civilmente responsabile di rimborsare le 
+somme risarcite previsto da formule tariffarie con variazioni del premio in relazione 
+al verificarsi o meno di sinistri;
+x-bis) “riserve tecniche”: le riserve tecniche di cui all’articolo 90, comma 1, lettera c) del 
+Codice;
+y) “sinistri CARD”: i sinistri e/o le partite di danno regolati dalla procedura di 
+risarcimento diretto, trattati dall’impresa in qualità di gestionaria per conto delle 
+imprese di assicurazione dei veicoli responsabili (debitrici). Sono compresi anche i 
+sinistri, regolati dalla procedura di risarcimento diretto, che coinvolgono veicoli 
+assicurati presso la medesima impresa verificatisi a partire dal 1° gennaio 2009;
+z) “sinistri NO CARD”: sinistri e/o partite di danno regolati dal regime ordinario e che 
+non rientrano nell’ambito di applicazione della CARD. Sono compresi anche i 
+sinistri, regolati dalla procedura di risarcimento diretto, che coinvolgono veicoli 
+assicurati presso la medesima impresa verificatisi fino al 31 dicembre 2008;
+aa) “società di investimento a capitale variabile” (Sicav): la società per azioni a capitale 
+variabile avente per oggetto esclusivo l’investimento collettivo del patrimonio 
+raccolto mediante offerta al pubblico di proprie azioni;
+bb) “società di revisione”: la società iscritta nell’albo speciale previsto dal decreto 
+legislativo 24 febbraio 1998, n. 58, incaricata della revisione contabile del bilancio;
+bb-bis) “spese dirette”: spese sostenute dalle imprese per evitare o contenere i danni 
+arrecati dal sinistro, quali, tra l’altro, le spese di lite di cui all’articolo 1917, comma 3, del 
+codice civile, le spese di salvataggio nei rami trasporti ed aviazione, le spese di 
+spegnimento ed i danni d’acqua nel ramo incendio;
+bb-ter) “spese di liquidazione”: spese esterne e interne sostenute dalle imprese per la 
+gestione dei sinistri, come definite all’articolo 48, comma 3 del decreto 26 maggio 1997, 
+n. 173;
+bb-quater) “sufficienza delle riserve tecniche”: si considerano sufficienti le riserve 
+tecniche, determinate secondo corrette tecniche attuariali, che conducano ad una 
+valutazione prudente che consenta di far fronte agli impegni derivanti dai contratti di 
+assicurazione, per quanto ragionevolmente prevedibile;
+bb-quinquies) “tasso annuo di riferimento” (TAR): il tasso calcolato in funzione del tasso 
+medio di rendimento annuo dei prestiti obbligazionari emessi dallo Stato (TMO);
+bb-sexies) “tasso di interesse garantito”: la garanzia di rendimento prevista dal contratto 
+e prestata direttamente dall’impresa;
+bb-septies) “tasso tecnico”: il tasso di rendimento minimo che viene già riconosciuto 
+dalle imprese all’atto della conclusione del contratto in sede di determinazione dei premi;
+cc) “testo unico dell’intermediazione finanziaria”: il decreto legislativo 24 febbraio 1998, 
+n. 58.
+dd) “TFR”: il trattamento di fine rapporto disciplinato dall’articolo 2120 del codice civile;7
+Art. 3
+(Ambito di applicazione)6
+1. Il presente Regolamento si applica alle imprese di assicurazione e di riassicurazione e 
+alle imprese di riassicurazione con sede legale nel territorio della Repubblica italiana e 
+alle sedi secondarie di imprese di assicurazione e di riassicurazione aventi sede legale 
+in uno Stato terzo che, in base all’articolo 48-bis e all’articolo 91, comma 2, del Codice, 
+redigono il bilancio di esercizio in conformità al decreto legislativo 26 maggio 1997, n. 
+173.
+1-bis. Il presente Regolamento non si applica alle imprese locali, come definite dall’articolo 
+51-ter del Codice.
+Titolo II
+Bilancio di esercizio, relazione semestrale e piano dei conti
+Capo I
+Bilancio di esercizio
+Art. 4
+(Bilancio di esercizio)7
+1. L’impresa redige:
+a) lo stato patrimoniale e il conto economico secondo gli schemi di cui all’allegato 1; 
+b) la nota integrativa al bilancio di esercizio e gli allegati di nota integrativa secondo gli 
+schemi e le disposizioni di cui all’allegato 2;
+c) il rendiconto finanziario, da allegare al bilancio di esercizio, in forma libera.
+2. L’impresa che esercita esclusivamente la riassicurazione non è tenuta a compilare gli 
+allegati alla nota integrativa di cui all’allegato 2 contrassegnati dai numeri 1, 2, 3, 11, 12, 
+22, 24, 25, 27, 29 e 31. L’impresa che esercita esclusivamente la riassicurazione, 
+congiuntamente nei rami danni e vita, ha facoltà di compilare gli allegati alla nota 
+integrativa contrassegnati dai numeri 7, 8, 21, 23 e 32 solo per il totale dell’attività svolta 
+(nella sezione gestione danni), fatto salvo l’obbligo di riportare, nell’ambito delle classi D 
+bis dell’Attivo (riserve tecniche a carico dei riassicuratori) e C del Passivo (riserve 
+tecniche) dello stato patrimoniale, gli impegni tecnici distintamente per le due gestioni.
+3. L’impresa indica nella nota integrativa i beni e i rapporti compresi nel patrimonio 
+destinato costituito ai sensi dell’articolo 2447 bis del codice civile.
+4. L’impresa ha facoltà di fornire nella nota integrativa ulteriori informazioni rispetto a quelle 
+richieste da disposizioni di legge o dal presente regolamento, purché ciò non diminuisca 
+la chiarezza e l’immediatezza informativa della nota stessa.
+5. La nota integrativa è redatta in migliaia di euro. 
+ 
+6
+Articolo modificato dall’articolo 5 del Provvedimento IVASS n. 53 del 6 dicembre 2016.
+7
+Articolo modificato dall’articolo 6 del Provvedimento IVASS n. 53 del 6 dicembre 2016.

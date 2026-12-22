@@ -6,7 +6,7 @@
 
   function emptyState() {
     return { q: "", sort: "newest", page: 1, kind: new Set(), authority: new Set(), topic: new Set(),
-             primaryOnly: false, year: "", month: "", review: false, amending: false, hideRepealed: false };
+             primaryOnly: false, year: "", month: "", cap: "", review: false, amending: false, hideRepealed: false };
   }
 
   const FACET_VALUES = {
@@ -14,6 +14,8 @@
     authority: (a) => [a.authority],
     topic: (a, s) => (s.primaryOnly ? [a.primary_topic] : [a.primary_topic, ...(a.secondary_topics || [])]),
   };
+
+  function capArticles(a) { return (a.excerpt && a.excerpt.cap_articles) || []; }
 
   function isRepealed(a) { return !!((a.repealed_by && a.repealed_by.length) || (a.repealed_by_unresolved && a.repealed_by_unresolved.length)); }
 
@@ -24,6 +26,7 @@
     }
     if (skip !== "year" && s.year && a.year !== +s.year) return false;
     if (skip !== "month" && s.month && a.month !== +s.month) return false;
+    if (skip !== "cap" && s.cap && !capArticles(a).includes(s.cap)) return false;
     if (s.review && !a.review_required) return false;
     if (s.amending && !(a.amends && a.amends.length)) return false;
     if (s.hideRepealed && isRepealed(a)) return false;
@@ -47,7 +50,7 @@
   function activeCount(s) {
     let n = 0;
     for (const k of SET_KEYS) n += s[k].size;
-    for (const k of ["year", "month", "review", "amending", "hideRepealed"]) if (s[k]) n++;
+    for (const k of ["year", "month", "cap", "review", "amending", "hideRepealed"]) if (s[k]) n++;
     return n;
   }
 
@@ -57,7 +60,7 @@
     if (s.sort !== "newest") p.set("sort", s.sort);
     if (s.page > 1) p.set("page", s.page);
     for (const k of SET_KEYS) if (s[k].size) p.set(k, [...s[k]].join("|"));
-    for (const k of ["year", "month"]) if (s[k]) p.set(k, s[k]);
+    for (const k of ["year", "month", "cap"]) if (s[k]) p.set(k, s[k]);
     for (const k of ["primaryOnly", "review", "amending", "hideRepealed"]) if (s[k]) p.set(k, "1");
     return p.toString();
   }
@@ -69,10 +72,10 @@
     s.sort = p.get("sort") || (s.q ? "relevance" : "newest");
     s.page = Math.max(1, parseInt(p.get("page") || "1", 10) || 1);
     for (const k of SET_KEYS) if (p.get(k)) s[k] = new Set(p.get(k).split("|").filter(Boolean));
-    for (const k of ["year", "month"]) s[k] = p.get(k) || "";
+    for (const k of ["year", "month", "cap"]) s[k] = p.get(k) || "";
     for (const k of ["primaryOnly", "review", "amending", "hideRepealed"]) s[k] = p.get(k) === "1";
     return s;
   }
 
-  root.ActFilters = { SET_KEYS, emptyState, passes, facetCounts, activeCount, toParams, fromParams, isRepealed };
+  root.ActFilters = { SET_KEYS, emptyState, passes, facetCounts, activeCount, toParams, fromParams, isRepealed, capArticles };
 })(window);

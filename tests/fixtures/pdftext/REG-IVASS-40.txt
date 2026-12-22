@@ -1,0 +1,702 @@
+1
+REGOLAMENTO IVASS N. 40 DEL 2 AGOSTO 2018
+REGOLAMENTO IVASS RECANTE DISPOSIZIONI IN MATERIA DI DISTRIBUZIONE 
+ASSICURATIVA E RIASSICURATIVA DI CUI AL TITOLO IX (DISPOSIZIONI GENERALI IN 
+MATERIA DI DISTRIBUZIONE) DEL DECRETO LEGISLATIVO 7 SETTEMBRE 2005, N. 209 -
+CODICE DELLE ASSICURAZIONI PRIVATE.1
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 97 DEL 4 AGOSTO 2020. LE 
+MODIFICHE E INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 128 DEL 20 FEBBRAIO 2023. LE 
+MODIFICHE E INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 131 DEL 10 MAGGIO 2023. LE 
+MODIFICHE E INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 134 DEL 25 LUGLIO 2023. LE 
+MODIFICHE E INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 147 DEL 20 GIUGNO 2024. LE 
+MODIFICHE E INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 163 DEL 25 NOVEMBRE 2025. LE 
+MODIFICHE E INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+MODIFICATO E INTEGRATO DAL PROVVEDIMENTO IVASS N. 169 DEL 15 GENNAIO 2026. LE 
+MODIFICHE E INTEGRAZIONI SONO RIPORTATE IN CORSIVO.
+L’ISTITUTO PER LA VIGILANZA SULLE ASSICURAZIONI
+VISTA la legge 12 agosto 1982, n. 576 e successive modificazioni e integrazioni, concernente la
+riforma della vigilanza sulle assicurazioni;
+VISTO l’articolo 13 del decreto legge 6 luglio 2012, n. 95, convertito con modifiche nella legge n. 
+135 del 7 agosto 2012, concernente disposizioni urgenti per la revisione della spesa pubblica 
+con invarianza dei servizi ai cittadini e recante l’istituzione dell’IVASS;
+VISTO il decreto del Presidente della Repubblica 12 dicembre 2012, pubblicato nella Gazzetta 
+Ufficiale della Repubblica Italiana - Serie generale - n. 303 del 31 dicembre 2012, che ha 
+approvato lo Statuto dell’IVASS, entrato in vigore il 1° gennaio 2013;
+VISTO il decreto legislativo 7 settembre 2005, n. 209, recante il Codice delle Assicurazioni 
+Private e successive modificazioni e integrazioni;
+VISTO il decreto legislativo 30 giugno 2003, n. 196 e successive modificazioni e integrazioni, 
+recante il Codice in materia di protezione dei dati personali;
+1 La presente versione consolidata del Regolamento n. 40/2018 è pubblicata a fini esclusivamente 
+informativi. Il testo consolidato recepisce le modifiche di cui ai Provvedimenti n. 97/2020, n. 128/2023, n. 
+131/2023, n. 134/2023, n. 147/2024, n. 163/2025 e 169/2026 e le annotazioni relative alle disposizioni 
+annullate dalla sentenza TAR Lazio, Roma, Sez. II-ter, 23 giugno 2021, n. 7549.2
+VISTO il Regolamento n. 2016/679 del Parlamento europeo e del Consiglio, del 27 aprile 2016, 
+relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali, 
+nonché alla libera circolazione di tali dati e che abroga la direttiva n. 95/46/CE (Regolamento
+generale sulla protezione dei dati);
+VISTO il decreto legislativo 6 settembre 2005, n. 206 e successive modificazioni e integrazioni,
+recante il Codice del consumo, e in particolare gli articoli 67-bis e seguenti;
+VISTO il decreto legislativo 7 marzo 2005, n. 82 e successive modificazioni e integrazioni, 
+recante il Codice dell’amministrazione digitale;
+VISTO il decreto legislativo 1° settembre 1993, n. 385 e successive modificazioni e integrazioni, 
+recante il Testo unico delle leggi in materia bancaria e creditizia;
+VISTO il decreto legislativo 24 febbraio 1998, n. 58 e successive modificazioni e integrazioni, 
+recante il Testo unico delle disposizioni in materia di intermediazione finanziaria;
+VISTO il decreto del Presidente della Repubblica 28 dicembre 2000, n. 445 e successive 
+modificazioni e integrazioni, recante il Testo unico delle disposizioni legislative e regolamentari 
+in materia di documentazione amministrativa;
+VISTO il decreto legislativo 9 aprile 2003, n. 70, e successive modificazioni ed integrazioni, 
+relativo a taluni aspetti giuridici dei servizi della società dell'informazione nel mercato interno, con 
+particolare riferimento al commercio elettronico;
+VISTO il decreto legislativo 5 dicembre 2005, n. 252 e successive modificazioni e integrazioni, 
+recante la disciplina delle forme pensionistiche complementari;
+VISTA la legge 28 dicembre 2005, n. 262 e successive modificazioni e integrazioni, recante
+disposizioni per la tutela del risparmio e la disciplina dei mercati finanziari;
+VISTA la legge 4 agosto 2006, n. 248, di conversione con modificazioni del decreto legge 4 
+luglio 2006, n. 223, recante disposizioni urgenti per il rilancio economico e sociale, per il 
+contenimento e la razionalizzazione della spesa pubblica, nonché interventi in materia di 
+entrate e di contrasto all’evasione fiscale;
+VISTO il decreto legislativo 21 novembre 2007, n. 231 di attuazione della Direttiva 2005/60/CE 
+concernente la prevenzione dell'utilizzo del sistema finanziario a scopo di riciclaggio dei proventi 
+di attività criminose e di finanziamento del terrorismo nonché della Direttiva 2006/70/CE che ne 
+reca misure di esecuzione e le successive disposizioni modificative ed integrative, nonché le 
+disposizioni regolamentari attuative adottate dall’IVASS;
+VISTO il decreto legge 24 gennaio 2012, n. 1, convertito nella legge 24 marzo 2012, n. 27, c.d. 
+“cresci Italia” e successive modificazioni e integrazioni, recante disposizioni urgenti per la 
+concorrenza, lo sviluppo delle infrastrutture e la competitività;
+VISTO il decreto legge 18 ottobre 2012, n. 179, recante ulteriori misure urgenti per la crescita 
+del Paese, convertito con modifiche nella legge n. 221 del 17 dicembre 2012, e in particolare 
+l’articolo 22;
+VISTA la legge 4 agosto 2017, n. 124 e successive modificazioni e integrazioni, c.d. “legge 
+concorrenza”, recante disposizioni finalizzate a rimuovere ostacoli regolatori all’apertura dei 
+mercati, a promuovere lo sviluppo della concorrenza e a garantire la tutela del consumatore 3
+anche in applicazione dei principi del diritto dell’Unione europea in materia di libera circolazione, 
+concorrenza e apertura dei mercati, nonché delle politiche europee in materia di concorrenza;
+VISTO il Regolamento ISVAP n. 5 del 16 ottobre 2006, e successive modificazioni e integrazioni, 
+concernente la disciplina dell’attività di intermediazione assicurativa e riassicurativa di cui al 
+Titolo IX (Intermediari di assicurazione e di riassicurazione) e di cui all’articolo 183 (Regole di 
+comportamento) del decreto legislativo 7 settembre 2005, n. 209;
+VISTO il Regolamento ISVAP n. 9 del 14 novembre 2007, concernente la disciplina dell’uso di 
+denominazione assicurativa ai sensi dell’articolo 308, comma 3, del decreto legislativo 7 
+settembre 2005, n. 209;
+VISTO il Regolamento ISVAP n. 23 del 9 maggio 2008, concernente la disciplina della 
+trasparenza dei premi e delle condizioni di contratto nell’assicurazione obbligatoria per i veicoli 
+a motore e natanti, di cui all’articolo 131 del decreto legislativo 7 settembre 2005, n. 209;
+VISTO il Regolamento ISVAP n. 24 del 19 maggio 2008, e successive modificazioni e 
+integrazioni, concernente la procedura di presentazione dei reclami all’ISVAP di cui all’articolo 7 
+del decreto legislativo 7 settembre 2005, n. 209 e la procedura di gestione dei reclami da parte 
+delle imprese di assicurazione e degli intermediari di assicurazione;
+VISTO il Provvedimento ISVAP n. 2743 del 27 ottobre 2009 e successive modificazioni e 
+integrazioni, recante istruzioni applicative per la predisposizione del rapporto annuale sul 
+controllo delle reti distributive di cui all'articolo 40 del Regolamento ISVAP n. 5 del 16 ottobre 
+2006;
+VISTO il Regolamento ISVAP n. 34 del 19 marzo 2010 e successive modificazioni e integrazioni,
+recante disposizioni in materia di promozione e collocamento a distanza di contratti di 
+assicurazione di cui agli articoli 183 e 191, comma 1, lettere a) e b), del decreto legislativo 7 
+settembre 2005, n. 209;
+VISTO il Regolamento ISVAP n. 35 del 26 maggio 2010 e successive modificazioni e 
+integrazioni, concernente la disciplina degli obblighi di informazione e della pubblicità dei prodotti 
+assicurativi, di cui al Titolo XIII del decreto legislativo 7 settembre 2005, n. 209;
+VISTO il Regolamento IVASS n. 3 del 5 novembre 2013, sull’attuazione delle disposizioni di cui 
+all’articolo 23 della legge 28 dicembre 2005, n. 262, in materia di procedimenti per l’adozione di 
+atti regolamentari e generali dell’IVASS;
+VISTO il Regolamento IVASS n. 6 del 2 dicembre 2014, concernente la disciplina dei requisiti 
+professionali degli intermediari assicurativi e riassicurativi in attuazione dell’articolo 22, comma 
+9, del decreto-legge 18 ottobre 2012, n. 179, convertito nella legge 17 dicembre 2012, n. 221;
+VISTO il Regolamento IVASS n. 8 del 3 marzo 2015, concernente la definizione delle misure di 
+semplificazione delle procedure e degli adempimenti nei rapporti contrattuali tra imprese di 
+assicurazioni, intermediari e clientela;
+CONSIDERATA la necessità di dare attuazione alla normativa nazionale e dell’Unione europea; 
+CONSIDERATA, altresì, la necessità di revisione periodica della normativa, di cui all’articolo 23 
+della legge 28 dicembre 2005, n. 262, nonché di semplificazione e riordino della disciplina di 
+settore;
+adotta il seguente4
+REGOLAMENTO
+INDICE
+PARTE I – Disposizioni di carattere generale
+Art. 1 (Fonti normative)
+Art. 2 (Definizioni)
+Art. 3 (Ambito di applicazione)
+PARTE II – Accesso all’attività di intermediazione
+Titolo I – Disposizioni applicabili agli intermediari con residenza o sede legale nel territorio 
+della Repubblica 
+Capo I – Disciplina del Registro
+Sezione I – Disposizioni generali
+Art. 4 (Registro degli intermediari assicurativi, anche a titolo accessorio, e riassicurativi)
+Art. 5 (Persone fisiche)
+Art. 6 (Società)
+Art. 7 (Aggiornamento dei dati e pubblico accesso)
+Art. 8 (Soggetti tenuti all’obbligo di dotarsi di un indirizzo di posta elettronica certificata)
+Art. 8-bis (Accesso al portale web del RUI)
+Art. 9 (Adempimenti per la gestione del Registro)
+Sezione II - Iscrizione delle persone fisiche nelle sezioni A o B del Registro
+Art. 10 (Requisiti per l’iscrizione)
+Art. 11 (Contratto di assicurazione della responsabilità civile)
+Art. 12 (Domanda di iscrizione)
+Sezione III - Iscrizione delle società nelle sezioni A o B del Registro
+Art. 13 (Requisiti per l’iscrizione)
+Art. 14 (Requisiti aggiuntivi per l’iscrizione delle società che intendono esercitare l’attività di 
+distribuzione riassicurativa)
+Art. 15 (Contratto di assicurazione della responsabilità civile)
+Art. 16 (Domanda di iscrizione)
+Sezione IV - Iscrizione nella sezione C del Registro
+Art. 17 (Requisiti per l’iscrizione)
+Art. 18 (Modalità per l’iscrizione)
+Sezione V - Iscrizione nella sezione D del Registro
+Art. 19 (Requisiti per l’iscrizione)
+Art. 20 (Requisiti del responsabile dell’attività di distribuzione assicurativa)
+Art. 21 (Domanda di iscrizione)
+Sezione VI - Iscrizione nella sezione E del Registro
+Art. 22 (Requisiti per l’iscrizione delle persone fisiche)
+Art. 23 (Requisiti per l’iscrizione delle società)5
+Art. 24 (Copertura assicurativa della responsabilità civile)
+Art. 25 (Modalità per l’iscrizione)
+Sezione VII - Iscrizione nella sezione F del Registro
+Art. 26 (Requisiti per l’iscrizione delle persone fisiche)
+Art. 27 (Requisiti per l’iscrizione delle società)
+Art. 28 (Modalità per l’iscrizione)
+Sezione VIII - Procedimenti di iscrizione, cancellazione, reiscrizione e disciplina del 
+passaggio ad altra sezione del Registro
+Art. 29 (Iscrizione nel Registro)
+Art. 30 (Cancellazione dal Registro)
+Art. 31 (Reiscrizione delle persone fisiche nel Registro) 
+Art. 32 (Reiscrizione delle società nel Registro)
+Art. 33 (Avvio e modifica di un rapporto di collaborazione con un intermediario già iscritto nella
+sezione E)
+Art. 34 (Passaggio ad altra sezione del Registro)
+Art. 35 (Controlli sul contenuto delle dichiarazioni sostitutive e decadenza dai benefici)
+Capo II – Attività in regime di stabilimento e di libera prestazione di servizi degli intermediari 
+iscritti nel Registro
+Art. 36 (Estensione dell’esercizio dell’attività in altri Stati membri)
+Art. 37 (Collaborazione tra Autorità)
+Titolo II – Disposizioni applicabili agli intermediari con residenza o sede legale in altri Stati 
+membri
+Art. 38 (Elenco annesso al Registro degli intermediari assicurativi, anche a titolo accessorio, 
+e riassicurativi)
+Art. 39 (Disposizioni applicabili agli intermediari iscritti nell’Elenco annesso)
+Art. 40 (Misure nei confronti degli intermediari)
+PARTE III – Esercizio dell’attività di distribuzione
+Titolo I – Svolgimento dell’attività 
+Capo I – Disposizioni generali
+Art. 41 (Modalità di esercizio dell’attività da parte dell’impresa)
+Art. 42 (Modalità di esercizio dell’attività da parte degli intermediari)
+Art. 43 (Obblighi di comunicazione)
+Art. 44 (Adempimenti annuali)
+Art. 45 (Verifiche periodiche)
+Art. 46 (Politiche di organizzazione, gestione e controllo della distribuzione)
+Capo II – Distribuzione di contratti assicurativi da parte degli intermediari iscritti nella 
+sezione D del Registro
+Art. 47 (Condizioni per la distribuzione)6
+Capo III - Esercizio dell’attività per il tramite di addetti operanti all’interno dei locali 
+dell’intermediario
+Art. 48 (Requisiti per lo svolgimento dell’attività)
+Capo IV – Disposizioni particolari
+Art. 49 (Collocamento di forme pensionistiche complementari)
+Art. 50 (Reti di vendita multilevel marketing)
+Art. 51 (Norme particolari in materia di scioglimento dell’incarico di distribuzione conferito a 
+soggetti iscritti nella sezione A)
+Titolo II – Regole di presentazione e comportamento 
+Capo I – Ambito di applicazione
+Art. 52 (Ambito di applicazione)
+Capo II - Regole di comportamento per la distribuzione dei prodotti assicurativi diversi dai 
+prodotti d’investimento assicurativi
+Art. 53 (Limiti all’esercizio dell’attività di intermediazione)
+Art. 54 (Regole generali di comportamento)
+Art. 55 (Conflitti di interesse)
+Art. 56 (Informativa precontrattuale)
+Art. 56-bis (Informativa sul diritto all’oblio oncologico)
+Art. 56-ter (Certificazione attestante l’avvenuto oblio oncologico e cancellazione delle informazioni 
+possedute)
+Art. 57 (Informativa sulle remunerazioni)
+Art. 58 (Valutazione delle richieste ed esigenze del contraente o dell’assicurato)
+Art. 59 (Vendita con consulenza)
+Art. 59-bis (Vendita abbinata)
+Art. 60 (Documentazione da consegnare ai contraenti)
+Art. 61 (Modalità dell’informativa)
+Art. 62 (Utilizzo della firma elettronica avanzata, della firma elettronica qualificata e della firma 
+digitale)
+Art. 63 (Obblighi di separazione patrimoniale)
+Art. 64 (Fideiussione bancaria)
+Art. 65 (Adempimento delle obbligazioni pecuniarie) 
+Art. 66 (Contratti in forma collettiva)
+Art. 67 (Conservazione della documentazione)
+Art. 68 (Documentazione agli atti delle imprese e degli intermediari)
+Capo II-bis - Regole di comportamento per la distribuzione dei prodotti di investimento 
+assicurativi
+Sezione I - Regole generali
+Art. 68-bis (Distribuzione dei prodotti di investimento assicurativi)
+Sezione II – Informativa precontrattuale al contraente
+Art. 68-ter (Informativa precontrattuale)
+Art. 68-quater (Requisiti delle informazioni fornite sul prodotto)
+Art. 68-quinquies (Comunicazioni pubblicitarie)7
+Sezione III – Disposizioni in materia di incentivi
+Art. 68-sexies (Principi generali in materia di incentivi)
+Art. 68-septies (Condizioni di ammissibilità degli incentivi)
+Art. 68-octies (Incentivi riguardanti l’attività di distribuzione assicurativa mediante consulenza su 
+base indipendente)
+Sezione IV – Valutazione dell’adeguatezza e dell’appropriatezza
+Art. 68-novies (Valutazione di adeguatezza)
+Art. 68-decies (Dichiarazione di rispondenza alle richieste ed alle esigenze e di adeguatezza)
+At. 68-undecies (Valutazione di appropriatezza)
+Art. 68-duodecies (Consulenza obbligatoria)
+Art. 68-terdecies (Informazioni da ottenere dal contraente)
+Capo III - Promozione e collocamento di contratti di assicurazione mediante tecniche di 
+comunicazione a distanza
+Art. 69 (Ambito di applicazione)
+Art. 70 (Attività esercitata in regime di stabilimento e di libera prestazione di servizi)
+Art. 71 (Divieto di discriminazione)
+Art. 72 (Collocamento di contratti non richiesti)
+Art. 73 (Informazioni precontrattuali in caso di promozione e collocamento a distanza)
+Art. 74 (Regole di comportamento in caso di promozione e collocamento a distanza)
+Art. 75 (Trasmissione della documentazione)
+Art. 76 (Utilizzo di call center)
+Art. 77 (Sito internet delle imprese di assicurazione)
+Art. 78 (Registrazione dei domìni)
+Art. 79 (Sito internet e profili di social network degli intermediari)
+Art. 80 (Servizi di comparazione)
+Art. 81 (Procedure per il collocamento tramite internet)
+Art. 82 (Comunicazioni commerciali non richieste)
+Art. 83 (Comunicazioni commerciali mediante tecniche di comunicazione a distanza)
+PARTE IV – Formazione e aggiornamento professionale
+Titolo I - Requisiti professionali – formazione e aggiornamento 
+Art. 84 (Prova di idoneità)
+Art. 85 (Commissione esaminatrice)
+Art. 86 (Soggetti tenuti all’obbligo di formazione e aggiornamento)
+Art. 87 (Soggetti che impartiscono la formazione e l’aggiornamento)
+Art. 88 (Formazione professionale)
+Art. 89 (Aggiornamento professionale)
+Art. 89-bis (Formazione e aggiornamento professionale di soggetti iscritti in altri Elenchi o Albi 
+professionali)
+Art. 90 (Modalità di accertamento delle competenze acquisite - Test di verifica) 
+Titolo II - Modalità di formazione e aggiornamento professionale equivalenti all’aula
+Art. 91 (Formazione a distanza)
+Art. 92 (Videoconferenza e webinar)
+Art. 93 (E-learning)8
+Art. 94 (Funzionalità della piattaforma di e-learning)
+Titolo III - Disciplina dei prodotti formativi
+Art. 95 (Contenuti minimi dell’obbligo formativo e di aggiornamento)
+Titolo IV – Soggetti formatori
+Art. 96 (Soggetti formatori)
+PARTE V – Disposizioni transitorie e finali
+Titolo I - Abrogazioni 
+Art. 97 (Abrogazioni)
+Titolo II - Disposizioni transitorie
+Art. 98 (Gestione del Registro)
+Art. 99 (Intermediari iscritti contemporaneamente nella sezione A e nella sezione E del 
+Registro)
+Art. 100 (Iscrizione nel Registro delle persone fisiche in forza della precedente iscrizione 
+nell’Albo nazionale degli agenti di assicurazione e nell’Albo dei mediatori di 
+assicurazione e riassicurazione)
+Art. 101 (Termini per gli iscritti nella sezione D del Registro)
+Art. 102 (Termini per gli intermediari assicurativi a titolo accessorio di cui all’articolo 1, comma 
+1, lettera cc-septies) del Codice)
+Art. 103 (Termini per l’impresa che opera in qualità di distributore)
+Art. 104 (Termini per l’adozione da parte delle imprese delle politiche di organizzazione, 
+gestione e controllo della distribuzione)
+Art. 105 (Termini per la comunicazione delle informazioni di cui all’articolo 109, comma 4- sexies 
+del Codice)
+Art. 106 (Formazione e aggiornamento professionale)
+Titolo III - Disposizioni finali 
+Art. 107 (Pubblicazione ed entrata in vigore)
+Elenco degli Allegati
+- Allegato 1: Informazioni da trasmettere all’IVASS da parte delle imprese di assicurazione 
+per l’iscrizione/cancellazione/reiscrizione dei produttori diretti.
+- Allegato 2: Informazioni da trasmettere all’IVASS da parte delle imprese di assicurazione 
+e riassicurazione ai sensi dell’articolo 43 del Regolamento IVASS n. 40 del 2 agosto 2018.
+- Allegato 3: “Modulo unico precontrattuale (MUP) per i prodotti assicurativi”2
+.
+- Allegato 4: “Modulo unico precontrattuale (MUP) per i prodotti d’investimento 
+2 Allegato inserito dall’articolo 1, comma 1, lett. b) del Provvedimento IVASS n. 147/2024 e modificato 
+dall’articolo 1, comma 3, del Provvedimento IVASS n. 163/2025 e dall’articolo 1, comma 7, del
+Provvedimento IVASS n. 169/2026.9
+assicurativi”3
+.
+- Allegato 5: Materie della prova di idoneità per l’iscrizione nelle sezioni A e B del RUI.
+- Allegato 6: Materie dei corsi di formazione e aggiornamento professionale.
+3 Allegato inserito dall’articolo 1, comma 1, lett. b) del Provvedimento IVASS n. 147/2024 e modificato 
+dall’articolo 1, comma 3, del Provvedimento IVASS n. 163/2025 e dall’articolo 1, comma 8, del
+Provvedimento IVASS n. 169/2026.10
+PARTE I
+Disposizioni di carattere generale
+Art. 1
+(Fonti normative)
+1. Il presente Regolamento è adottato ai sensi degli articoli 3, 5, 9, 109, 109-bis, 110, 111, 
+112, 114-bis, 116-quinquies, 119-bis, 119-ter, 120, 120-bis, 120-quater, 121 e 191 del 
+decreto legislativo 7 settembre 2005, n. 209 e successive modificazioni e integrazioni, 
+nonché ai sensi dell’articolo 22, del decreto legge 18 ottobre 2012, n. 179, convertito con 
+modifiche nella legge 17 dicembre 2012, n. 221. 
+Art. 2
+(Definizioni)
+1. Ove non diversamente specificato, ai fini del presente Regolamento valgono le definizioni 
+dettate dal decreto legislativo 7 settembre 2005, n. 209 e successive modificazioni e 
+integrazioni. In aggiunta, si intende per: 
+a) “aderente”: Il soggetto che valuta e liberamente decide di usufruire della copertura di 
+un contratto assicurativo collettivo, manifestando un’espressa volontà e sostenendo 
+in tutto o in parte, direttamente o indirettamente, l’onere economico del premio;
+b) “addetti all’attività di distribuzione al di fuori dei locali dell’intermediario per il quale 
+operano”: gli intermediari, quali i dipendenti, i collaboratori, i produttori e gli altri 
+incaricati degli intermediari iscritti nelle sezioni A, B, D, E o F del Registro degli 
+intermediari assicurativi, anche a titolo accessorio, e riassicurativi, di cui all’articolo
+109 del decreto legislativo 7 settembre 2005, n. 209, ovvero degli intermediari inseriti 
+nell’Elenco annesso, che svolgono l’attività di distribuzione assicurativa e
+riassicurativa al di fuori dei locali dove l’intermediario opera;
+c) “addetti all’attività di distribuzione all’interno dei locali in cui l’intermediario opera”: 
+gli sportellisti bancari e postali, i dipendenti, i collaboratori e gli altri incaricati
+degli intermediari iscritti nelle sezioni A, B, D, E o F del Registro degli intermediari 
+assicurativi, anche a titolo accessorio, e riassicurativi, di cui all’articolo 109 del
+decreto legislativo 7 settembre 2005, n. 209, ovvero degli intermediari inseriti 
+nell’Elenco annesso abilitati ad operare nel territorio della Repubblica in 
+stabilimento, che svolgono l’attività di distribuzione assicurativa o riassicurativa nei 
+locali di tali intermediari;
+d) “agenti”: gli intermediari che agiscono in nome o per conto di una o più imprese
+di assicurazione o di riassicurazione;
+d-bis) “Arbitro Assicurativo”: il sistema di risoluzione stragiudiziale delle controversie, 
+previsto dagli articoli 141, comma 7, del codice del consumo e 187.1 del decreto 
+legislativo 7 settembre 2005, n. 209, istituito presso l'IVASS e disciplinato dal decreto 
+del Ministro delle imprese e del made in Italy 6 novembre 2024, n. 215;4
+e) “assicurazione obbligatoria della responsabilità civile derivante dalla circolazione dei 
+veicoli a motore e dei natanti”: l’assicurazione obbligatoria della responsabilità civile 
+derivante dalla circolazione dei veicoli a motore per i rischi del ramo 10, diversi dalla 
+4 Lettera inserita dall’articolo 1, comma 1, del Provvedimento n. 163/2025.11
+responsabilità del vettore, e per i rischi del ramo 12 di cui all’articolo 2, comma 3, del 
+decreto legislativo 7 settembre 2005, n. 209;
+f) “banche”: le banche autorizzate ai sensi dell’articolo 14 del decreto legislativo
+1°settembre 1993, n. 385;
+g) “call center”: un insieme di risorse umane e di infrastrutture specializzate che 
+consente contatti e comunicazioni multicanale con i contraenti;
+g-bis) “carta d’identità elettronica” o “CIE”: il documento d’identità munito di elementi per 
+l’identificazione fisica del titolare rilasciato su supporto informatico dalle 
+amministrazioni comunali con la prevalente finalità di dimostrare l’identità 
+anagrafica del suo titolare per come definito dal Codice dell’amministrazione 
+digitale5
+;
+g-ter) “carta nazionale dei servizi” o “CNS”: il documento rilasciato su supporto informatico 
+per consentire l’accesso per via telematica ai servizi erogati dalle pubbliche 
+amministrazioni disciplinata dal Codice dell’amministrazione digitale e successive 
+modifiche e integrazioni per come definito dal Codice dell’amministrazione 
+digitale6
+;
+h) “Codice”: il decreto legislativo 7 settembre 2005, n. 209, e successive modificazioni 
+e integrazioni, recante il Codice delle Assicurazioni Private; 
+i) “collaborazione orizzontale”: collaborazione tra intermediari operativi iscritti nelle
+sezioni A, B, D del Registro degli intermediari assicurativi, anche a titolo 
+accessorio, e riassicurativi di cui all’articolo 109 del decreto legislativo 7 settembre 
+2005, n. 209 o nell’Elenco annesso al Registro di cui all’articolo 116-quinquies del 
+medesimo decreto, ai sensi dell’articolo 22, comma 10, del decreto legge 18 ottobre 
+2012, n. 179, convertito nella legge 17 dicembre 2012, n. 221;
+i-bis) “Consulenza su base indipendente”: la consulenza prevista dall’articolo 24-bis, 
+comma 2, del Testo Unico delle disposizioni in materia di intermediazione 
+finanziaria;
+7
+“i-ter) “conclusione del trattamento attivo della patologia”: ai fini della formazione dell’“oblio 
+oncologico”, per conclusione del trattamento attivo della patologia si intende, in 
+mancanza di recidive, la data dell’ultimo trattamento farmacologico antitumorale, 
+radioterapico o chirurgico;8
+j) “contraente” o “cliente”: la persona fisica o giuridica in favore della quale un 
+distributore svolge attività di distribuzione assicurativa;9
+k) “contratto di assicurazione della responsabilità civile”: la copertura assicurativa prevista 
+dall’articolo 110, comma 3, e dall’articolo 112, comma 3, del Codice;
+l) “contratti standardizzati”: i contratti assicurativi ai quali accedono garanzie o clausole 
+5 Lettera inserita dall’articolo 1, comma 1, del Provvedimento IVASS n. 134/2023.
+6 Lettera inserita dall’articolo 1, comma 1, del Provvedimento IVASS n. 134/2023.
+7 Lettera inserita dall’articolo 4, comma 1, lett. a), del Provvedimento IVASS n. 97/2020.
+8 Lettera inserita dall’articolo 1, comma 1, del Provvedimento IVASS n. 169/2026.
+9 Lettera modificata dall’articolo 4, comma 1, lett. b), del Provvedimento IVASS n. 97/2020. 12
+predeterminate che vengono rimesse alla libera scelta del contraente, non 
+modificabili da parte del soggetto incaricato della distribuzione;
+m) “contributo di vigilanza”: il contributo di cui all’articolo 336 del decreto legislativo 7 
+settembre 2005, n. 209;
+n) “corso”: insieme omogeneo, coordinato e sequenziale di uno o più moduli formativi 
+idonei al raggiungimento di un obiettivo di apprendimento;
+n-bis) “DIP aggiuntivo IBIP”: Documento informativo precontrattuale aggiuntivo per i 
+prodotti d’investimento assicurativi come disciplinato dal Regolamento IVASS n. 41 
+del 2 agosto 2018 recante disposizioni in materia di informativa, pubblicità e 
+realizzazione dei prodotti assicurativi ai sensi del decreto legislativo 7 settembre 
+2005, n. 209 – Codice delle assicurazioni private;10
+o) “dipendenti dell’impresa”: il personale dell’impresa di assicurazione o riassicurazione 
+direttamente coinvolto nell'attività di distribuzione;
+“o-bis) “diritto all’oblio oncologico”: il diritto, previsto dall’articolo 2 della Legge 7 dicembre 
+2023, n. 193 in relazione alla stipulazione o al rinnovo di contratti assicurativi, delle 
+persone guarite da una patologia oncologica di non fornire informazioni, né subire 
+indagini, ivi incluse a visite mediche di controllo e accertamenti sanitari, in merito alla 
+pregressa condizione patologica da cui siano state precedentemente affette ed il cui 
+trattamento attivo si sia concluso, senza episodi di recidiva, da più di dieci anni alla 
+data della richiesta. Tale periodo è ridotto a cinque anni, nel caso in cui la patologia 
+sia insorta prima del compimento del ventunesimo anno di età. Per le patologie 
+oncologiche previste dalla tabella di cui all'Allegato I, del Decreto del Ministero della 
+salute del 22 marzo 2024, il diritto all'oblio oncologico, in deroga ai termini previsti 
+dall’articolo 2, comma 1, della legge 7 dicembre 2023, n. 193, matura nei termini 
+indicati nello stesso Allegato;11
+p) “distributore”: qualsiasi intermediario assicurativo o riassicurativo, intermediario 
+assicurativo a titolo accessorio e impresa di assicurazione o riassicurazione;
+q) “distribuzione assicurativa”: le attività consistenti nel fornire consulenza in materia di 
+contratti di assicurazione, proporre contratti di assicurazione o compiere altri atti 
+preparatori relativi alla loro conclusione, concludere tali contratti ovvero collaborare, 
+segnatamente in caso di sinistri, alla loro gestione ed esecuzione, inclusa la fornitura 
+di informazioni relativamente a uno o più contratti di assicurazione sulla base di 
+criteri scelti dal cliente tramite un sito internet o altri mezzi e la predisposizione di 
+una classifica di prodotti assicurativi, compreso il confronto tra prezzi e tra prodotti o 
+lo sconto sul premio di un contratto di assicurazione, se il cliente è in grado di 
+stipulare direttamente o indirettamente un contratto di assicurazione tramite un sito 
+internet o altri mezzi;12
+q-bis) “distribuzione riassicurativa”: le attività, anche quando sono svolte da un'impresa di 
+riassicurazione senza il coinvolgimento di un intermediario riassicurativo, consistenti 
+nel fornire consulenza in materia di contratti di riassicurazione, proporre contratti di 
+riassicurazione o compiere altri atti preparatori relativi alla loro conclusione, 
+10 Lettera inserita dall’articolo 4, comma 1, lett. c), del Provvedimento IVASS n. 97/2020.
+11 Lettera inserita dall’articolo 1, comma 2, del Provvedimento IVASS n. 169/2026.
+12 Lettera modificata dall’articolo 4, comma 1, lett. d), del Provvedimento IVASS n. 97/2020. 13
+concludere tali contratti ovvero collaborare, segnatamente in caso di sinistri, alla loro 
+gestione ed esecuzione;13
+r) “documento informatico”: la rappresentazione informatica di atti, fatti o dati 
+giuridicamente rilevanti, disciplinata dal decreto legislativo 7 marzo 2005, n. 82 e 
+successive modificazioni e integrazioni;
+s) “e-learning”: apprendimento realizzato tramite l'utilizzo delle tecnologie multimediali 
+e di internet;
+s-bis) “fattori di sostenibilità”: fattori di sostenibilità ai sensi dell’articolo 2, punto 24, del 
+Regolamento (UE) 2019/208814;
+t) “firma digitale”: particolare tipo di firma elettronica avanzata disciplinata dal decreto 
+legislativo 7 marzo 2005, n. 82 e successive modificazioni e integrazioni; 
+u) “firma elettronica”, “firma elettronica avanzata” e “firma elettronica qualificata”: firme 
+definite dall’articolo 3, comma 1, punti 10, 11 e 12 del Regolamento (UE) n. 910/2014 
+del Parlamento europeo e del Consiglio del 23 luglio 2014;
+v) “Fondo di garanzia”: il Fondo di garanzia per i mediatori di assicurazione e di 
+riassicurazione di cui all'articolo 115 del decreto legislativo 7 settembre 2005, n. 209;
+w) “formazione in aula”: la formazione conseguita attraverso la partecipazione a corsi 
+che prevedono la compresenza di docenti e discenti nello stesso luogo;
+x) “impresa che opera in qualità di distributore”: l’impresa di assicurazione o di 
+riassicurazione quando svolge direttamente l’attività di distribuzione assicurativa e 
+riassicurativa ai sensi dell’articolo 109, comma 1-bis del decreto legislativo 7 
+settembre 2005, n. 209, per il tramite dei propri dipendenti e/o attraverso l’utilizzo di 
+tecniche di comunicazione a distanza;
+y) “imprese preponenti”: le imprese di assicurazione o di riassicurazione che 
+conferiscono incarichi finalizzati all’esercizio dell’attività di distribuzione assicurativa 
+e/o riassicurativa ad intermediari iscritti nelle sezioni A, D e F del Registro degli 
+intermediari assicurativi, anche a titolo accessorio, e riassicurativi di cui all’articolo 
+109 del decreto legislativo 7 settembre 2005, n. 209 ovvero a intermediari inseriti 
+nell’Elenco annesso;
+y-bis) “incentivo”: secondo quanto previsto dall’articolo 2, par. 1, (2), del Regolamento 
+Delegato (UE) 2359/2017, qualsiasi onorario, commissione o vantaggio non 
+monetario fornito da o a tale intermediario o impresa in relazione alla distribuzione di 
+un prodotto di investimento assicurativo, a o da qualsiasi soggetto diverso dal cliente 
+interessato dalla transazione in questione o da un soggetto che agisca per conto di 
+tale cliente;15
+z) “intermediari finanziari”: gli intermediari finanziari iscritti nell’Albo degli intermediari 
+finanziari di cui all’articolo 106 del decreto legislativo 1° settembre 1993, n. 385 e 
+successive modificazioni e integrazioni;
+13 Lettera inserita dall’articolo 4, comma 1, lett. e), del Provvedimento IVASS n. 97/2020.
+14 Lettera inserita dall’articolo 3, comma 1, lett. a), del Provvedimento IVASS n. 131/2023.
+15 Lettera inserita dall’articolo 4, comma 1, lett. f), del Provvedimento IVASS n. 97/2020.14
+aa) “intermediario”: qualsiasi intermediario assicurativo, intermediario riassicurativo e 
+intermediario assicurativo a titolo accessorio;
+bb) “istituti di pagamento”: le imprese, diverse dalle banche e dagli istituti di moneta 
+elettronica, autorizzate a prestare i servizi di pagamento, ai sensi dell’articolo 1, 
+comma 1, h-sexies) del decreto legislativo 1° settembre 1993, n. 385 e successive 
+modificazioni e integrazioni;
+bb-bis) “KID”: il documento contenente le informazioni chiave per i prodotti d'investimento 
+assicurativi, come disciplinato dal Regolamento Delegato (UE) 2017/653 dell’8 
+marzo 2017, che integra il Regolamento (UE) n. 1286/2014 del 26 novembre 2014, 
+relativo ai documenti contenenti le informazioni chiave per i prodotti d’investimento 
+al dettaglio e assicurativi preassemblati;16
+cc) “LCMS (Learning Content Management System)”: sistemi per la gestione diretta dei 
+contenuti formativi;
+dd) “LMS (learning management system)”: piattaforma applicativa (o insieme di 
+programmi) che permette l'erogazione dei corsi in modalità e-learning e, in 
+particolare, gestisce gli utenti, la distribuzione dei corsi on-line, il tracciamento delle 
+attività on-line e l'analisi delle statistiche;
+ee) “locali dell’intermediario”: le sedi o le dipendenze in cui opera l’intermediario,
+iscritto nelle sezioni A, B, D, E o F del Registro, intese come i locali accessibili al
+pubblico o adibiti al ricevimento del pubblico, anche nel caso in cui l’accesso sia
+sottoposto a forme di controllo;
+ff) “mediatori o broker”: gli intermediari che agiscono su incarico del cliente e che
+non hanno poteri di rappresentanza di imprese di assicurazione o di riassicurazione;
+gg) “modulo formativo”: unità didattica di base finalizzata alla trattazione di uno o più 
+argomenti didattici omogenei;
+hh) “periti assicurativi”: i soggetti iscritti nel ruolo di cui all’articolo 157 del decreto 
+legislativo 7 settembre 2005, n. 209, che svolgono l’attività professionale di 
+accertamento e stima dei danni alle cose derivanti dalla circolazione, dal furto e 
+dall’incendio dei veicoli a motore e dei natanti;
+ii) “polizza”: documento probatorio del contratto di assicurazione, ai sensi dell’articolo 
+1888 del Codice civile;
+jj) “posta elettronica”: servizio internet tramite il quale ogni utente abilitato può inviare 
+e ricevere dei messaggi utilizzando un computer o altro dispositivo elettronico 
+connesso in rete attraverso un proprio account di posta registrato presso un provider
+del servizio;
+kk) “posta elettronica certificata”: sistema di comunicazione in grado di attestare l'invio 
+e l'avvenuta consegna di un messaggio di posta elettronica e di fornire ricevute 
+opponibili ai terzi”;
+16 Lettera inserita dall’articolo 4, comma 1, lett. g), del Provvedimento IVASS n. 97/2020.15
+ll) “Poste Italiane spa - Divisione servizi di bancoposta”: la società Poste Italiane -
+Divisione servizi di bancoposta, autorizzata ai sensi dell’articolo 2 del decreto del 
+Presidente della Repubblica 14 marzo 2001, n. 144;
+ll-bis) “preferenze di sostenibilità”: la scelta prevista dall’articolo 2, punto 4, del 
+Regolamento delegato (UE) 2017/235917;
+mm) “produttori diretti”: gli intermediari che, anche in via sussidiaria rispetto all’attività 
+svolta a titolo principale, esercitano l’intermediazione assicurativa nei rami vita e
+nei rami infortuni e malattia per conto e sotto la piena responsabilità di un’impresa
+di assicurazione e che operano senza obblighi di orario o di risultato esclusivamente
+per l’impresa medesima;
+nn) “pubblicità”: qualsiasi messaggio, diffuso con ogni mezzo di comunicazione e con 
+qualunque modalità, avente la finalità di promuovere i prodotti assicurativi;
+oo) “Registro” o “RUI”: il Registro degli intermediari assicurativi, anche a titolo 
+accessorio, e riassicurativi, di cui all’articolo 109 del decreto legislativo 7 settembre
+2005, n. 209;
+oo-bis) “Regolamento (UE) 2017/565”: il Regolamento Delegato (UE) 2017/565 della 
+Commissione del 25 aprile 2016 che integra la Direttiva 2014/65/UE del Parlamento 
+europeo e del Consiglio per quanto riguarda i requisiti organizzativi e le condizioni 
+di esercizio dell'attività delle imprese di investimento e le definizioni di taluni termini 
+ai fini di detta direttiva;18
+oo-ter) “Regolamento (UE) 2017/2359”: il Regolamento Delegato (UE) 2017/2359 della 
+Commissione del 21 settembre 2017 che integra la direttiva (UE) 2016/97 del 
+Parlamento europeo e del Consiglio per quanto riguarda gli obblighi di informazione 
+e le norme di comportamento applicabili alla distribuzione di prodotti di investimento 
+assicurativi;19
+oo-quater) “Direttiva Delegata (UE) 2017/593”: Direttiva Delegata (UE) 2017/593 della 
+Commissione del 7 aprile 2016 che integra la Direttiva 2014/65/UE del Parlamento 
+europeo e del Consiglio, per quanto riguarda la salvaguardia degli strumenti 
+finanziari e dei fondi dei clienti, gli obblighi di governance dei prodotti e le regole 
+applicabili per la fornitura o ricezione di onorari, commissioni o benefici monetari o 
+non monetari;20
+oo-quinquies) “Regolamento (UE) 2019/2088”: il Regolamento (UE) 2019/2088 del 
+Parlamento europeo e del Consiglio del 27 novembre 2019 relativo all’informativa 
+sulla sostenibilità nel settore dei servizi finanziari21;
+oo-sexies) “Regolamento (UE) 2020/852”: il Regolamento (UE) 2020/852 del 
+Parlamento europeo e del Consiglio del 18 giugno 2020 relativo all’istituzione di un 
+quadro che favorisce gli investimenti sostenibili e recante modifica del 
+17 Lettera inserita dall’articolo 3, comma 1, lett. b), del Provvedimento IVASS n. 131/2023.
+18 Lettera inserita dall’articolo 4, comma 1, lett. h), del Provvedimento IVASS n. 97/2020.
+19 Lettera inserita dall’articolo 4, comma 1, lett. h), del Provvedimento IVASS n. 97/2020.
+20 Lettera inserita dall’articolo 4, comma 1, lett. h), del Provvedimento IVASS n. 97/2020.
+21 Lettera inserita dall’articolo 3, comma 1, lett. c), n. i), del Provvedimento IVASS n. 131/2023.16
+Regolamento (UE) 2019/208822;
+oo-septies) “Regolamento (UE) 2022/1288”: il Regolamento delegato (UE) 2022/1288 del 
+Parlamento europeo e del Consiglio europeo del 6 aprile 2022 che integra il 
+Regolamento (UE) 2019/2088 per quanto riguarda le norme tecniche di 
+regolamentazione che specificano i dettagli del contenuto e della presentazione 
+delle informazioni relative al principio «non arrecare un danno significativo», che 
+specificano il contenuto, le metodologie e la presentazione delle informazioni 
+relative agli indicatori di sostenibilità e agli effetti negativi per la sostenibilità, 
+nonché il contenuto e la presentazione delle informazioni relative alla promozione 
+delle caratteristiche ambientali o sociali e degli obiettivi di investimento sostenibile 
+nei documenti precontrattuali, sui siti web e nelle relazioni periodiche23;
+pp) “responsabili della distribuzione dell’impresa”: le persone fisiche che, nell'ambito 
+dell’impresa per la quale operano, hanno funzioni direttive e/o poteri decisionali con 
+correlate responsabilità ed esercitano funzioni di direzione e/o di coordinamento 
+ovvero di controllo dell’attività distributiva dell’impresa che opera in qualità di 
+distributore;
+qq) responsabili dell’attività di distribuzione dell’intermediario”: le persone fisiche che, 
+nell’ambito della società di intermediazione per la quale operano, hanno funzioni 
+direttive e/o poteri decisionali con correlate responsabilità ed esercitano funzioni di 
+direzione e/o di coordinamento ovvero di controllo dell’attività di distribuzione 
+assicurativa e/o riassicurativa svolta dalla società;
+rr) “rete distributiva diretta”: i dipendenti di imprese direttamente coinvolti nell’attività di 
+distribuzione, inclusi gli addetti dei call center, gli intermediari iscritti nella sezione A, 
+D o F del RUI, inclusi i relativi addetti all’attività di distribuzione iscritti nella sezione 
+E del RUI o operanti all’interno dei locali e i relativi addetti dei call center, nonché gli 
+intermediari iscritti nella sezione C del RUI;
+ss) “reti di vendita multilevel marketing”: le reti distributive operanti con tecniche di 
+vendita quali il multilevel marketing, il network marketing o affini in cui, tra l’altro, il 
+venditore procaccia clienti che possono diventare a loro volta venditori e percepisce 
+una remunerazione sia sul contratto direttamente venduto che sui contratti venduti 
+dagli altri componenti la rete che egli stesso ha arruolato;
+ss-bis) “schema di incentivazione”: secondo quanto previsto dall’articolo 2, par. 1, (3), del 
+Regolamento Delegato (UE) 2359/2017, un insieme di norme che disciplinano il 
+pagamento degli incentivi, incluse le condizioni secondo le quali gli incentivi vengono 
+corrisposti;24
+ss-ter) “rischi di sostenibilità”: rischi di sostenibilità ai sensi dell’articolo 1, punto 55-quater, 
+del Regolamento delegato (UE) 2015/3525;
+ss-quater) “SPID”: sistema pubblico per la gestione dell’identità digitale di cittadini e 
+imprese, per come definito dal Codice dell’amministrazione digitale26;
+22 Lettera inserita dall’articolo 3, comma 1, lett. c), n. ii), del Provvedimento IVASS n. 131/2023.
+23 Lettera inserita dall’articolo 1, comma 2, del Provvedimento IVASS n. 147/2024.
+24 Lettera inserita dall’articolo 4, comma 1, lett. i), del Provvedimento IVASS n. 97/2020.
+25 Lettera inserita dall’articolo 3, comma 1, lett. d), del Provvedimento IVASS n. 131/2023.
+26 Lettera inserita dall’articolo 1, comma 2, del Provvedimento IVASS n. 134/2023.17
+tt) “società di intermediazione mobiliare” o Sim”: le società di intermediazione
+mobiliare autorizzate ai sensi dell’articolo 19 del decreto legislativo 24 febbraio 1998,
+n. 58;
+uu) “strumenti di pagamento elettronici”: dispositivi elettronici e/o insieme di procedure 
+elettroniche concordate tra l’utilizzatore e il prestatore di servizi di pagamento di cui 
+l’utilizzatore si avvale per impartire un ordine di pagamento;
+vv) “tecniche di comunicazione a distanza”: qualunque tecnica di contatto con la 
+clientela che, senza la presenza fisica e simultanea del distributore e del contraente, 
+possa essere impiegata per il collocamento a distanza di contratti assicurativi e 
+riassicurativi;
+ww) “videoconferenza”: modalità di apprendimento a distanza attraverso la 
+contemporanea partecipazione e interazione di docenti e discenti;
+xx) “webinar (o web-based seminar)”: modalità di apprendimento a distanza attraverso 
+la contemporanea partecipazione e interazione di docenti e discenti e la condivisione 
+di materiale formativo.
+Art. 3
+(Ambito di applicazione)
+1. Il presente Regolamento disciplina le condizioni di accesso all’attività di distribuzione 
+assicurativa e riassicurativa come definita dall’articolo 2, comma 1, lettera q), e l’esercizio 
+della stessa.
+2. Costituisce altresì attività di distribuzione assicurativa l’attività di cui all’articolo 2, comma 1, 
+lettera q), svolta a titolo oneroso nel contesto di un’attività commerciale, professionale o di 
+una diversa attività principale e anche se tale attività riguardi contratti di assicurazione 
+abbinati alla vendita di beni o alla prestazione di servizi forniti a titolo di attività principale.
+3. Costituisce, inoltre, attività di distribuzione assicurativa la stipulazione di contratti o 
+convenzioni assicurative in forma collettiva per conto di singoli assicurati, qualora questi 
+ultimi sostengano, direttamente o indirettamente, in tutto o in parte, l’onere economico 
+connesso al pagamento dei premi e il soggetto che stipula il contratto o la convenzione 
+percepisca un compenso.
+4. Il presente Regolamento non si applica:
+a) alle attività di cui all’articolo 107, comma 3, del Codice;
+b) alla distribuzione assicurativa esercitata da intermediari assicurativi a titolo 
+accessorio, laddove siano soddisfatte congiuntamente le condizioni fissate 
+dall’articolo 107, comma 4, del Codice e fermi, in ogni caso, gli obblighi imposti 
+dall’articolo 107, comma 5, del Codice.
+PARTE II – Accesso all’attività di intermediazione
+Titolo I – Disposizioni applicabili agli intermediari con residenza o sede legale nel 
+territorio della Repubblica
+Capo I – Disciplina del Registro18
+Sezione I – Disposizioni generali
+Art. 4
+(Registro degli intermediari assicurativi, anche a titolo accessorio, e riassicurativi)
+1. È istituito presso l’IVASS il Registro degli intermediari assicurativi, anche a titolo 
+accessorio, e riassicurativi che hanno residenza o sede legale nel territorio della 
+Repubblica.
+2. Il Registro è suddiviso in sei sezioni nelle quali sono iscritti, ai sensi dell’articolo 109 del
+Codice, gli intermediari come di seguito indicato:
+a) sezione A: gli agenti;
+b) sezione B: i mediatori;
+c) sezione C: i produttori diretti;
+d) sezione D: le banche, gli intermediari finanziari, gli istituti di pagamento, le Sim e
+Poste Italiane spa – Divisione servizi di bancoposta;
+e) sezione E: gli addetti all’attività di distribuzione al di fuori dei locali dell’intermediario, 
+iscritto nella sezione A, B, D o F, per il quale operano, gli intermediari assicurativi a 
+titolo accessorio che operano su incarico di altro intermediario ai sensi dell’articolo 
+109-bis, comma 5, del Codice, nonché gli addetti degli intermediari iscritti nella 
+sezione E che operano al di fuori dei locali di questi ultimi. Non è richiesta l’iscrizione 
+nella sezione E dei dipendenti e/o collaboratori che operano esclusivamente 
+all’interno dei locali degli intermediari iscritti nella sezione E;
+f) sezione F: gli intermediari assicurativi a titolo accessorio che, ai sensi dell’articolo 
+109-bis, comma 1, del Codice, operano su incarico di una o più imprese di 
+assicurazione.
+3. Nelle sezioni A, B, D ed F del Registro sono indicati gli intermediari temporaneamente non 
+operanti, mediante evidenza:
+a) nelle sezioni A e F, degli iscritti che non hanno in corso incarichi di distribuzione o 
+che non hanno assolto, o per i quali non è stato assolto, l’adempimento
+dell’obbligo di stipulazione del contratto di assicurazione della responsabilità civile 
+di cui all’articolo 11;
+b) nella sezione B, degli iscritti che non hanno assolto, o per i quali non è stato assolto, 
+l’adempimento dell’obbligo di stipulazione del contratto di assicurazione della 
+responsabilità civile di cui all’articolo 11;
+c) nella sezione D, degli iscritti che non hanno in corso incarichi di distribuzione 
+assicurativa.
+Art. 5
+(Persone fisiche)
+1. Per gli intermediari persone fisiche, il Registro riporta almeno le seguenti informazioni:
+a) cognome e nome;
+b) luogo e data di nascita;
+c) numero e data di iscrizione;
+d) relativamente agli intermediari iscritti nella sezione A, denominazione sociale 
+dell’impresa o delle imprese di assicurazione o di riassicurazione, per la quale o per 
+le quali svolgono l’attività;
+e) relativamente agli intermediari iscritti nelle sezioni C o F, la denominazione sociale

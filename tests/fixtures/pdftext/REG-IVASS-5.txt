@@ -1,0 +1,274 @@
+REGOLAMENTO N. 5 DEL 21 LUGLIO 2014 
+REGOLAMENTO CONCERNENTE DISPOSIZIONI ATTUATIVE CIRCA LE MODALITÀ DI 
+ADEMPIMENTO DEGLI OBBLIGHI DI ADEGUATA VERIFICA DELLA CLIENTELA E DI 
+REGISTRAZIONE DA PARTE DELLE IMPRESE DI ASSICURAZIONE E DEGLI 
+INTERMEDIARI ASSICURATIVI, AI SENSI DELL’ARTICOLO 7, COMMA 2, DEL 
+DECRETO LEGISLATIVO 21 NOVEMBRE 2007, N. 231. 
+L’IVASS 
+(Istituto per la vigilanza sulle assicurazioni) 
+VISTO il decreto legge 6 luglio 2012, n. 95, convertito in legge 7 agosto 2012, n. 135, 
+concernente disposizioni urgenti per la revisione della spesa pubblica con invarianza dei 
+servizi ai cittadini e recante l’istituzione dell’IVASS; 
+VISTO il decreto legislativo 21 novembre 2007, n. 231 e successive modificazioni ed 
+integrazioni, recante attuazione della direttiva 2005/60/CE concernente la prevenzione 
+dell’utilizzo del sistema finanziario a scopo di riciclaggio dei proventi di attività criminose e di 
+finanziamento del terrorismo nonché della direttiva 2006/70/CE che ne reca misure di 
+esecuzione; 
+VISTO in particolare l’articolo 7, comma 2, del decreto legislativo 21 novembre 2007, n. 231 
+il quale prevede che, nel rispetto delle finalità e nell’ambito dei poteri regolamentari previsti 
+dai rispettivi ordinamenti di settore, l’IVASS e le altre Autorità di vigilanza di settore, d’intesa 
+tra loro, emanano disposizioni in tema di modalità di adempimento degli obblighi di adeguata 
+verifica della clientela e di registrazione; 
+VISTO il decreto legislativo 7 settembre 2005, n. 209 e successive modificazioni ed 
+integrazioni, recante il Codice delle Assicurazioni Private; 
+VISTO il Regolamento ISVAP n. 41 del 15 maggio 2012 concernente disposizioni attuative in 
+materia di organizzazione, procedure e controlli interni volti a prevenire l’utilizzo delle 
+imprese di assicurazione e degli intermediari assicurativi a fini di riciclaggio e di 
+finanziamento del terrorismo, ai sensi dell’articolo 7, comma 2, del decreto legislativo 21 
+novembre 2007, n. 231. 
+VISTO il Provvedimento di Banca d’Italia, approvato con delibera n. 895 del 23 dicembre 
+2009, recante disposizioni attuative per la tenuta dell’Archivio Unico Informatico e per le 
+modalità semplificate di registrazione di cui all’articolo 37, commi 7 e 8, del decreto 
+legislativo 21 novembre 2007, n. 231; 
+TENUTO CONTO degli esiti della consultazione pubblica; 
+VISTA la Delibera n. 25 assunta dal Direttorio integrato dell’IVASS nella seduta del 18 
+febbraio 2014 con la quale è stato approvato il presente regolamento; 
+VISTE le intese di Banca d’Italia e Consob pervenute, rispettivamente, in data 11 luglio 2014 
+e 20 marzo 2014; 
+adotta il seguente: 2 
+REGOLAMENTO 
+INDICE 
+CAPO I 
+Disposizioni di carattere generale 
+Art. 1 (Fonti normative) 
+Art. 2 (Definizioni) 
+Art. 3 (Ambito di applicazione) 
+CAPO II 
+Obblighi di adeguata verifica 
+Sezione I – Il rischio di riciclaggio e di finanziamento del terrorismo 
+Art. 4 (Approccio basato sul rischio) 
+Art. 5 (Valutazione del rischio di riciclaggio e di finanziamento del terrorismo) 
+Art. 6 (Profilatura della clientela) 
+Sezione II – Obblighi di adeguata verifica della clientela 
+Art. 7 (Principi generali) 
+Art. 8 (Contenuto degli obblighi) 
+Art. 9 (Identificazione del cliente, del beneficiario e dell’esecutore) 
+Art. 10 (Identificazione del titolare effettivo) 
+Art. 11 (Verifica dei dati relativi al cliente, al beneficiario, all’esecutore e al titolare 
+effettivo) 
+Art. 12 (Rapporti continuativi ed operazioni che comportano l’identificazione di una 
+pluralità di soggetti) 
+Art. 13 (Acquisizione delle informazioni sullo scopo e la natura prevista dal rapporto 
+continuativo e dall’operazione occasionale) 
+Art. 14 (Controllo costante nel corso del rapporto continuativo) 
+Art. 15 (Obblighi di conservazione) 
+Art. 16 (Impossibilità di effettuare l’adeguata verifica: obbligo di astensione) 
+Sezione III – Misure semplificate di adeguata verifica della clientela 
+Art. 17 (Principi generali) 
+Art. 18 (Modalità di esecuzione) 
+Art. 19 (Astensione dall’applicazione della procedura semplificata) 
+Art. 20 (Esenzione dagli obblighi di adeguata verifica della clientela) 
+Sezione IV – Obblighi rafforzati di adeguata verifica della clientela 
+Art. 21 (Principi generali) 
+Art. 22 (Operatività a distanza) 
+Art. 23 (Persone politicamente esposte PEPs) 
+Sezione V – Esecuzione da parte dei terzi degli obblighi di adeguata verifica della 
+clientela 
+Art. 24 (Ambito e responsabilità) 
+Art. 25 (Soggetti autorizzati ad eseguire gli obblighi di adeguata verifica della clientela) 3 
+Art. 26 (Contenuto e modalità di esecuzione degli obblighi) 
+Art. 27 (Obblighi delle imprese che si avvalgono dei terzi) 
+CAPO III 
+Fattispecie particolari 
+Art. 28 (Contratto per conto altrui) 
+Art. 29 (Adempimento dell’obbligo di pagamento del premio assicurativo) 
+CAPO IV 
+Obblighi di registrazione 
+Art. 30 (Obblighi di registrazione) 
+CAPO V 
+Agenti e mediatori di assicurazione 
+Art. 31 (Obblighi di adeguata verifica della clientela) 
+Art. 32 (Obblighi di registrazione) 
+CAPO VI 
+Disposizioni finali 
+Art. 33 (Abrogazioni) 
+Art. 34 (Pubblicazione) 
+Art. 35 (Entrata in vigore) 4 
+Capo I 
+Disposizioni di carattere generale 
+Art. 1 
+(Fonti normative) 
+1. Il presente Regolamento è adottato ai sensi dell’articolo 7, comma 2, del decreto 
+legislativo 21 novembre 2007, n. 231. 
+Art. 2 
+(Definizioni) 
+1. Ai fini del presente Regolamento si intende per: 
+a) “AUI”: l’archivio unico informatico di cui all’articolo 37 del decreto legislativo 21 
+novembre 2007, n. 231, formato e gestito a mezzo di sistemi informatici, nel 
+quale sono conservati in modo accentrato i dati e le informazioni acquisiti 
+nell’adempimento degli obblighi di identificazione e registrazione, secondo i 
+principi e le modalità previsti nel medesimo decreto e nelle disposizioni emanate 
+dalla Banca d’Italia; 
+b) “attività istituzionale”: l’attività per la quale le imprese di assicurazione ovvero gli 
+intermediari assicurativi hanno ottenuto, rispettivamente, l’autorizzazione ovvero 
+l’iscrizione da parte dell’IVASS; 
+c) “Autorità competenti”: le Autorità di cui al Titolo I, Capo II del decreto legislativo 
+21 novembre 2007 n. 231; 
+d) “Autorità di vigilanza di settore”: le Autorità preposte, ai sensi della vigente 
+normativa, alla vigilanza o al controllo dei soggetti indicati agli articoli 10, comma 
+2, dalla lettera a) alla lettera d), 11 e 13, comma 1, lettera a) del decreto 
+legislativo 21 novembre 2007 n. 231; 
+e) “beneficiario”: il soggetto che, sulla base della designazione fatta dal cliente, 
+percepisce la prestazione corrisposta dall’impresa; 
+f) “cliente”: il soggetto che istaura rapporti continuativi ovvero compie operazioni 
+con le imprese; in caso di rapporti o operazioni cointestati a più soggetti, si 
+considera cliente ciascuno dei cointestatari; 
+g) “Codice”: il decreto legislativo 7 settembre 2005, n. 209 e successive modifiche 
+ed integrazioni, recante il Codice delle assicurazioni private; 
+h) “dati identificativi”: il nome e il cognome, il luogo e la data di nascita, l’indirizzo, gli 
+estremi del documento di identificazione e il codice fiscale, o, nel caso di soggetti 
+diversi da persona fisica, la denominazione, la sede legale e il codice 
+fiscale/partita IVA. Nel caso di soggetti esteri il codice fiscale attribuito 
+dall’Autorità italiana, se rilasciato; 
+i) “decreto”: il decreto legislativo 21 novembre 2007, n. 231 e successive modifiche 
+e integrazioni, recante l’attuazione della direttiva 2005/60/CE concernente la 
+prevenzione dell’uso del sistema finanziario a scopo di riciclaggio dei proventi di 
+attività criminose e di finanziamento del terrorismo nonché della direttiva 
+2006/70/CE che ne reca misure di esecuzione; 
+j) “esecutore”: il soggetto a cui siano conferiti i poteri di rappresentanza per operare 
+in nome e per conto del cliente o del beneficiario. Se trattasi di soggetto non 5 
+persona fisica, la persona fisica alla quale in ultima istanza sia attribuito il potere 
+di agire in nome e per conto del cliente; 
+k) “finanziamento del terrorismo”: in conformità con l’art. 1, comma 1, lettera a) del 
+decreto legislativo 22 giugno 2007 n. 109, ”qualsiasi attività diretta, con qualsiasi 
+mezzo, alla raccolta, alla provvista, all'intermediazione, al deposito, alla custodia 
+o all'erogazione di fondi o di risorse economiche, in qualunque modo realizzati, 
+destinati a essere, in tutto o in parte, utilizzati al fine di compiere uno o più delitti 
+con finalità di terrorismo o in ogni caso diretti a favorire il compimento di uno o 
+più delitti con finalità di terrorismo previsti dal codice penale, e ciò 
+indipendentemente dall'effettivo utilizzo dei fondi e delle risorse economiche per 
+la commissione dei delitti anzidetti”; 
+l) “GAFI”: Gruppo di Azione Finanziaria Internazionale, organismo istituito presso 
+l’OCSE e specializzato nel settore della prevenzione e del contrasto del 
+riciclaggio e del finanziamento del terrorismo e della proliferazione delle armi di 
+distruzione di massa; 
+m) “gruppo assicurativo”: gruppo di società di cui all’articolo 82 del decreto 
+legislativo 7 settembre 2005, n. 209 e relative disposizioni di attuazione; 
+n) “impresa/e”: le imprese di assicurazione con sede legale in Italia e le sedi 
+secondarie in Italia di imprese di assicurazione con sede legale in uno Stato 
+membro dell’Unione europea o terzo autorizzate all’esercizio dei rami vita di cui 
+all’articolo 2, comma 1, del decreto legislativo 7 settembre 2005, n. 209; 
+o) “IVASS”: l’Istituto per la vigilanza sulle assicurazioni; 
+p) “mezzi di pagamento”: il denaro contante, gli assegni bancari e postali, gli 
+assegni circolari e gli altri assegni a essi assimilabili o equiparabili quali gli 
+assegni di traenza, i vaglia postali, gli ordini di accreditamento o di pagamento, le 
+carte di credito e le altre carte di pagamento, le polizze assicurative trasferibili, le 
+polizze di pegno e ogni altro strumento che permetta di trasferire, movimentare o 
+acquisire, anche per via telematica, fondi, valori o disponibilità finanziarie; 
+q) “operazione”: la trasmissione o la movimentazione di mezzi di pagamento 
+indipendentemente dalla riconducibilità o meno a un rapporto continuativo; 
+r) “operazione frazionata”: un’operazione unitaria sotto il profilo economico di 
+importo pari o superiore a € 15.000, posta in essere attraverso più operazioni 
+singolarmente di importo inferiore al predetto limite, effettuate in momenti diversi 
+e in un circoscritto periodo di tempo fissato in sette giorni, ferma restando la 
+sussistenza dell’operazione frazionata quando ricorrano elementi per ritenerla 
+tale; 
+s) “operazione occasionale”: un’operazione non riconducibile ad un rapporto 
+continuativo;
+t) “paesi terzi equivalenti”: Stati extracomunitari il cui regime di contrasto al 
+riciclaggio e al finanziamento del terrorismo è ritenuto equivalente a quello 
+previsto dalla Direttiva 2005/60/CE, così come indicati nel Decreto del Ministero 
+dell’Economia e Finanze previsto dall’art. 25, comma 2, del decreto; 
+u) “persone politicamente esposte (PEPs)”: le persone fisiche residenti in altri Stati 
+comunitari o in Stati extra-comunitari, che occupano o hanno occupato importanti 
+cariche pubbliche, nonché i loro familiari diretti o coloro con i quali tali persone 
+intrattengono notoriamente stretti legami individuati sulla base dei criteri di cui 
+all’Allegato tecnico del decreto; 6 
+v) “pubblica amministrazione”: tutte le amministrazioni dello Stato, ivi compresi gli 
+istituti e le scuole di ogni ordine e grado, le istituzioni educative, le aziende e le 
+amministrazioni dello Stato a ordinamento autonomo, le regioni, le province, i 
+comuni, le comunità montane e loro consorzi e associazioni, le istituzioni 
+universitarie, le amministrazioni, le aziende e gli enti del servizio sanitario 
+nazionale e le agenzie di cui al decreto legislativo 30 luglio 1999, n. 300 e 
+successive modificazioni; 
+w) “rapporto continuativo”: un rapporto contrattuale di durata rientrante nell’esercizio 
+dell’attività istituzionale delle imprese, che possa dare luogo a più operazioni di 
+trasferimento o movimentazione di mezzi di pagamento e che non si esaurisca in 
+una sola operazione. Ai fini della qualificazione come rapporto continuativo, si 
+richiama l’art. 3, commi 2 e 4 del Provvedimento della Banca d’Italia recante 
+disposizioni attuative per la tenuta dell’AUI e per le modalità semplificate di 
+registrazione di cui all’articolo 37, commi 7 e 8 del decreto; 
+x) «riciclaggio»: ai sensi dell’art. 2, comma 1, del decreto legislativo 21 novembre 
+2007, n. 231, “le seguenti azioni, se commesse intenzionalmente, costituiscono 
+riciclaggio: 
+i. la conversione o il trasferimento di beni, effettuati essendo a conoscenza 
+che essi provengono da un'attività criminosa o da una partecipazione a tale 
+attività, allo scopo di occultare o dissimulare l'origine illecita dei beni 
+medesimi o di aiutare chiunque sia coinvolto in tale attività a sottrarsi alle 
+conseguenze giuridiche delle proprie azioni; 
+ii. l'occultamento o la dissimulazione della reale natura, provenienza, 
+ubicazione, disposizione, movimento, proprietà dei beni o dei diritti sugli 
+stessi, effettuati essendo a conoscenza che tali beni provengono da 
+un'attività criminosa o da una partecipazione a tale attività; 
+iii. l'acquisto, la detenzione o l'utilizzazione di beni essendo a conoscenza, al 
+momento della loro ricezione, che tali beni provengono da un'attività 
+criminosa o da una partecipazione a tale attività; 
+iv. la partecipazione a uno degli atti di cui alle lettere precedenti, 
+l'associazione per commettere tale atto, il tentativo di perpetrarlo, il fatto di 
+aiutare, istigare o consigliare qualcuno a commetterlo o il fatto di 
+agevolarne l'esecuzione”; 
+y) “titolare effettivo”: 1) la persona o le persone fisiche per conto delle quali il cliente 
+realizza un'operazione o instaura un rapporto continuativo; 2) nel caso in cui il 
+cliente e/o il soggetto per conto del quale il cliente realizza un’operazione o 
+instaura un rapporto continuativo siano entità diverse da una persona fisica, la 
+persona o le persone fisiche che, in ultima istanza, possiedono o controllano 
+l’entità, ovvero ne risultano beneficiari secondo i criteri di cui all’Allegato tecnico 
+del decreto ed a quello del presente Regolamento; 
+z) “UIF”: l’Unità di Informazione Finanziaria per l’Italia, istituita presso la Banca 
+d’Italia ai sensi dell’articolo 6 del decreto. 
+Art. 3 
+(Ambito di applicazione) 
+1 Le disposizioni del presente Regolamento, ai sensi dell’articolo 11, comma 1, lettere g) 
+ed n), e comma 3, lettera b), del decreto, si applicano: 7 
+a) alle imprese di assicurazione con sede legale in Italia ed alle sedi secondarie in 
+Italia di imprese di assicurazione con sede legale in uno Stato membro 
+dell’Unione europea o terzo autorizzate all’esercizio dei rami vita di cui all’articolo 
+2, comma 1, del Codice; 
+b) agli intermediari assicurativi di cui all’art.109, comma 2, lettere a) b) e d) del 
+Codice, che operano in Italia nei rami vita di cui all’articolo 2, comma 1, del 
+Codice stesso. 
+2. Le disposizioni del presente Regolamento si applicano agli intermediari di cui 
+all’articolo 116, comma 2, del Codice in funzione dell’attività concretamente svolta sul 
+territorio della Repubblica Italiana. 
+Capo II 
+Obblighi di adeguata verifica 
+Sezione I – Il rischio di riciclaggio e di finanziamento del terrorismo 
+Art. 4 
+(Approccio basato sul rischio) 
+1. L’intensità e l’estensione degli obblighi di adeguata verifica della clientela sono 
+modulati secondo il grado di rischio di riciclaggio e di finanziamento del terrorismo. 
+2. Le imprese, nell’ambito della propria autonomia, adottano sistemi valutativi e processi 
+operativi chiari, oggettivi, periodicamente verificati e aggiornati, tenendo conto di tutti i 
+fattori di rischio, suscettibili di incidere sull’esposizione a fenomeni di riciclaggio e/o di 
+finanziamento del terrorismo. 
+3. I sistemi valutativi e i processi decisionali adottati devono assicurare coerenza di 
+comportamento all’interno dell’intera struttura aziendale e la piena tracciabilità delle 
+verifiche svolte e delle valutazioni effettuate, anche al fine di dimostrare alle autorità 
+competenti che le specifiche misure assunte sono adeguate rispetto ai rischi rilevati in 
+concreto. 
+4. L’approccio basato sul rischio non può determinare l’inadempimento di specifici 
+obblighi di legge o regolamentari che non consentano ai soggetti obbligati spazi di 
+valutazione sulla fattispecie concreta. 
+Art. 5 
+(Valutazione del rischio di riciclaggio e di finanziamento del terrorismo) 
+1. I fattori da considerare, ai fini della valutazione del rischio di riciclaggio e di 
+finanziamento del terrorismo, sono il cliente, il rapporto continuativo, l’operazione, 
+ovvero quelli ulteriori individuati dalle imprese e ritenuti rilevanti ai fini della valutazione 
+del rischio. Nell’ambito dei propri processi di analisi, le imprese assegnano ai fattori ed 
+agli elementi di valutazione il rilievo ritenuto appropriato per la definizione del livello del 
+rischio. 
+2. I complessivi fattori ed elementi di valutazione indicati nel decreto e nel presente 
+Regolamento, nonché quelli individuati dall’impresa, sono utilizzati per la profilatura 
+della clientela e, nei casi in cui la definizione del livello di rischio sia rilevante, per 
+individuare gli adempimenti da porre in essere. 
+3. Elementi di valutazione concernenti il cliente: 
