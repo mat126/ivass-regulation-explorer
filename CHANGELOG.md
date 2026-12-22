@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Web app in the HDI corporate colours. Verde HDI is used for accents, titles and the first chart
+  series, and Verde Chiaro for the second; text is grigio antracite; the notice uses Rosso HDI,
+  which the guidelines reserve for warnings; the font is Arial. No logo, since the repository is
+  public. Light theme only (the guidelines have no dark variant): the theme button is removed.
+  The two chart colours were checked for colour-blind separation; their contrast with white is
+  below 3:1, which the legend, tooltips and table view compensate for.
+
 ## 0.1.1 - 2026-12-22 (after the first full build)
 
 First full build: 269 acts, 52 to review. The causes:

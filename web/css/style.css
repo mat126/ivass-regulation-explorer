@@ -1,51 +1,39 @@
 /* IVASS Regulation Explorer - same design as EIOPA QA Explorer; no external fonts or libraries. */
 :root {
+  /* HDI colours (corporate guidelines): Verde HDI #006729, Verde Chiaro #79B530, grigi #6C6F70 / #9D9D9C /
+     #C6C7C8, testo grigio antracite #333333; Rosso HDI #E60018 only for warnings; font Arial.
+     Light theme only: the guidelines have no dark variant. */
   color-scheme: light;
-  --bg: #f6f5f2;
+  --bg: #f4f5f5;
   --surface-1: #ffffff;
-  --surface-2: #f0efeb;
-  --border: #dddbd4;
-  --border-strong: #b9b6ab;
-  --text-primary: #191919;
-  --text-secondary: #5f5f5f;
-  --text-muted: #7a7a7a;
-  --accent: #1b64be;
-  --accent-ink: #0f4a96;
-  --accent-soft: #e3eefb;
-  --series-1: #257de0;
-  --series-2: #f47230;
-  --grid: #e6e4de;
-  --good: #0aac23;
+  --surface-2: #f0f1f1;
+  --border: #dcddde;
+  --border-strong: #9d9d9c;
+  --text-primary: #333333;
+  --text-secondary: #575a5b;
+  --text-muted: #6c6f70;
+  --accent: #006729;
+  --accent-ink: #00501f;
+  --accent-soft: #e5f0e9;
+  --brand: #006729;
+  --series-1: #006729;
+  --series-2: #79b530;
+  --grid: #e4e5e5;
+  --good: #79b530;
   --warning: #fbb315;
   --serious: #f18a59;
-  --critical: #dc3c3d;
-  --good-ink: #006c10;
-  --critical-ink: #b3261e;
+  --critical: #e60018;
+  --good-ink: #006729;
+  --critical-ink: #8d1429;
   --warning-ink: #7a5200;
-  --warning-soft: #fff6dc;
+  --alert: #e60018;
+  --alert-ink: #8d1429;
+  --alert-soft: #fdecee;
   --mark: #fff1b8;
   --radius: 8px;
   --shadow: 0 1px 2px rgba(0, 0, 0, .06);
-  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font: Arial, Helvetica, sans-serif;
   --mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
-}
-@media (prefers-color-scheme: dark) {
-  :root:where(:not([data-theme="light"])) {
-    color-scheme: dark;
-    --bg: #121212; --surface-1: #191919; --surface-2: #222222; --border: #333333; --border-strong: #4a4a4a;
-    --text-primary: #efefef; --text-secondary: #b0b0b0; --text-muted: #8d8d8d;
-    --accent: #6aabf1; --accent-ink: #9dc8f7; --accent-soft: #1d2b3d;
-    --series-1: #338ced; --series-2: #e76624; --grid: #2c2c2c;
-    --good-ink: #5fd175; --critical-ink: #f28b8b; --warning-ink: #f6c453; --warning-soft: #2f2710; --mark: #4a3f12;
-  }
-}
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --bg: #121212; --surface-1: #191919; --surface-2: #222222; --border: #333333; --border-strong: #4a4a4a;
-  --text-primary: #efefef; --text-secondary: #b0b0b0; --text-muted: #8d8d8d;
-  --accent: #6aabf1; --accent-ink: #9dc8f7; --accent-soft: #1d2b3d;
-  --series-1: #338ced; --series-2: #e76624; --grid: #2c2c2c;
-  --good-ink: #5fd175; --critical-ink: #f28b8b; --warning-ink: #f6c453; --warning-soft: #2f2710; --mark: #4a3f12;
 }
 
 * { box-sizing: border-box; }
@@ -62,10 +50,10 @@ button, input, select { font: inherit; color: inherit; }
        border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 5; }
 /* Always-visible warning: the classification is automatic */
 .top-notice { flex-basis: 100%; display: flex; align-items: center; gap: 10px; padding: 7px 12px;
-              background: var(--warning-soft); border: 1px solid var(--warning); border-radius: 6px; }
+              background: var(--alert-soft); border: 1px solid var(--alert); border-radius: 6px; }
 .top-notice p { margin: 0; font-size: 13.5px; line-height: 1.4; }
-.top-notice strong { color: var(--warning-ink); }
-.notice-icon { flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--warning); color: #191919;
+.top-notice strong { color: var(--alert-ink); }
+.notice-icon { flex: none; width: 20px; height: 20px; border-radius: 50%; background: var(--alert); color: #fff;
                font-weight: 800; font-size: 13px; display: grid; place-items: center; }
 /* Dashboard period filter */
 .dash-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px 18px; margin-bottom: 16px; }
@@ -75,7 +63,7 @@ button, input, select { font: inherit; color: inherit; }
 .dash-filters p { flex-basis: 100%; margin: 0; }
 .facet .month-select { margin-top: 6px; width: 100%; }
 .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
-.brand-mark { font-weight: 700; font-size: 13px; letter-spacing: .02em; color: #fff; background: #0f4a96;
+.brand-mark { font-weight: 700; font-size: 13px; letter-spacing: .02em; color: #fff; background: var(--brand);
               border-radius: 6px; padding: 6px 7px; }
 .brand-name { font-weight: 650; font-size: 16px; }
 .brand-sub { font-size: 12px; color: var(--text-secondary); }
@@ -93,7 +81,7 @@ main { max-width: 1320px; margin: 0 auto; padding: 22px 24px 40px; }
 .foot { display: flex; flex-wrap: wrap; gap: 6px 20px; justify-content: space-between; padding: 14px 24px;
         font-size: 12px; color: var(--text-muted); border-top: 1px solid var(--border); background: var(--surface-1); }
 
-h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -.01em; }
+h1 { font-size: 22px; margin: 0 0 4px; letter-spacing: -.01em; color: var(--brand); }
 h2 { font-size: 16px; margin: 0 0 10px; }
 h3 { font-size: 14px; margin: 0 0 6px; }
 .lead { color: var(--text-secondary); margin: 0 0 18px; max-width: 900px; }
