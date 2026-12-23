@@ -8,7 +8,10 @@
        folder, so that nobody opens a half-copied version.
     3. Writes <Destination>\<Page>: the same index.html with its 9 relative paths pointing to
        Risorse\<Tool>\. The links inside the app are #anchors, so they stay on that page.
-    4. Records the published commit in Risorse\<Tool>\published.json; if it has not changed,
+    4. With -Links, adds buttons to other pages of the same folder (e.g. a readme and another
+       tool) in the toolbar, at the "shared-links" placeholder of index.html. Format:
+       "Label|file.html;Label|file.html". Without -Links the page has no such buttons.
+    5. Records the published commit in Risorse\<Tool>\published.json; if it has not changed,
        nothing is copied (use -Force to publish anyway).
 
     Folder layout produced:
@@ -20,7 +23,8 @@
 
 .EXAMPLE
     powershell -NoProfile -ExecutionPolicy Bypass -File scripts\publish_local.ps1 `
-        -Destination "\\server\share\Monitoraggio Normativo" -Tool ivass-normativa -Page "IVASS Normativa secondaria.html"
+        -Destination "\\server\share\Monitoraggio Normativo" -Tool ivass-normativa -Page "IVASS Normativa secondaria.html" `
+        -Links "Leggimi|LEGGIMI.html;Other tool|Other tool.html"
 #>
 [CmdletBinding()]
 param(
@@ -28,6 +32,7 @@ param(
     [string] $Tool = "ivass-normativa",
     [string] $Page = "IVASS Normativa secondaria.html",
     [string] $DataFile = "catalog_data.js",
+    [string] $Links = "",
     [string] $RepoDir = "",
     [switch] $NoPull,
     [switch] $Force
@@ -48,6 +53,19 @@ $indexPath = Join-Path $web "index.html"
 if (-not (Test-Path $indexPath)) { throw "web\index.html not found in $RepoDir" }
 if (-not (Test-Path $Destination)) { throw "Destination not found or not reachable: $Destination" }
 if ($Page -match '[&#%]') { throw "Avoid & # % in the page name: '$Page'" }
+
+# -Links "Label|file.html;Label|file.html": buttons to other pages of the same folder
+$navLinks = @()
+foreach ($item in ($Links -split ';')) {
+    if (-not $item.Trim()) { continue }
+    $parts = $item -split '\|', 2
+    if ($parts.Count -ne 2 -or -not $parts[0].Trim() -or -not $parts[1].Trim()) {
+        throw "Invalid -Links item '$item': expected 'Label|file.html'"
+    }
+    $file = $parts[1].Trim()
+    if ($file -match '[\\/:]' -or $file -notmatch '\.html?$') { throw "-Links: '$file' must be an .html file name in the same folder" }
+    $navLinks += [pscustomobject]@{ Label = $parts[0].Trim(); File = $file }
+}
 
 # ------------------------------------------------------------------ 1. git pull
 if (-not $NoPull) {
@@ -122,6 +140,21 @@ $left = [regex]::Matches($html, '\b(?:src|href)="(?!#|https?:|mailto:|Risorse/)[
 if ($count -eq 0 -or $left.Count -gt 0) {
     throw "Unexpected paths in web\index.html ($count rewritten, $($left.Count) left): page not written"
 }
+
+# buttons to the other pages (after the check above: these are the only relative links allowed)
+if ($navLinks.Count -gt 0) {
+    $placeholder = '<!--\s*shared-links[^>]*-->'
+    if (-not [regex]::IsMatch($html, $placeholder)) { throw "Placeholder 'shared-links' not found in web\index.html: page not written" }
+    $buttons = ($navLinks | ForEach-Object {
+        if (-not (Test-Path -LiteralPath (Join-Path $Destination $_.File))) {
+            Write-Warning "-Links: '$($_.File)' not found in $Destination (the button is added anyway)"
+        }
+        '<a class="tool" href="{0}">{1}</a>' -f [Uri]::EscapeDataString($_.File), [System.Net.WebUtility]::HtmlEncode($_.Label)
+    }) -join "`n      "
+    $html = [regex]::Replace($html, $placeholder, { param($m) $buttons })
+    Write-Step "Links to: $(($navLinks | ForEach-Object { $_.File }) -join ', ')"
+}
+
 $tmpPage = "$pagePath.tmp"
 [System.IO.File]::WriteAllText($tmpPage, $html, $utf8)
 Move-Item -Path $tmpPage -Destination $pagePath -Force

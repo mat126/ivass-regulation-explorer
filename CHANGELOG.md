@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- `scripts/publish_local.ps1 -Links "Label|file.html;..."`: buttons in the toolbar to other pages
+  of the same shared folder (a readme, another tool), written at the `shared-links` placeholder of
+  `web/index.html`. Without `-Links`, as on GitHub, the page has no such buttons.
+
 **Generated summaries, prototype, stopped** (never shown by the web app): three prompt versions
 on 20 development acts still produced false statements (invented amendments, the Codice "modified"
 by regulations, wrong addressees), so the tool stays deterministic. Code and results are kept in

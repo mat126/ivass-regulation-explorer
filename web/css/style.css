@@ -75,6 +75,9 @@ button, input, select { font: inherit; color: inherit; }
 .tool { border: 1px solid var(--border); background: var(--surface-1); border-radius: 6px; padding: 5px 9px; cursor: pointer;
         font-size: 13px; min-width: 36px; }
 .tool:hover { border-color: var(--border-strong); }
+/* Links to the other pages of the shared folder, added on publication (scripts/publish_local.ps1 -Links) */
+a.tool { display: inline-flex; align-items: center; text-decoration: none; color: var(--text-secondary); font-weight: 550; }
+a.tool:hover { color: var(--text-primary); background: var(--surface-2); }
 
 main { max-width: 1320px; margin: 0 auto; padding: 22px 24px 40px; }
 .loading { padding: 60px 0; text-align: center; color: var(--text-secondary); }
