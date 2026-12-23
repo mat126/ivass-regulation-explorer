@@ -24,11 +24,11 @@ def test_source_has_catalogue_data_preamble_and_articles_without_signature():
     assert len(src) <= 12010
 
 
-def test_source_has_the_scope_line():
+def test_source_has_no_scope_slot():
     act = {**ACT_175, "key": "REG-IVASS-59", "kind": "regolamento", "number": 59, "amends": []}
     src = build_source(act, pages("REG-IVASS-59"))
-    assert "Modifica:" not in src
-    assert "Ambito di applicazione (art. 3, dal testo dell'atto): 1. Il presente Regolamento si applica" in src
+    assert "Modifica:" not in src and "dal testo dell'atto):" not in src
+    assert "Art. 3 (Ambito di applicazione)" in src                          # the article itself is in the text
 
 
 def test_source_without_pdf_is_catalogue_data_only():
@@ -50,8 +50,7 @@ SOURCE = ("Atto: Regolamento IVASS n. 59/2026 del 2026-09-22\nTesto dell'atto:\n
 
 def test_a_good_summary_passes():
     s = ("Il Regolamento IVASS n. 59/2026 definisce il modello della relazione annuale sulle frodi nel ramo "
-         "responsabilità civile autoveicoli. Si applica alle imprese di assicurazione con sede legale in Italia, "
-         "che la trasmettono entro il 31 maggio di ogni anno.")
+         "responsabilità civile autoveicoli delle imprese di assicurazione con sede legale in Italia.")
     assert check_summary(s, SOURCE) == []
 
 
@@ -72,7 +71,8 @@ def test_errors_seen_in_the_development_set_are_caught():
         "sedi secondarie": base + " con sede legale in Italia e delle loro sedi secondarie.",
         "chiave interna": base + ", come REG-IVASS-36 per le imprese con sede legale in Italia.",
         "condizionale": base + "; le imprese dovrebbero inviarla entro il 31 maggio.",
-        "frasi": base + ". Si applica in Italia. Vale ogni anno. Riguarda la responsabilità civile.",
+        "frasi": base + ". Si applica in Italia. Riguarda la responsabilità civile.",
+        "etichetta": base + ". Ambito di applicazione: imprese di assicurazione.",
     }
     for label, summary in cases.items():
         reasons = " | ".join(check_summary(summary, no_amend))

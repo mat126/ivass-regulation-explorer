@@ -22,30 +22,31 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .excerpts import clean_pages, cut_structure, find_articles, flatten, scope_article, scope_excerpt, split_preamble
+from .excerpts import clean_pages, cut_structure, find_articles, split_preamble
 from .text import fold
 
-PROMPT_VERSION = "2"
+PROMPT_VERSION = "3"
 SOURCE_CHARS = 12000          # about 4,000 tokens of Italian text
 PREAMBLE_CHARS = 3000
-MIN_WORDS, MAX_WORDS = 15, 80
+MIN_WORDS, MAX_WORDS = 12, 60
+MAX_SENTENCES = 2
 
+# Version 3: the summary says only what the act governs or changes. Whom it applies to is left to
+# the scope excerpt the app already shows word for word: in version 2 the model filled an
+# "Ambito di applicazione" slot by copying the example given in the prompt.
 SYSTEM_PROMPT = (
     "Sei un assistente che scrive brevi riassunti di atti normativi dell'IVASS (regolamenti e provvedimenti) "
     "per i colleghi di una compagnia di assicurazione. Regole:\n"
-    "1. Scrivi in italiano, in 2 o 3 frasi, al massimo 60 parole, senza elenchi, titoli o grassetti. "
-    "Inizia con il nome dell'atto, per esempio 'Il Regolamento IVASS n. 38/2018 disciplina ...'.\n"
-    "2. Usa solo le informazioni presenti nel testo fornito. Non aggiungere conoscenze esterne e non usare il condizionale.\n"
-    "3. Non inventare date, numeri, scadenze o destinatari: riporta solo quelli scritti nel testo.\n"
-    "4. Di' che cosa disciplina l'atto. Per dire a chi si applica usa la riga 'Ambito di applicazione', "
-    "con le stesse parole del testo (per esempio 'sedi secondarie in Italia di imprese con sede in uno Stato terzo'); "
-    "se quella riga manca, non indicare i destinatari.\n"
-    "5. Le righe 'Modifica:' indicano gli atti del catalogo che l'atto modifica; può modificarne altri solo se il titolo "
-    "o il testo lo dicono espressamente. Non confondere l'atto che modifica con quello modificato. I regolamenti IVASS e "
-    "ISVAP attuano il Codice delle assicurazioni private (d.lgs. 209/2005): non scrivere mai che lo modificano, anche se "
-    "l'intestazione cita un decreto che ha modificato il Codice.\n"
-    "6. Non dare giudizi, consigli o commenti e non scrivere frasi generiche come 'questo atto è importante'.\n"
-    "7. Rispondi solo con il riassunto."
+    "1. Scrivi in italiano una o due frasi, al massimo 45 parole, senza elenchi, titoli, etichette o grassetti. "
+    "Inizia con il nome dell'atto.\n"
+    "2. Di' solo che cosa disciplina l'atto, cioè il suo oggetto. Se l'atto modifica altri atti, di' quali "
+    "(sono nelle righe 'Modifica:') e su quale materia.\n"
+    "3. Non indicare a chi si applica l'atto, né date, scadenze o importi: l'applicazione mostra già queste "
+    "informazioni a parte.\n"
+    "4. Usa solo le informazioni presenti nel testo fornito, senza conoscenze esterne e senza condizionale. "
+    "I regolamenti IVASS e ISVAP attuano il Codice delle assicurazioni private: non scrivere che lo modificano.\n"
+    "5. Non dare giudizi o commenti e non scrivere frasi generiche.\n"
+    "6. Rispondi solo con il riassunto."
 )
 
 
@@ -64,8 +65,8 @@ def key_label(key: str) -> str:
 
 
 def build_source(act: dict, pages: list[str] | None, titles: dict[str, str] | None = None) -> str:
-    """Source text for one act: catalogue data, the scope article, then the preamble and the act's
-    own articles (not the index at the start), cut at SOURCE_CHARS. Without a PDF, catalogue data only."""
+    """Source text for one act: catalogue data, then the preamble and the act's own articles
+    (not the index at the start), cut at SOURCE_CHARS. Without a PDF, catalogue data only."""
     titles = titles or {}
     head = [f"Atto: {act_label(act)}" + (f" del {act['date']}" if act.get("date") else ""),
             f"Titolo pubblicato da IVASS: {act.get('title') or '-'}"]
@@ -74,10 +75,6 @@ def build_source(act: dict, pages: list[str] | None, titles: dict[str, str] | No
     if not pages:
         return "\n".join(head)
     text = clean_pages(pages)
-    sc = scope_article(find_articles(text))
-    if sc:
-        scope_text, _ = scope_excerpt(flatten(cut_structure(sc["body"])))
-        head.append(f"Ambito di applicazione (art. {sc['n']}, dal testo dell'atto): {scope_text}")
     body = []
     parts = split_preamble(text)
     if parts:
@@ -124,6 +121,7 @@ DOMAIN_TERMS = {
 CONDITIONAL_RE = re.compile(r"(?i)\b(?:dovrebbe(?:ro)?|potrebbe(?:ro)?|sembra(?:no)?|sarebbe(?:ro)?|presumibilmente|probabilmente)\b")
 INTERNAL_KEY_RE = re.compile(r"\b(?:REG|PROVV)-(?:IVASS|ISVAP)-\d+\b")
 AMENDS_CODE_RE = re.compile(r"(?i)\b(?:modific|integr)\w*\b[^.]{0,80}\b(?:Codice|d\.\s?lgs\.?\s*(?:n\.\s*)?209|decreto legislativo[^.]{0,30}209)")
+LABEL_RE = re.compile(r"(?i)\b(?:ambito di applicazione|destinatari|oggetto)\s*:")
 OWN_BRANCHES_RE = re.compile(r"(?i)\b(?:loro|proprie)\s+sedi\s+secondarie\b")
 FORBIDDEN_RE = re.compile(r"(?i)\b(?:si consiglia|è importante|e importante|in conclusione|in sintesi|riassunto|"
                           r"questo atto è|il presente riassunto|non è possibile|non posso|secondo me)\b|[*#]|^\s*[-•]")
@@ -153,10 +151,12 @@ def check_summary(summary: str, source: str) -> list[str]:
         reasons.append("chiave interna del catalogo")
     if AMENDS_CODE_RE.search(s):
         reasons.append("dice che l'atto modifica il Codice")
+    if LABEL_RE.search(s):
+        reasons.append("etichetta nel testo ('Ambito di applicazione:' o simili)")
     if OWN_BRANCHES_RE.search(s):
         reasons.append("'loro sedi secondarie': nel testo le sedi secondarie sono di imprese di altri Stati")
     sentences = len(re.findall(r"(?<!\bn)(?<!\bart)(?<!\bnn)\.\s+(?=[A-ZÀ-Ý])", s)) + 1
-    if sentences > 3:
+    if sentences > MAX_SENTENCES:
         reasons.append(f"{sentences} frasi")
     missing = sorted(_numbers(s) - _numbers(source), key=int)
     if missing:
