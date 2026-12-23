@@ -25,3 +25,8 @@ ivass_samples.zip
 save_ivass_*samples.py
 controllo_estratti_*.xlsx
 struttura.txt
+
+# Inputs of the summary model (text of the acts) and local checking files
+summary_inputs*.jsonl
+summaries_dev.json
+controllo_riassunti*.xlsx

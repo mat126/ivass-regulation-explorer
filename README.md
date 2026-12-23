@@ -41,6 +41,9 @@ the same topic identifiers where the subject is the same, so the two tools can b
   - 1990s provvedimenti without titled articles: the start of the operative part.
   The PDF is read once per act and again only when the document changes (new consolidated text).
   The excerpts are searched too.
+- **Generated summaries (prototype, not shown yet).** Two or three sentences per act written by
+  an open model on Kaggle from the PDF text, with automatic checks on numbers, acts and subjects
+  and an evaluation by hand on acts never used to write the prompt: see `docs/summaries.md`.
 - **Repeals stated in titles.** Many old provvedimenti carry "(abrogato dal Regolamento ISVAP
   n. 22/08)" in their title. These acts get an "abrogato" badge, the link to the repealing
   regulation, and a filter to hide them. Whether the other acts are in force is not stated.
@@ -87,7 +90,7 @@ real destination in a `*.local.cmd` launcher: these files are excluded from Git.
 |---|---|
 | `config/` | Settings, taxonomy, Italian keywords |
 | `ivass_reg/` | Package: fetch, parse, acts and references, classification, explanations, PDF text and excerpts, pipeline, export, search |
-| `scripts/` | `update.py`, `publish_local.ps1`, `debug_excerpts.py` (raw PDF text of chosen acts, for diagnosis), `make_check_sheet.py` (Excel sheet to check a sample of excerpts by hand) |
+| `scripts/` | `update.py`, `publish_local.ps1`, `debug_excerpts.py` (raw PDF text of chosen acts, for diagnosis), `make_check_sheet.py` (Excel sheet to check a sample of excerpts by hand), `export_summary_inputs.py` and `make_summary_check_sheet.py` (generated summaries) |
 | `data/processed/catalog.json` | The catalogue (all fields, with the classification evidence) |
 | `data/history/runs.json` | Updates that added acts |
 | `data/overrides/overrides.json` | Manual corrections (topics, amended regulations) |
