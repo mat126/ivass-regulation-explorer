@@ -41,9 +41,9 @@ the same topic identifiers where the subject is the same, so the two tools can b
   - 1990s provvedimenti without titled articles: the start of the operative part.
   The PDF is read once per act and again only when the document changes (new consolidated text).
   The excerpts are searched too.
-- **Generated summaries (prototype, not shown yet).** Two or three sentences per act written by
-  an open model on Kaggle from the PDF text, with automatic checks on numbers, acts and subjects
-  and an evaluation by hand on acts never used to write the prompt: see `docs/summaries.md`.
+- **Generated summaries: tried and stopped.** A prototype with an open model on Kaggle and
+  automatic checks produced false statements in every prompt version on the development set, so
+  the app shows only deterministic content. Code and results: `docs/summaries.md`.
 - **Repeals stated in titles.** Many old provvedimenti carry "(abrogato dal Regolamento ISVAP
   n. 22/08)" in their title. These acts get an "abrogato" badge, the link to the repealing
   regulation, and a filter to hide them. Whether the other acts are in force is not stated.

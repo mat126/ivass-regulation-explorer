@@ -2,14 +2,24 @@
 
 ## Unreleased
 
-**Generated summaries, prototype** (not shown by the web app): see `docs/summaries.md`.
+**Generated summaries, prototype, stopped** (never shown by the web app): three prompt versions
+on 20 development acts still produced false statements (invented amendments, the Codice "modified"
+by regulations, wrong addressees), so the tool stays deterministic. Code and results are kept in
+`docs/summaries.md`.
 - `ivass_reg/summaries.py`: source text for the model (catalogue data, preamble, the act's own
   articles, signatures removed), prompt, automatic checks, `summaries.json` handling.
 - `ivass_reg/generate.py`: generation with an open model (default Qwen2.5-7B-Instruct, float16,
   greedy), imported only on the GPU.
 - `scripts/export_summary_inputs.py`, `notebooks/summaries_kaggle.ipynb`,
   `scripts/make_summary_check_sheet.py`.
-- Tests of the source text and of the checks (92 tests).
+- Prompt version 2, after reading the 20 development summaries of version 1: scope article given
+  on its own line, amended acts written as "Regolamento IVASS n. 36" instead of internal keys,
+  explicit rule that regulations implement the Codice and do not modify it, no conditional; new
+  checks for these errors and for more than three sentences.
+- Prompt version 3, after version 2: the summary says only what the act governs or amends; no
+  addressees, dates or amounts (shown by the deterministic excerpts). Checks: at most 60 words and
+  two sentences, no "Ambito di applicazione:" label.
+- Tests of the source text and of the checks (94 tests).
 
 ## 0.2.3 - 2026-12-23 (after the second sample check)
 
