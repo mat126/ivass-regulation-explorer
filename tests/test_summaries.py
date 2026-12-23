@@ -17,10 +17,18 @@ def pages(key):
 def test_source_has_catalogue_data_preamble_and_articles_without_signature():
     src = build_source(ACT_175, pages("PROVV-IVASS-175"), {"REG-IVASS-36": "Regolamento sulle indagini statistiche"})
     assert src.startswith("Atto: Provvedimento IVASS n. 175/2026 del 2026-09-29")
-    assert "Modifica: REG-IVASS-36 (Regolamento sulle indagini statistiche)" in src
+    assert "Modifica: Regolamento IVASS n. 36 (Regolamento sulle indagini statistiche)" in src
+    assert "REG-IVASS-36" not in src                                          # internal keys are not shown to the model
     assert "CONSIDERATA l’esigenza di disciplinare" in src and "Art. 1 (" in src
     assert "firma_" not in src and "PANETTA" not in src
     assert len(src) <= 12010
+
+
+def test_source_has_the_scope_line():
+    act = {**ACT_175, "key": "REG-IVASS-59", "kind": "regolamento", "number": 59, "amends": []}
+    src = build_source(act, pages("REG-IVASS-59"))
+    assert "Modifica:" not in src
+    assert "Ambito di applicazione (art. 3, dal testo dell'atto): 1. Il presente Regolamento si applica" in src
 
 
 def test_source_without_pdf_is_catalogue_data_only():
@@ -54,6 +62,21 @@ def test_numbers_terms_and_acts_not_in_the_source_are_caught():
     assert any(r.startswith("numeri assenti dal testo: 30, 41") for r in reasons)
     assert any("intermediari" in r for r in reasons)
     assert any("atto citato non nel testo" in r for r in reasons)
+
+
+def test_errors_seen_in_the_development_set_are_caught():
+    no_amend = SOURCE
+    base = "Il Regolamento IVASS n. 59/2026 disciplina la relazione sulle frodi delle imprese di assicurazione"
+    cases = {
+        "modifica il Codice": base + ", modificando disposizioni del Codice delle Assicurazioni Private.",
+        "sedi secondarie": base + " con sede legale in Italia e delle loro sedi secondarie.",
+        "chiave interna": base + ", come REG-IVASS-36 per le imprese con sede legale in Italia.",
+        "condizionale": base + "; le imprese dovrebbero inviarla entro il 31 maggio.",
+        "frasi": base + ". Si applica in Italia. Vale ogni anno. Riguarda la responsabilità civile.",
+    }
+    for label, summary in cases.items():
+        reasons = " | ".join(check_summary(summary, no_amend))
+        assert label.split()[-1] in reasons or label in reasons, (label, reasons)
 
 
 def test_form_language_and_length_are_checked():
