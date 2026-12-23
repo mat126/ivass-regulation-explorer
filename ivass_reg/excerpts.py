@@ -20,8 +20,9 @@ from collections import Counter
 
 from .text import fold
 
-EXTRACTOR_VERSION = "3"
+EXTRACTOR_VERSION = "4"
 SCOPE_CHARS = 600
+SCOPE_MAX_CHARS = 1500          # the first period is completed up to this length
 CLAUSE_CHARS = 600
 OPERATIVE_CHARS = 500
 MAX_CLAUSES = 4
@@ -166,11 +167,13 @@ ABBREVIATIONS = {"n", "nn", "art", "artt", "lett", "cfr", "ecc", "pag", "pagg", 
                  "d", "lgs", "l", "dl", "dpr", "reg", "regg", "provv", "all", "tab", "sez", "cap", "p", "s", "a", "spa"}
 
 
-def _sentence_ends(text: str) -> list[int]:
+def _sentence_ends(text: str, periods_only: bool = False) -> list[int]:
     """Positions just after a ';', ':' or a full stop that ends a sentence: not the dot of a paragraph
     number ("3.") or of an abbreviation ("n.", "art.", "lett.")."""
     ends = []
-    for m in re.finditer(r"[.;:](?=\s)", text):
+    for m in re.finditer(r"[.]" if periods_only else r"[.;:](?=\s)", text):
+        if periods_only and m.end() < len(text) and not text[m.end()].isspace():
+            continue
         if text[m.start()] == ".":
             word = re.search(r"([\wÀ-ÿ]+)$", text[:m.start()])
             w = word.group(1).lower() if word else ""
@@ -178,6 +181,26 @@ def _sentence_ends(text: str) -> list[int]:
                 continue
         ends.append(m.end())
     return ends
+
+
+def scope_excerpt(text: str, limit: int = SCOPE_CHARS, max_chars: int = SCOPE_MAX_CHARS) -> tuple[str, bool]:
+    """Scope text that ends with a full period: as many periods as fit in `limit`, otherwise the
+    first period if it is not longer than `max_chars` (an article that is a list "si applica: a) ...;
+    b) ...;" is not cut at a ";"). A longer first period is cut at the end of a list item."""
+    if len(text) <= limit:
+        return text, False
+    ends = _sentence_ends(text, periods_only=True)
+    inside = [e for e in ends if limit // 3 <= e <= limit]
+    first = [e for e in ends if e <= max_chars]
+    if inside:
+        cut = inside[-1]
+    elif first:
+        cut = first[0]
+    else:
+        return excerpt(text[:max_chars + 1], max_chars)
+    if cut >= len(text.rstrip()) - 1:
+        return text, False
+    return text[:cut].rstrip() + " …", True
 
 
 def excerpt(text: str, limit: int) -> tuple[str, bool]:
@@ -335,7 +358,9 @@ def scope_article(articles: list[dict]) -> dict | None:
             continue
         key = _title_key(a["title"])
         for prefix, rank in SCOPE_TITLES:
-            if key.startswith(prefix) and (prefix != "ambitodiapplicazione" or key == prefix):
+            rest = key[len(prefix):]
+            # "Ambito di applicazione ed entrata in vigore" yes, "Ambito di applicazione dei criteri ..." no
+            if key.startswith(prefix) and (prefix != "ambitodiapplicazione" or rest == "" or rest[:1] == "e"):
                 if best is None or rank < best[0]:
                     best = (rank, a)
                 break
@@ -448,7 +473,7 @@ def extract(pages: list[str]) -> dict:
     sc = scope_article(articles)
     if sc:
         body = re.sub(r"^\d{1,3}\s+(?=\d+[.)])", "", flatten(cut_structure(sc["body"])))   # note marker after the title
-        body, truncated = excerpt(body, SCOPE_CHARS)
+        body, truncated = scope_excerpt(body)
         if len(body) < 40 or STRUCT_RE.match(body) or body.startswith("Art"):   # an index entry, not the article
             body = ""
         if body:

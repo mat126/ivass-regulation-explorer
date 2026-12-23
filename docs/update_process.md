@@ -36,7 +36,7 @@ without rewording:
 
 | Field | From | Acts |
 |---|---|---|
-| `scope` | the "Oggetto" / "Ambito di applicazione" / "Finalità" article among the first six (about 600 characters, cut at the end of a sentence) | regulations |
+| `scope` | the "Oggetto" / "Ambito di applicazione" / "Finalità" article among the first six (up to about 600 characters, always ending with a full period; the first period is completed up to 1,500 characters) | regulations |
 | `cap_articles` | the "Fonti normative" article: the articles listed before "del Codice" / "del decreto legislativo 7 settembre 2005, n. 209" | regulations based on the CAP |
 | `purpose` | the CONSIDERATO / RITENUTO clauses of the preamble (up to four) | where present |
 | `articles` | number and title of the act's own articles (the index and the articles quoted from an amended act are left out) | acts with titled articles |
@@ -62,6 +62,11 @@ extractor version.
 
 **Diagnosing an excerpt.** `python scripts/debug_excerpts.py KEY ... --out excerpt_debug.zip`
 saves the raw text of the PDFs of the given acts, read from the cache (nothing is downloaded).
+
+**Checking a sample.** `python scripts/make_check_sheet.py --keys sample_keys.txt --out check.xlsx`
+builds an Excel sheet with the excerpts of the given acts, links to the PDFs, cells for the
+verdicts (ok / errore / n.a.) and a summary. The sample must be drawn from acts never looked at
+while writing or fixing the rules, otherwise it measures nothing.
 
 **Checking the excerpts.** The rules were written on 15 PDFs (regulations 2006-2026, consolidated
 and original texts, provvedimenti 1998-2026). After the first complete run, check a sample of

@@ -87,14 +87,14 @@ real destination in a `*.local.cmd` launcher: these files are excluded from Git.
 |---|---|
 | `config/` | Settings, taxonomy, Italian keywords |
 | `ivass_reg/` | Package: fetch, parse, acts and references, classification, explanations, PDF text and excerpts, pipeline, export, search |
-| `scripts/` | `update.py`, `publish_local.ps1`, `debug_excerpts.py` (raw PDF text of chosen acts, for diagnosis) |
+| `scripts/` | `update.py`, `publish_local.ps1`, `debug_excerpts.py` (raw PDF text of chosen acts, for diagnosis), `make_check_sheet.py` (Excel sheet to check a sample of excerpts by hand) |
 | `data/processed/catalog.json` | The catalogue (all fields, with the classification evidence) |
 | `data/history/runs.json` | Updates that added acts |
 | `data/overrides/overrides.json` | Manual corrections (topics, amended regulations) |
 | `reports/` | One report per update with new acts |
 | `web/` | Static app; data in `web/assets/data/catalog_data.js` |
 | `tests/` | Tests: text and references, parsers, classification, PDF excerpts, pipeline, export, fetch, Python ↔ browser search parity |
-| `tests/fixtures/pdftext/` | Text of 30 real IVASS PDFs as extracted by pypdfium2 (long consolidated texts cut after article 4) |
+| `tests/fixtures/pdftext/` | Text of 31 real IVASS PDFs as extracted by pypdfium2 (long consolidated texts cut after article 4) |
 
 ## Source and reuse
 
@@ -106,14 +106,14 @@ real destination in a `*.local.cmd` launcher: these files are excluded from Git.
 
 ## Status
 
-Version 0.2.2.
+Version 0.2.3.
 
 - The parsers rely on the act URLs and on Italian labels, not on CSS classes.
 - They are tested on 12 real IVASS pages saved on 2026-12-22 (`tests/fixtures/pages`): lists of
   regulations and provvedimenti, including ISVAP acts from 1997 and irregular addresses such as
   `provv_164` and `provv.172`, plus act pages.
 - The pipeline logic is tested on a synthetic copy of the lists (`tests/synthetic_site.py`).
-- The PDF excerpts are tested on the text of 30 real PDFs (`tests/fixtures/pdftext`) and one
+- The PDF excerpts are tested on the text of 31 real PDFs (`tests/fixtures/pdftext`) and one
   real PDF (`tests/fixtures/pdf`). The rules were written on these same documents: check a sample
   of other acts after the first complete run (`docs/update_process.md`).
 - See `CHANGELOG.md` and `docs/update_process.md`.

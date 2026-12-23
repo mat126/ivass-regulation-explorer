@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.3 - 2026-12-23 (after the second sample check)
+
+Second check by hand on 30 acts never looked at before (version 0.2.2): no errors in the CAP
+articles (0 of 13), reasons (0 of 18) and articles (0 of 30); 5 errors in 20 scope excerpts,
+4 of them cuts at a ";" inside a list and 1 scope article not recognised. Extractor version 4.
+
+- **Scope excerpts end with a full period:** as many periods as fit in about 600 characters,
+  otherwise the first period up to 1,500 characters, so that a list ("si applicano: a) ...;
+  b) ...;") is shown whole. Only a longer first period is cut at the end of a list item.
+- Scope titles such as "Ambito di applicazione ed entrata in vigore" (Provv. IVASS 15/2014).
+
 ## 0.2.2 - 2026-12-22 (after the first sample check)
 
 A random sample of 30 acts (not used to write the rules) was checked by hand against the PDFs

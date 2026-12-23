@@ -8,7 +8,7 @@ __pycache__/
 # Generated export: rebuilt by the pipeline from data/processed/catalog.json
 data/processed/catalog.xlsx
 
-# Page cache of a crawl (HTML as downloaded): useful locally, not versioned
+# Cache of a crawl (act pages as HTML and PDFs as downloaded): useful locally, not versioned
 data/cache/
 
 *.tmp
@@ -22,4 +22,6 @@ excerpt_debug*.zip
 ivass_pdf_samples/
 ivass_pdf_samples.zip
 ivass_samples.zip
+save_ivass_*samples.py
 controllo_estratti_*.xlsx
+struttura.txt

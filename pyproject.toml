@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ivass-regulation-explorer"
-version = "0.2.2"
+version = "0.2.3"
 description = "Classified catalogue of the IVASS secondary regulation, with links to the official documents"
 readme = "README.md"
 requires-python = ">=3.10"

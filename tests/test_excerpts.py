@@ -191,6 +191,23 @@ def test_title_with_a_letter_in_brackets_and_note_marker_after_the_suffix():
     assert [a["n"] for a in found] == ["1", "2", "2-bis"]
 
 
+# ------------------------------------------------------------------ after the second sample check (0.2.3)
+def test_scope_ends_with_a_full_period():
+    from ivass_reg.excerpts import scope_excerpt
+    items = "".join(f"{c}) alle imprese di tipo {c} con sede legale nel territorio della Repubblica italiana; " for c in "abcdefghi")
+    text = "1. Le disposizioni del presente Regolamento si applicano: " + items + "l) alle ultime controllanti. 2. Altro comma."
+    out, cut = scope_excerpt(text)
+    assert cut and out.endswith("l) alle ultime controllanti. …")        # not cut at a ";" of the list
+    long = "1. Si applica: " + "voce dell'elenco molto lunga; " * 80 + "fine."
+    out, cut = scope_excerpt(long)
+    assert cut and len(out) <= 1510 and out.endswith("; …")              # first period over 1500 characters
+
+
+def test_scope_title_with_entry_into_force():
+    r = real("PROVV-IVASS-15")             # "Ambito di applicazione ed entrata in vigore"
+    assert r["scope"]["article"] == "2"
+
+
 def test_scanned_pdf_is_reported():
     assert extract(["", " ", ""])["status"] == "no_text"
 
