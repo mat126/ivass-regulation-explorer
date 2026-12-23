@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:21:44+00:00",
+  "generated_at": "2026-12-23T14:23:00+00:00",
   "pipeline_version": "0.2.3",
   "counts": {
     "acts": 269,
@@ -42,10 +42,10 @@
       "no_pdf": 1,
       "error": 0,
       "missing": 0,
-      "with_scope": 127,
-      "with_purpose": 128,
-      "with_cap": 78,
-      "with_articles": 236
+      "with_scope": 128,
+      "with_purpose": 129,
+      "with_cap": 79,
+      "with_articles": 238
     }
   },
   "acts": [
@@ -60,7 +60,7 @@
       "title": "Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2027 ai fini della determinazione del contributo di vigilanza sull'attività di assicurazione e riassicurazione",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-179/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -127,7 +127,7 @@
       "title": "Provvedimento recante i parametri di calibrazione degli incentivi/penalizzazioni di cui all'art. 6 del Provvedimento IVASS n. 79 del 14 novembre 2018",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-177/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -222,7 +222,7 @@
       "title": "Provvedimento recante modifiche al Regolamento IVASS n. 7/2014 in materia di procedimenti amministrativi dell'IVASS",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-176/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [
         "REG-IVASS-7"
@@ -317,7 +317,7 @@
       "title": "Modifiche e integrazioni al Regolamento IVASS n. 36/2017, come modificato dai Provv. IVASS nn. 135/2023 e 150/2024: nuovi contenuti e termini per l'invio dei flussi sulle polizze a copertura dei rischi catastrofali e a copertura della r.c. sanitaria",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-175/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [
         "REG-IVASS-36"
@@ -408,7 +408,7 @@
       "title": "Regolamento relativo al modello di relazione in tema di repressione delle frodi di cui all'art. 30, comma 1, del decreto-legge 24 gennaio 2012 n. 1, convertito con modificazioni in legge 24 marzo 2012, n. 27.",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2026/n59/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -552,7 +552,7 @@
       "title": "Modifiche al regolamento concernente gli schemi per il bilancio delle imprese di assicurazione e di riassicurazione che sono tenute all'adozione dei principi contabili internazionali",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv.172/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -716,7 +716,7 @@
       "title": "Provvedimento recante le modifiche e integrazioni al regolamento n. 55 dell'11 aprile 2024 recante disposizioni in materia di trasmissione digitalizzata delle informazioni anagrafiche",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-171/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [
         "REG-IVASS-55"
@@ -804,7 +804,7 @@
       "title": "Regolamento concernente le informazioni aggiuntive dell'attestazione di sinistralità pregressa di cui alla Sez. F, Allegato Reg. (UE) 2024/1855, i criteri di individuazione e le regole evolutive della classe di merito di conversione universale",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2026/n58/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -935,7 +935,7 @@
       "title": "Regolamento IVASS concernente l'attuazione delle disposizioni di cui alla legge 30 dicembre 2025, n. 199, relative alla facoltà di valutare i titoli non durevoli in base al valore risultante dall'ultimo bilancio annuale",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2026/n57/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -1045,7 +1045,7 @@
       "title": "Provvedimento recante modifiche e integrazioni ai Regolamenti IVASS nn. 40/2018 e 41/2018 in materia di diritto all'oblio oncologico",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-169/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [
         "REG-IVASS-40",
@@ -1184,7 +1184,7 @@
       "title": "Provvedimento recante i parametri di calibrazione degli incentivi/penalizzazioni di cui all'art. 6 del Provvedimento IVASS n. 79 del 14 novembre 2018",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2025/provv-168/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -1279,7 +1279,7 @@
       "title": "Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2026 ai fini della determinazione del contributo di vigilanza sull'attività di assicurazione e riassicurazione",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2025/provv-166/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -1346,7 +1346,7 @@
       "title": "Provvedimento IVASS n. 164/2025 recante modifiche al Regolamento IVASS n. 7/2014 in materia di procedimenti amministrativi dell'IVASS",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2025/provv_164/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [
         "REG-IVASS-7"
@@ -1588,7 +1588,7 @@
       "title": "Regolamento concernente la disciplina del certificato di assicurazione e del modulo di denuncia di sinistro",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2025/n56/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -2882,7 +2882,7 @@
       "title": "Regolamento recante disposizioni in materia di trasmissione digitalizzata delle informazioni anagrafiche di cui agli art. 190 e 190-bis del d.lgs. 7 settembre 2005, n. 209 - Codice delle Assicurazioni Private e successive modificazioni e integrazioni.",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2024/n55/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -4340,7 +4340,7 @@
       "title": "Regolamento recante la disciplina dei procedimenti per l'adozione degli atti regolamentari e generali dell'IVASS di cui all'articolo 23 della legge 28 dicembre 2005, n. 262",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n54/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -4558,7 +4558,7 @@
       "title": "Regolamento in materia di utilizzo di incaricati esterni per l'attività di mistery shopping",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n53/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -4679,7 +4679,7 @@
       "title": "Il Regolamento sulle modalità attuative e applicative delle disposizioni concernenti la facoltà di valutare i titoli non durevoli in base al valore risultante dall'ultimo bilancio annuale, ai sensi del D.L. n. 73/2022",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n52/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -4793,7 +4793,7 @@
       "title": "Il Regolamento disciplina le modalità di funzionamento del servizio di comparazione informativa on line sulle tariffe r.c. auto denominato PREVENTIVASS",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n51/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -5206,7 +5206,7 @@
       "title": "Il Regolamento reca disposizioni relative alla comunicazione all'IVASS di dati e informazioni sui premi danni raccolti dalle imprese attraverso i singoli intermediari e tramite attività direzionale",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n50/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -7218,16 +7218,49 @@
         "en": "Amends: ISVAP Regulation No 23/2008 (Regolamento concernente la disciplina della trasparenza dei premi e delle condizioni di contratto nell'assicurazione obbligatoria per i veicoli a motore e natanti.); ISVAP Regulation No 24/2008 (Regolamento concernente la procedura di presentazione dei reclami all'ISVAP e la procedura di gestione dei reclami da parte delle imprese di assicurazione.); IVASS Regulation No 38/2018 (Regolamento recante disposizioni in materia di sistema di governo societario); IVASS Regulation No 40/2018 (Regolamento recante disposizioni in materia di distribuzione assicurativa e riassicurativa); IVASS Regulation No 41/2018 (Regolamento in materia di informativa, pubblicità e realizzazione dei prodotti assicurativi)."
       },
       "excerpt": {
-        "pages": 5,
-        "chars": 15431,
-        "extractor_version": "1",
+        "pages": 29,
+        "chars": 62443,
+        "extractor_version": "4",
         "status": "ok",
-        "doc_url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2020/provv_97/FAQ_Provv.97-2020.pdf",
-        "doc_type": "document",
-        "doc_label": "FAQ su chiarimenti applicativi concernenti le modifiche introdotte dal Provvedimento IVASS n. 97/2020 in vigore dal 31 marzo 2021",
-        "signature": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2020/provv_97/FAQ_Provv.97-2020.pdf|486.0 KB",
-        "sha256": "d13239dc796de12dd22c4acbd6edf64f2513b0fe004c1100e65eb0d99f684fb9",
-        "extracted_at": "2026-12-22"
+        "purpose": [
+          "CONSIDERATA la necessità di dare attuazione alla normativa nazionale e dell’Unione europea"
+        ],
+        "articles": [
+          {
+            "n": "1",
+            "title": "Modifica al Regolamento ISVAP n. 23 del 9 maggio 2008"
+          },
+          {
+            "n": "2",
+            "title": "Modifiche al Regolamento ISVAP n. 24 del 19 maggio 2008"
+          },
+          {
+            "n": "3",
+            "title": "Modifiche al Regolamento n. 38 del 3 luglio 2018"
+          },
+          {
+            "n": "4",
+            "title": "Modifiche al Regolamento IVASS n. 40 del 2 agosto 2018"
+          },
+          {
+            "n": "5",
+            "title": "Modifiche al Regolamento IVASS n. 41 del 2 agosto 2018"
+          },
+          {
+            "n": "6",
+            "title": "Disposizioni transitorie"
+          },
+          {
+            "n": "7",
+            "title": "Pubblicazione ed entrata in vigore"
+          }
+        ],
+        "doc_url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2020/provv_97/Provvediment_97_del_4_agosto_2020.pdf",
+        "doc_type": "consolidated",
+        "doc_label": "Provvedimento n. 97 del 4/8/2020",
+        "signature": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2020/provv_97/Provvediment_97_del_4_agosto_2020.pdf|716.6 KB",
+        "sha256": "e2ddef56b7689216dd0664deee4ebbfba3b1a39bc796f39933186ba5ec807691",
+        "extracted_at": "2026-12-23"
       }
     },
     {
@@ -32268,16 +32301,138 @@
       "review_required": false,
       "explanation": null,
       "excerpt": {
-        "pages": 8,
-        "chars": 8793,
-        "extractor_version": "1",
+        "pages": 22,
+        "chars": 40656,
+        "extractor_version": "4",
         "status": "ok",
-        "doc_url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2008/n24/Regolamento_n._24_ISVAP_-_Caratteristiche_tecniche_come_modificate_dal_Provv._n._61-2017.pdf",
-        "doc_type": "consolidated",
-        "doc_label": "Regolamento n. 24_ISVAP - Caratteristiche tecniche, come modificate dal Provv. n. 61-2017",
-        "signature": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2008/n24/Regolamento_n._24_ISVAP_-_Caratteristiche_tecniche_come_modificate_dal_Provv._n._61-2017.pdf|177.7 KB",
-        "sha256": "50fec8b422c5180cee6f940e0707e55b91a8b3dc4ce6ad484eb668ddc2b95efe",
-        "extracted_at": "2026-12-22"
+        "articles": [
+          {
+            "n": "1",
+            "title": "Fonti normative"
+          },
+          {
+            "n": "2",
+            "title": "Definizioni"
+          },
+          {
+            "n": "3",
+            "title": "Ambito di applicazione"
+          },
+          {
+            "n": "4",
+            "title": "Presentazione dei reclami"
+          },
+          {
+            "n": "5",
+            "title": "Contenuto dei reclami"
+          },
+          {
+            "n": "6",
+            "title": "Gestione dei reclami"
+          },
+          {
+            "n": "7",
+            "title": "Reclami FIN-NET"
+          },
+          {
+            "n": "7-bis",
+            "title": "Politica di gestione dei reclami"
+          },
+          {
+            "n": "8",
+            "title": "Gestione dei reclami da parte delle imprese di assicurazione"
+          },
+          {
+            "n": "9",
+            "title": "Catalogazione dei reclami e informativa all’IVASS"
+          },
+          {
+            "n": "10",
+            "title": "Informazioni sulla procedura reclami"
+          },
+          {
+            "n": "10-bis",
+            "title": "Politica di gestione dei reclami"
+          },
+          {
+            "n": "10-ter",
+            "title": "Gestione dei reclami relativi ai comportamenti degli intermediari iscritti nella sezione A del registro"
+          },
+          {
+            "n": "10-quater",
+            "title": "Gestione dei reclami relativi ai comportamenti degli intermediari iscritti nella sezione B del registro"
+          },
+          {
+            "n": "10-quinquies",
+            "title": "Gestione dei reclami da parte degli intermediari iscritti nella sezione C del registro"
+          },
+          {
+            "n": "10-sexies",
+            "title": "Gestione dei reclami relativi ai comportamenti degli intermediari iscritti nella sezione D del registro"
+          },
+          {
+            "n": "10-septies",
+            "title": "Gestione dei reclami relativi ai comportamenti degli intermediari iscritti nella sezione E del registro"
+          },
+          {
+            "n": "10-octies",
+            "title": "Funzione per la gestione dei reclami"
+          },
+          {
+            "n": "10-novies",
+            "title": "Esternalizzazione della gestione dei reclami"
+          },
+          {
+            "n": "10-decies",
+            "title": "Informazioni sulla procedura reclami"
+          },
+          {
+            "n": "10-undecies",
+            "title": "Analisi dei reclami"
+          },
+          {
+            "n": "10-duodecies",
+            "title": "Informativa all’IVASS"
+          },
+          {
+            "n": "10-terdecies",
+            "title": "Gestione dei reclami agli intermediari assicurativi iscritti nell’elenco annesso"
+          },
+          {
+            "n": "10-quaterdecies",
+            "title": "Gestione dei reclami relativi ai comportamenti degli intermediari nell’ambito delle libere collaborazioni"
+          },
+          {
+            "n": "11",
+            "title": "Abrogazioni"
+          },
+          {
+            "n": "12",
+            "title": "Pubblicazione"
+          },
+          {
+            "n": "13",
+            "title": "Entrata in vigore"
+          }
+        ],
+        "scope": {
+          "article": "3",
+          "title": "Ambito di applicazione",
+          "text": "1. Il presente Regolamento disciplina: a) la proposizione e la gestione dei reclami presentati all’IVASS dalle persone fisiche e giuridiche, dalle associazioni dei consumatori e degli utenti ed in generale da soggetti portatori di interessi collettivi, nei confronti delle imprese di assicurazione e di riassicurazione, degli intermediari e dei periti assicurativi; b) la procedura di gestione dei reclami da parte delle imprese di assicurazione, degli intermediari assicurativi o degli intermediari iscritti nell’elenco annesso.21 CAPO II Reclami presentati all’IVASS",
+          "truncated": false
+        },
+        "cap_articles": [
+          "5",
+          "7",
+          "183",
+          "190"
+        ],
+        "doc_url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2008/n24/Regolamento_ISVAP_24_del_19_maggio_2008.pdf",
+        "doc_type": "document",
+        "doc_label": "Regolamento n. 24 ISVAP del 19/05/2008",
+        "signature": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2008/n24/Regolamento_ISVAP_24_del_19_maggio_2008.pdf|814.2 KB",
+        "sha256": "0dd710ce91dd4f27f5feac99a3e507d630f5deb6c7be0bf546e3c3ddffbb665e",
+        "extracted_at": "2026-12-23"
       }
     },
     {

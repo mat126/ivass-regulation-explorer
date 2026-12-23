@@ -293,5 +293,21 @@
       "pending": 0,
       "skipped": null
     }
+  },
+  {
+    "run_at": "2026-12-23T14:23:00+00:00",
+    "mode": "update",
+    "new": [],
+    "acts_total": 269,
+    "requests": 4,
+    "pipeline_version": "0.2.3",
+    "classification_version": "0.1.1",
+    "excerpts": {
+      "extracted": 2,
+      "from_cache": 0,
+      "errors": 0,
+      "pending": 0,
+      "skipped": null
+    }
   }
 ]
