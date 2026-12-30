@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- `pyproject.toml`: licence as an SPDX string (`license = "MIT"`, `license-files`), setuptools
+  77 or later. The table form `{text = "MIT"}` is deprecated and setuptools stops accepting it
+  from 18 February 2027, which would break the installs in the workflows.
+
 - `scripts/publish_local.ps1 -Links "Label|file.html;..."`: buttons in the toolbar to other pages
   of the same shared folder (a readme, another tool), written at the `shared-links` placeholder of
   `web/index.html`. Without `-Links`, as on GitHub, the page has no such buttons.
