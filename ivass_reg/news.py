@@ -7,12 +7,20 @@ from pathlib import Path
 SOURCE, LABEL, MAX_ITEMS = "ivass", "IVASS", 30
 KIND = {"regolamento": ("Regolamento", "Reg."), "provvedimento": ("Provvedimento", "Provv.")}
 
+NOTICE = {"consultazione": "Consultazione", "lettera": "Lettera al mercato"}
+
 
 def news(data: dict) -> dict:
-    """Latest regulations and measures, by date of the act (the IVASS lists give no publication date)."""
+    """Latest regulations, measures, consultations and letters, by the date IVASS gives them."""
     items = []
     for a in data["acts"]:
         if not a.get("date"):
+            continue
+        if a.get("label"):                                     # consultations and letters to the market
+            d = a.get("deadline")
+            items.append({"date": a["date"], "type": "new", "kind": NOTICE[a["kind"]], "ref": a["label"], "title": a["title"],
+                          **({"about": f"commenti entro il {d[8:]}/{d[5:7]}/{d[:4]}"} if d else {}),
+                          "topic": a.get("primary_topic"), "anchor": "#act/" + a["key"], "url": a["url"]})
             continue
         name, short = KIND.get(a["kind"], (a["kind"], a["kind"]))
         items.append({"date": a["date"], "type": "new", "kind": name, "ref": f"{short} {a['authority']} n. {a['number']}/{a['year']}",

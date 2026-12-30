@@ -10,6 +10,7 @@ deterministic excerpts are stored in the act (ivass_reg/documents.py).
 from __future__ import annotations
 
 import json
+import urllib.error
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -20,6 +21,7 @@ from .config import load_config
 from .crawl import crawl_listing, fetch_details
 from .documents import update_excerpts
 from .explain import explain
+from . import notices as nt
 from .export import write_outputs
 from .parse import split_title
 from .text import fold
@@ -78,6 +80,81 @@ def entry_to_act(e: dict, switch_date: str) -> dict:
     }
 
 
+def _without_dates(notices: dict) -> str:
+    return json.dumps({k: {f: v for f, v in n.items() if f != "last_seen"} for k, n in notices.items()}, sort_keys=True)
+
+
+def update_notices(prev: dict, acts: dict, fetcher, cfg, full: bool, offline: bool, today: str, log) -> tuple[dict, dict]:
+    """Reads the listings and the pages of consultations and letters; links them to the acts.
+
+    A kind with nothing in the catalogue yet is read in full: its entries are counted in "added",
+    not listed one by one as new. "outcomes": consultations whose outcome has just been published.
+    """
+    s = cfg.settings
+    src, switch = s["source"], s["authority_switch_date"]
+    found, short, doubles, missing = {}, {}, [], []
+    for kind, path in ({} if offline else src.get("notices", {})).items():
+        log(f"Listing: {kind}")
+        whole = full or not any(n["kind"] == kind for n in prev.values())
+        entries, few = nt.crawl_notices(fetcher, kind, path, {n["url"] for n in prev.values()}, whole,
+                                        src["max_pages"], src["page_param"], log)
+        if few:
+            short[kind] = few
+            log(f"  WARNING {kind}: fewer entries than expected on pages {few} (unknown addresses?)")
+        for e in entries:
+            n = nt.entry_to_notice(e, switch)
+            if found.setdefault(n["key"], n) is not n:
+                doubles.append(n["url"])
+                log(f"  WARNING {kind}: {n['key']} is in the listing twice, left out {n['url']}")
+        before = sum(n["kind"] == kind for n in prev.values())
+        now = sum(n["kind"] == kind for n in found.values())
+        if whole and now < s["checks"]["min_acts_ratio"] * before:
+            raise CheckError(f"Only {now} entries of kind {kind} read from the listing, {before} in the catalogue: "
+                             f"the site structure may have changed. Nothing written.")
+        if whole and not before and not now:
+            raise CheckError(f"No {kind} read from {path}: the site structure may have changed. Nothing written.")
+
+    notices, moved = {k: dict(v) for k, v in prev.items()}, set()
+    for k, n in found.items():
+        old = notices.get(k, {})
+        if old and old["url"] != n["url"]:
+            moved.add(k)
+        if fold(n["title"]) in fold(old.get("title")):          # the page gave a longer title
+            n["title"] = old["title"]
+        n["deadline"] = n["deadline"] or old.get("deadline")
+        notices[k] = {**old, **n, "first_seen": old.get("first_seen", today), "last_seen": today}
+    if full and not offline:
+        for k, n in notices.items():
+            n["listed"] = k in found
+    new = [k for k in found if k not in prev]
+    pages = [] if offline else nt.to_read(notices, set(new), moved, full, today)
+    log(f"Pages of consultations and letters to read: {len(pages)}")
+    for i, k in enumerate(pages, 1):
+        # a page that may have changed is never taken from the cache
+        try:
+            cached = k not in prev or not (full or k in moved or prev[k].get("outcome") is False)
+            page = nt.parse_notice_page(fetcher.get(notices[k]["url"], use_cache=cached), notices[k]["url"])
+            nt.add_page(notices[k], page)
+        except urllib.error.HTTPError as exc:                   # a broken link of the site: the entry stays, with the
+            missing.append(k)                                   # data of the listing, and is tried again next time
+            log(f"  WARNING {k}: HTTP {exc.code}, page not read")
+            if len(missing) > max(5, len(pages) // 10):
+                raise CheckError(f"{len(missing)} pages of consultations and letters not found: "
+                                 f"the site structure may have changed. Nothing written.") from exc
+        if i % 25 == 0 or i == len(pages):
+            log(f"  {i}/{len(pages)} pages")
+    nt.link_notices(notices, acts, switch)
+
+    kinds_before = {n["kind"] for n in prev.values()}
+    added = {}
+    for k in new:
+        if notices[k]["kind"] not in kinds_before:
+            added[notices[k]["kind"]] = added.get(notices[k]["kind"], 0) + 1
+    return notices, {"new": [k for k in new if notices[k]["kind"] in kinds_before], "added": added, "short_pages": short,
+                     "double_entries": doubles, "pages_not_found": missing,
+                     "outcomes": sorted(k for k, n in notices.items() if n.get("outcome") and k in prev and prev[k].get("outcome") is False)}
+
+
 def run_pipeline(repo_dir, fetcher, full: bool = False, now: str | None = None, log=print,
                  offline: bool = False, excerpts: bool = True) -> dict:
     """offline=True: no request at all; references, topics and outputs are recomputed from the
@@ -92,7 +169,8 @@ def run_pipeline(repo_dir, fetcher, full: bool = False, now: str | None = None, 
     today = now[:10]
     processed, history_dir = repo / "data" / "processed", repo / "data" / "history"
     previous = _read_json(processed / "catalog.json", {"acts": []})
-    prev_acts = {a["key"]: a for a in previous["acts"]}
+    prev_acts = {a["key"]: a for a in previous["acts"] if a["kind"] not in nt.KINDS}
+    prev_notices = {a["key"]: a for a in previous["acts"] if a["kind"] in nt.KINDS}
     overrides = _read_json(repo / "data" / "overrides" / "overrides.json", {})
     known_urls = {a["url"] for a in prev_acts.values()}
 
@@ -183,22 +261,31 @@ def run_pipeline(repo_dir, fetcher, full: bool = False, now: str | None = None, 
         ex_stats = update_excerpts(acts, fetcher, today, log, offline=offline,
                                    max_downloads=ex_cfg.get("max_downloads_per_run"))
 
+    # ------------------------------------------------------------ 4c. consultations and letters to the market
+    notices, nt_run = update_notices(prev_notices, acts, fetcher, cfg, full, offline, today, log)
+
     # ------------------------------------------------------------ 5. topics and explanations
     ordered = sorted(acts.values(), key=lambda a: (a.get("date") or "", a["key"]), reverse=True)
     classify_catalog(ordered, cfg, overrides)
     by_key = {a["key"]: a for a in ordered}
     for a in ordered:
         a["explanation"] = explain(a, by_key)
+    nt.classify_notices(notices, acts, cfg, overrides)
+    new_keys += nt_run.pop("new")
+    ordered = sorted([*ordered, *notices.values()], key=lambda a: (a.get("date") or "", a["key"]), reverse=True)
+    by_key = {a["key"]: a for a in ordered}
 
     # ------------------------------------------------------------ 6. history and outputs
     runs = _read_json(history_dir / "runs.json", [])
     run = {"run_at": now, "mode": "offline" if offline else ("full" if full or not prev_acts else "update"), "new": sorted(new_keys),
            "acts_total": len(ordered), "requests": getattr(fetcher, "requests", None),
            "pipeline_version": s["pipeline_version"], "classification_version": s["classification_version"],
-           "excerpts": ex_stats}
-    if new_keys or not runs or run["mode"] == "full" or (ex_stats and ex_stats["extracted"]):
+           "excerpts": ex_stats, **nt_run}
+    if (new_keys or not runs or run["mode"] == "full" or (ex_stats and ex_stats["extracted"])
+            or nt_run["added"] or nt_run["outcomes"]):
         runs.append(run)
     summary = write_outputs(repo, cfg, ordered, runs, run, now)
     summary["excerpts_changed"] = bool(ex_stats and (ex_stats["extracted"] or ex_stats["from_cache"] or ex_stats["errors"]))
+    summary["notices_changed"] = _without_dates(notices) != _without_dates(prev_notices)
     summary["new_keys"] = sorted(new_keys, key=lambda k: (by_key[k].get("date") or "", k), reverse=True)
     return summary

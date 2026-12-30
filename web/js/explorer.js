@@ -13,7 +13,8 @@
   const open = new Set();
 
   const FACETS = [
-    { key: "kind", title: () => t("f_kind"), label: (v) => t("kinds_" + v), order: ["regolamento", "provvedimento"] },
+    { key: "kind", title: () => t("f_kind"), label: (v) => t("kinds_" + v), order: ["regolamento", "provvedimento", "consultazione", "lettera"] },
+    { key: "state", title: () => t("f_state"), label: (v) => t("cs_" + v), order: ["open", "closed", "concluded"] },
     { key: "authority", title: () => t("f_authority"), label: (v) => v, order: ["IVASS", "ISVAP"] },
     { key: "topic", title: () => t("f_topic"), label: (v) => App.topicLabel(v) },
   ];
@@ -33,7 +34,7 @@
     if (state.sort === "relevance" && scores) filtered.sort((a, b) => scores.get(a) - scores.get(b));
     else if (state.sort === "oldest") filtered.sort((a, b) => -byDate(a, b));
     else if (state.sort === "number") filtered.sort((a, b) => App.acts[a].kind.localeCompare(App.acts[b].kind)
-      || App.acts[a].authority.localeCompare(App.acts[b].authority) || App.acts[b].number - App.acts[a].number);
+      || App.acts[a].authority.localeCompare(App.acts[b].authority) || (App.acts[b].number || 0) - (App.acts[a].number || 0) || byDate(a, b));
     else filtered.sort(byDate);
     return { candidates, filtered };
   }
@@ -43,6 +44,7 @@
     const c = counts[f.key];
     const values = f.order ? f.order.filter((v) => c.has(v) || state[f.key].has(v))
       : [...new Set([...c.keys(), ...state[f.key]])].sort((a, b) => (c.get(b) || 0) - (c.get(a) || 0) || f.label(a).localeCompare(f.label(b)));
+    if (!values.length) return null;
     const det = h("details", { class: "facet", open: true },
       h("summary", null, f.title(), state[f.key].size ? h("span", { class: "count-active", text: ` (${state[f.key].size})` }) : null));
     const box = h("div", { class: "facet-options" });
@@ -138,6 +140,10 @@
         App.safeUrl(ex.doc_url) ? h("a", { href: ex.doc_url, target: "_blank", rel: "noopener" }, (ex.doc_label || t("doc_document")) + " ↗") : null));
   }
 
+  function linked(label, keys) {
+    return keys && keys.length ? [t(label), h("span", null, keys.flatMap((k, i) => [i ? ", " : "", actLink(k)]))] : null;
+  }
+
   function cardBody(a) {
     const it = root.I18N.getLang() === "it";
     const docs = (a.documents || []).filter((d) => App.safeUrl(d.url));
@@ -146,6 +152,9 @@
       h("div", { class: "act-links" },
         App.safeUrl(a.url) ? h("a", { href: a.url, target: "_blank", rel: "noopener" }, t("open_ivass") + " ↗") : null),
       kv([
+        a._state ? [t("f_state"), t("cs_" + a._state)] : null,
+        a.deadline ? [t("deadline"), fmtDate(a.deadline)] : null,
+        a.summary ? [t("summary"), h("span", { class: "ex-text", text: a.summary })] : null,
         docs.length ? [t("documents"), h("ul", { class: "doc-list" }, docs.map((d) =>
           h("li", null, h("a", { href: d.url, target: "_blank", rel: "noopener" }, d.label || t("doc_" + d.type)),
             ` (${t("doc_" + d.type)}, ${d.format.toUpperCase()})`)))] : null,
@@ -156,14 +165,16 @@
     const derived = h("div", { class: "block-derived" },
       h("div", { class: "block-label", text: t("derived") }),
       kv([
+        linked("final_act", a.final_acts), linked("about_acts", a.about),
         expl ? [t("explanation"), h("span", { class: "explanation", text: expl })] : null,
         a.amends && a.amends.length ? [t("amends"), h("span", null, a.amends.flatMap((k, i) => [i ? ", " : "", actLink(k)]))] : null,
         a.amended_by && a.amended_by.length ? [t("amended_by"), h("span", null, a.amended_by.flatMap((k, i) => [i ? ", " : "", actLink(k)]))] : null,
-        a.cites && a.cites.length ? [t("cites"), h("span", null, a.cites.flatMap((k, i) => [i ? ", " : "", actLink(k)]))] : null,
+        a.cites && a.cites.length ? [t(App.isNotice(a) ? "cites_acts" : "cites"), h("span", null, a.cites.flatMap((k, i) => [i ? ", " : "", actLink(k)]))] : null,
         F.isRepealed(a) ? [t("repealed_by"), h("span", null,
           (a.repealed_by || []).flatMap((k, i) => [i ? ", " : "", actLink(k)]),
           (a.repealed_by_unresolved || []).map((r) => ` Regolamento ${r.authority || ""} n. ${r.number}${r.year ? "/" + r.year : ""} (${t("not_in_catalogue")})`))] : null,
         a.repeals && a.repeals.length ? [t("repeals"), h("span", null, a.repeals.flatMap((k, i) => [i ? ", " : "", actLink(k)]))] : null,
+        linked("consultations", a.consultations), linked("letters", a.letters),
         [t("topics"), h("span", null, topicChips(a))],
         [t("method"), h("span", null, t("m_" + a.classification_method),
           a.inherited_from ? [" (", a.inherited_from.flatMap((k, i) => [i ? ", " : "", actLink(k)]), ")"] : null,
@@ -180,9 +191,11 @@
     const isOpen = forceOpen || open.has(a.key);
     const head = h("button", { class: "card-head", type: "button", "aria-expanded": isOpen ? "true" : "false" },
       h("div", { class: "card-top" },
-        h("span", { class: "badge " + (a.kind === "regolamento" ? "kind-reg" : "kind-provv"), text: App.kindLabel(a.kind) }),
+        h("span", { class: "badge " + App.kindClass(a.kind), text: App.kindLabel(a.kind) }),
         h("span", { class: "qa-id", text: App.actLabel(a) }),
         h("span", { text: fmtDate(a.date) }),
+        a._state && a._state !== "concluded" ? h("span", { class: "badge cs-" + a._state,
+          text: t("cs_" + a._state) + (a._state === "open" ? ` ${t("until", { date: fmtDate(a.deadline) })}` : "") }) : null,
         a.authority === "ISVAP" ? h("span", { class: "badge isvap", text: "ISVAP" }) : null,
         F.isRepealed(a) ? h("span", { class: "badge repealed", text: t("badge_repealed") }) : null,
         a.review_required ? h("span", { class: "badge review", text: t("badge_review") }) : null,
@@ -220,7 +233,7 @@
       h("h2", null, t("filters"), F.activeCount(state) ? h("button", { class: "linklike", type: "button", onclick: () => {
         const q = state.q; state = F.emptyState(); state.q = q; update(true);
       } }, t("clear")) : null),
-      ...FACETS.map((f) => facetBlock(f, counts)), capFilter(capCounts), ...dateFilters(years));
+      ...[...FACETS.map((f) => facetBlock(f, counts)), capFilter(capCounts), ...dateFilters(years)].filter(Boolean));
     const total = res.filtered.length;
     const pages = Math.max(1, Math.ceil(total / PAGE));
     state.page = Math.min(state.page, pages);

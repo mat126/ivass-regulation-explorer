@@ -1,12 +1,16 @@
 {
-  "pipeline_version": "0.2.3",
-  "classification_version": "0.1.1",
+  "pipeline_version": "0.3.0",
+  "classification_version": "0.1.2",
   "source": {
     "name": "IVASS - normativa secondaria",
     "base_url": "https://www.ivass.it",
     "listings": {
       "regolamento": "/normativa/nazionale/secondaria-ivass/regolamenti/index.html",
       "provvedimento": "/normativa/nazionale/secondaria-ivass/normativi-provv/index.html"
+    },
+    "notices": {
+      "consultazione": "/normativa/nazionale/secondaria-ivass/pubbliche-consultazioni/index.html",
+      "lettera": "/normativa/nazionale/secondaria-ivass/lettere/index.html"
     },
     "page_param": "page",
     "max_pages": 60,
@@ -33,6 +37,7 @@
     "Strumento non ufficiale, non approvato da IVASS. Fa fede solo il testo pubblicato sul sito IVASS e in Gazzetta Ufficiale.",
     "L'argomento è assegnato in automatico e può essere errato.",
     "L'elenco IVASS comprende anche atti abrogati o superati: lo stato di vigenza non è indicato.",
+    "Consultazioni e lettere al mercato non sono atti normativi vincolanti: una proposta in consultazione può cambiare o non essere adottata.",
     "Gli estratti (ambito di applicazione, motivazione, articoli, articoli del CAP) sono copiati in automatico dal PDF ufficiale, senza riformulazioni: il taglio o la pulizia del testo possono contenere errori."
   ]
 }

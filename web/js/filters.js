@@ -2,15 +2,16 @@
 (function (root) {
   "use strict";
 
-  const SET_KEYS = ["kind", "authority", "topic"];
+  const SET_KEYS = ["kind", "state", "authority", "topic"];
 
   function emptyState() {
-    return { q: "", sort: "newest", page: 1, kind: new Set(), authority: new Set(), topic: new Set(),
+    return { q: "", sort: "newest", page: 1, kind: new Set(), state: new Set(), authority: new Set(), topic: new Set(),
              primaryOnly: false, year: "", month: "", cap: "", review: false, amending: false, hideRepealed: false };
   }
 
   const FACET_VALUES = {
     kind: (a) => [a.kind],
+    state: (a) => (a._state ? [a._state] : []),              // only consultations have one
     authority: (a) => [a.authority],
     topic: (a, s) => (s.primaryOnly ? [a.primary_topic] : [a.primary_topic, ...(a.secondary_topics || [])]),
   };

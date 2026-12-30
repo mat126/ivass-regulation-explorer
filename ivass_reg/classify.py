@@ -18,7 +18,7 @@ from .text import fold
 
 
 class KeywordClassifier:
-    def __init__(self, cfg):
+    def __init__(self, cfg, notices: bool = False):
         s = cfg.settings["classification"]
         self.weights = s["weights"]
         self.secondary_min = s["secondary_min"]
@@ -29,6 +29,10 @@ class KeywordClassifier:
                     for level, plist in levels.items() for p in plist]
             for topic, levels in cfg.keywords["topics"].items()
         }
+        if notices:                             # patterns only for consultations and letters to the market
+            for topic, levels in cfg.keywords.get("notices", {}).get("topics", {}).items():
+                self.patterns.setdefault(topic, []).extend(
+                    (re.compile(p), self.weights[level], level, p) for level, plist in levels.items() for p in plist)
 
     def scores(self, text: str) -> tuple[dict[str, float], dict[str, list[str]]]:
         t = fold(text)

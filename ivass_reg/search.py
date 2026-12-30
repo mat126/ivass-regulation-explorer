@@ -20,8 +20,12 @@ del dell della delle dello di e ed gli i il in la le lo ma ne nei negli nel nell
 o od per piu po quale quali quella quelle quelli quello questa queste questi questo se si sia sono
 su sul sull sulla sulle sullo sui sugli tra fra un una uno l d dall all n art
 """.split())
-ID_RE = re.compile(r"^\s*(?:(reg|regolamento|provv|provvedimento)\.?\s*)?(?:(ivass|isvap)\s*)?(?:n\.?\s*)?"
+ID_RE = re.compile(r"^\s*(?:(reg|regolamento|provv|provvedimento|consultazione)\.?\s*)?(?:(ivass|isvap)\s*)?(?:n\.?\s*)?"
                    r"(\d{1,4})(?:\s*/\s*(\d{4}))?\s*$", re.I)
+
+
+# consultations and letters rank below the acts on the same words: their short texts would always win
+NOTICE_WEIGHT = 0.45
 
 
 def fold(text: str) -> str:
@@ -49,6 +53,8 @@ def excerpt_text(act: dict) -> str:
 
 
 def doc_text(act: dict) -> str:
+    if act.get("label"):                                       # consultations and letters to the market
+        return f"{act['label']} {act['authority']} {act.get('year') or ''}\n{act.get('title') or ''}\n{act.get('summary') or ''}"
     kind = "regolamento" if act["kind"] == "regolamento" else "provvedimento"
     expl = (act.get("explanation") or {}).get("it") or ""
     return f"{kind} {act['authority']} {act['number']} {act.get('year') or ''}\n{act.get('title') or ''}\n{expl}\n{excerpt_text(act)}"
@@ -105,7 +111,7 @@ class ActSearch:
         if not m:
             return None
         kind = {"reg": "regolamento", "regolamento": "regolamento", "provv": "provvedimento",
-                "provvedimento": "provvedimento"}.get((m.group(1) or "").lower())
+                "provvedimento": "provvedimento", "consultazione": "consultazione"}.get((m.group(1) or "").lower())
         return {"kind": kind, "authority": (m.group(2) or "").upper() or None,
                 "number": int(m.group(3)), "year": int(m.group(4)) if m.group(4) else None}
 
@@ -116,7 +122,8 @@ class ActSearch:
                     if a["number"] == pid["number"]
                     and (not pid["kind"] or a["kind"] == pid["kind"])
                     and (not pid["authority"] or a["authority"] == pid["authority"])
-                    and (not pid["year"] or a.get("year") == pid["year"])]
+                    and (not pid["year"] or (a.get("number_year") or a.get("year")) == pid["year"])]
             if hits:
                 return {"indices": hits, "id_match": True}
-        return {"indices": rank(self.bm25.scores(tokenize(query))), "id_match": False}
+        scores = self.bm25.scores(tokenize(query))
+        return {"indices": rank([v * NOTICE_WEIGHT if a.get("label") else v for a, v in zip(self.acts, scores)]), "id_match": False}

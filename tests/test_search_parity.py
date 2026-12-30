@@ -13,7 +13,8 @@ from synthetic_site import FakeFetcher, PdfFakeFetcher, build_site
 
 QUERIES = ["governo societario", "frodi", "frode", "RC auto sinistro", "bilanci imprese", "38", "38/2018",
            "provv 179", "reg isvap 5", "regolamenti intermediazione", "contributo di vigilanza", "attività peritale",
-           "tasso massimo di interesse", "contratti di puro rischio"]
+           "tasso massimo di interesse", "contratti di puro rischio",
+           "consultazione 5/2026", "5/2026", "lettera al mercato DORA", "polizze dormienti", "esternalizzazione", "catastrofali"]
 
 
 @pytest.fixture

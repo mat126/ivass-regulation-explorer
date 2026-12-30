@@ -98,7 +98,7 @@ h3 { font-size: 14px; margin: 0 0 6px; }
 @media (max-width: 900px) { .grid-2 { grid-template-columns: 1fr; } .top { flex-wrap: wrap; position: static; } .tabs { margin-left: 0; } }
 
 /* ---------------------------------------------------------------- KPI tiles */
-.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 16px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
 .kpi { background: var(--surface-1); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; }
 .kpi-label { font-size: 12.5px; color: var(--text-secondary); }
 .kpi-value { font-size: 26px; font-weight: 650; letter-spacing: -.02em; margin-top: 2px; font-variant-numeric: tabular-nums; }
@@ -244,3 +244,12 @@ button.linklike:hover { text-decoration: underline; }
 .ex-art-list { list-style: none; margin: 4px 0 0; padding: 0; max-height: 280px; overflow: auto; font-size: 13px; }
 .ex-art-list li { margin: 1px 0; }
 .ex-note { margin: 8px 0 0; }
+
+/* Consultations and letters to the market */
+.badge.kind-cons, .badge.kind-lett { color: var(--text-primary); }
+.badge.cs-open { color: var(--accent-ink); border-width: 2px; }
+.badge.cs-closed { color: var(--warning-ink); }
+.row-list { list-style: none; margin: 0 0 10px; padding: 0; }
+.row-list li { padding: 8px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.row-list li:last-child { border-bottom: 0; }
+.row-title { color: var(--text-secondary); font-size: 13px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }

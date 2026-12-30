@@ -105,7 +105,7 @@
     const m = new Map();
     for (const a of acts) {
       const k = period(a);
-      if (k == null) continue;
+      if (k == null || App.isNotice(a)) continue;            // the chart counts regulations and provvedimenti only
       const e = m.get(k) || { key: k, reg: 0, provv: 0 };
       if (a.kind === "regolamento") e.reg++; else e.provv++;
       m.set(k, e);
@@ -167,6 +167,33 @@
     return [...c.entries()].sort((x, y) => y[1] - x[1] || String(x[0]).localeCompare(String(y[0])));
   }
 
+  // Consultations to follow and latest letters: they do not depend on the year/month filter
+  function rowList(items, note) {
+    return h("ul", { class: "row-list" }, items.map((a) => h("li", null,
+      h("div", null, h("a", { href: "#act/" + encodeURIComponent(a.key) }, App.actLabel(a)), note(a)),
+      h("div", { class: "row-title", text: a.title }))));
+  }
+  function currentPanels() {
+    const byDate = (x, y) => (y.date || "").localeCompare(x.date || "");
+    const cons = App.acts.filter((a) => a.kind === "consultazione"), letters = App.acts.filter((a) => a.kind === "lettera").sort(byDate);
+    if (!cons.length && !letters.length) return null;
+    const open = cons.filter((a) => a._state === "open").sort((x, y) => x.deadline.localeCompare(y.deadline));
+    const since = `${+App.today.slice(0, 4) - 2}${App.today.slice(4)}`;
+    const waiting = cons.filter((a) => a._state === "closed" && (a.date || "") >= since).sort(byDate);
+    const last = cons.filter((a) => a._state === "concluded").sort(byDate).slice(0, Math.max(0, 4 - open.length - waiting.length));
+    const finalAct = (a) => (a.final_acts || []).map((k) => App.byKey.get(k)).filter(Boolean).slice(0, 1)
+      .flatMap((x) => [" → ", h("a", { href: "#act/" + encodeURIComponent(x.key) }, App.actLabel(x))]);
+    return h("div", { class: "grid grid-2", style: "margin-bottom:16px" },
+      h("div", { class: "panel" }, h("h2", { text: t("cons_title") }),
+        open.length ? [h("h3", { text: t("cons_open") }), rowList(open, (a) => ` · ${t("until", { date: fmtDate(a.deadline) })}`)]
+          : h("p", { class: "muted", text: t("cons_none") }),
+        waiting.length ? [h("h3", { text: t("cons_waiting") }), rowList(waiting, (a) => (a.deadline ? ` · ${t("closed_on", { date: fmtDate(a.deadline) })}` : ""))] : null,
+        last.length ? [h("h3", { text: t("cons_last") }), rowList(last, finalAct)] : null,
+        h("button", { class: "linklike", type: "button", onclick: () => App.go(App.explorerLink({ kind: "consultazione" })) }, t("cons_all") + " →")),
+      h("div", { class: "panel" }, h("h2", { text: t("lett_title") }), rowList(letters.slice(0, 5), (a) => ` · ${App.topicLabel(a.primary_topic)}`),
+        h("button", { class: "linklike", type: "button", onclick: () => App.go(App.explorerLink({ kind: "lettera" })) }, t("lett_all") + " →")));
+  }
+
   App.registerView("dashboard", (sec, ctx) => {
     const meta = App.data.meta;
     const p = new URLSearchParams((ctx && ctx.query) || "");
@@ -180,15 +207,17 @@
     const head = [
       h("h1", { text: t("dash_title") }),
       h("p", { class: "lead", text: t("dash_lead", { date: fmtDate(meta.generated_at.slice(0, 10)), latest: fmtDate(meta.latest_act) }) }),
+      currentPanels(),
       filterBar(sel, years),
-    ];
+    ].filter(Boolean);
     if (!acts.length) {
       sec.replaceChildren(...head, h("p", { class: "muted", text: t("dash_filter_empty") }));
       return;
     }
     const regs = acts.filter((a) => a.kind === "regolamento");
     const provv = acts.filter((a) => a.kind === "provvedimento");
-    const latest = acts.reduce((m, a) => (!m || (a.date || "") > (m.date || "") ? a : m), null);
+    const cons = acts.filter((a) => a.kind === "consultazione"), letters = acts.filter((a) => a.kind === "lettera");
+    const latest = acts.filter((a) => !App.isNotice(a)).reduce((m, a) => (!m || (a.date || "") > (m.date || "") ? a : m), null);
     const kpis = h("div", { class: "kpis" },
       kpi(t("kpi_total"), fmtNum(acts.length), null, link({})),
       kpi(t("kpi_reg"), fmtNum(regs.length), t("kpi_reg_note", {
@@ -196,6 +225,8 @@
         isvap: fmtNum(regs.filter((a) => a.authority === "ISVAP").length) }), link({ kind: "regolamento" })),
       kpi(t("kpi_provv"), fmtNum(provv.length), t("kpi_provv_note", { n: fmtNum(provv.filter((a) => a.amends && a.amends.length).length) }),
           link({ kind: "provvedimento" })),
+      cons.length ? kpi(t("kinds_consultazione"), fmtNum(cons.length), t("kpi_cons_note", { n: fmtNum(cons.filter((a) => a._state === "open").length) }), link({ kind: "consultazione" })) : null,
+      letters.length ? kpi(t("kinds_lettera"), fmtNum(letters.length), null, link({ kind: "lettera" })) : null,
       kpi(t("kpi_review"), fmtNum(acts.filter((a) => a.review_required).length), t("kpi_review_note"), link({ review: "1" })),
       latest ? kpi(t("kpi_latest"), fmtDate(latest.date), App.actLabel(latest), "#act/" + encodeURIComponent(latest.key)) : null);
 

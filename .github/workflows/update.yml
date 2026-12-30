@@ -1,7 +1,8 @@
-# Check the IVASS listings on weekday mornings; when new acts appear, update the catalogue,
-# run the tests and commit. Run it by hand the first time (Actions -> Update from IVASS ->
+# Check the IVASS listings (regulations, provvedimenti, consultations, letters to the market) on
+# weekday mornings; when something new appears, update the catalogue and commit. Run it by hand the first time (Actions -> Update from IVASS ->
 # Run workflow, with "full" ticked): it builds the whole catalogue in about 25 minutes, plus
-# 25-30 minutes for the PDFs of the acts (excerpts), read only once.
+# 25-30 minutes for the PDFs of the acts (excerpts), read only once, plus about 35 minutes for
+# the pages of consultations and letters.
 name: Update from IVASS
 
 on:
@@ -21,7 +22,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120             # a full build reads ~300 pages and ~270 PDFs, 5 s apart
+    timeout-minutes: 120             # a full build reads ~730 pages and ~270 PDFs, 5 s apart (~90 min)
     permissions:
       contents: write
     steps:
@@ -61,7 +62,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           git add data reports web
-          git commit -m "Catalogue update: $NEW_ACTS new acts, PDF excerpts refreshed where needed (automatic)"
+          git commit -m "Catalogue update: $NEW_ACTS new documents; excerpts and consultations refreshed where needed (automatic)"
           git pull --rebase origin main
           git push origin HEAD:main
 

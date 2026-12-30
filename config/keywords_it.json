@@ -388,5 +388,168 @@
         "\\bcrisi\\b"
       ]
     }
+  },
+  "notices": {
+    "note": "Extra patterns used only for consultations and letters to the market: they do not touch the topics of the acts.",
+    "topics": {
+      "insurance_distribution": {
+        "strong": [
+          "governo e controllo de[il] prodott",
+          "\\bpog\\b",
+          "singolo intermediario",
+          "condotta di mercato degli intermediari"
+        ],
+        "medium": [
+          "distribuzione nei rami",
+          "canal[ei] distributiv"
+        ]
+      },
+      "reporting": {
+        "strong": [
+          "infostat",
+          "scambio di informazioni",
+          "raccolta (di )?(informazioni|statistic)",
+          "\\bsurvey\\b",
+          "registro delle imprese e gruppi assicurativi",
+          "premi esteri",
+          "\\bxbrl\\b",
+          "\\bqrt\\b",
+          "reporting solvency",
+          "contenuto statistico",
+          "prospetti statistici",
+          "premi contabilizzati nei rami",
+          "moduli 37 e 40"
+        ],
+        "medium": [
+          "istruzioni (tecniche|operative) per (l.? ?)?(invio|trasmissione)",
+          "chiede .{0,60}dati",
+          "reportistica"
+        ]
+      },
+      "scr": {
+        "strong": [
+          "imposte differite",
+          "requisito patrimoniale",
+          "tecniche di mitigazione del rischio",
+          "rischio azionario",
+          "\\bpre-? ?application"
+        ],
+        "medium": [
+          "stress test"
+        ]
+      },
+      "governance": {
+        "strong": [
+          "\\bdividend[io]\\b",
+          "sistema dei controlli interni",
+          "autovalutazione (dei|del) (rischi|rischio|board)",
+          "sistema di governance",
+          "in materia di governance",
+          "valutazione prospettica dei rischi",
+          "valutazione del rischio di credito",
+          "riforma del diritto societario"
+        ]
+      },
+      "consumer_protection": {
+        "strong": [
+          "abbinat[eio] (a|ai|ad) (mutui|finanziament|prestit)",
+          "\\bppi\\b",
+          "payment protection",
+          "clausole (vessatorie|abusive)",
+          "dormient[ei]",
+          "progetti? esemplificativ",
+          "linguaggio (semplice|chiaro)",
+          "semplificazione (dei contratti|contrattuale)",
+          "preventivator",
+          "contratti semplici e chiari",
+          "diritti delle persone con disabilita",
+          "rapporti con gli assicurati"
+        ]
+      },
+      "life_products": {
+        "strong": [
+          "polizze vita",
+          "rivalutabil[ei]",
+          "assicurazioni? sulla vita",
+          "\\blinked\\b",
+          "contratti (assicurativi|di assicurazione) linked",
+          "articolo 41,? commi 1 e 2",
+          "contratti vita",
+          "riserve matematiche del ramo vita"
+        ]
+      },
+      "antifraud": {
+        "strong": [
+          "\\baia\\b"
+        ]
+      },
+      "own_funds": {
+        "strong": [
+          "quote (di partecipazione )?(al|del) capitale della banca d italia"
+        ]
+      },
+      "ivass_procedures": {
+        "strong": [
+          "presentazione .{0,40}impegni ai sensi",
+          "modalita di presentazione all istituto (degli|di) impegni",
+          "struttura organizzativa dell ivass",
+          "protocollazione informatica",
+          "codice (dell )?amministrazione digitale"
+        ]
+      },
+      "aml": {
+        "strong": [
+          "antimine",
+          "mine antipersona",
+          "misure restrittive",
+          "\\b269/2014\\b"
+        ]
+      },
+      "nonlife_covers": {
+        "strong": [
+          "eventi atmosferici",
+          "eventi climatici estremi",
+          "fideiussori[ae]",
+          "operatori turistici",
+          "associazioni venatorie",
+          "infortuni e malattia",
+          "visto di conformita",
+          "ramo assistenza"
+        ]
+      },
+      "motor_tpl": {
+        "strong": [
+          "\\bebds\\b",
+          "\\bdqbds\\b",
+          "\\bdata quality bds\\b",
+          "ciclomotori",
+          "danno alla persona",
+          "\\bart(icolo|\\.)? 148\\b"
+        ],
+        "medium": [
+          "preventivator"
+        ]
+      },
+      "dora": {
+        "strong": [
+          "tecnologia dell informazione",
+          "rischi informatici"
+        ],
+        "medium": [
+          "machine learning",
+          "intelligenza artificiale"
+        ]
+      },
+      "technical_provisions": {
+        "strong": [
+          "long term guarantees"
+        ]
+      },
+      "group_solvency": {
+        "strong": [
+          "albo (dei )?gruppi"
+        ]
+      }
+    }
   }
 }

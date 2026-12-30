@@ -5,6 +5,8 @@ markup is invented (generic), so these pages test the pipeline logic, not the re
 """
 from __future__ import annotations
 
+from notice_site import notice_pages
+
 BASE = "https://www.ivass.it"
 REG_LIST = "/normativa/nazionale/secondaria-ivass/regolamenti/index.html"
 PROVV_LIST = "/normativa/nazionale/secondaria-ivass/normativi-provv/index.html"
@@ -89,6 +91,7 @@ def build_site(regs=REGS, provvs=PROVVS, per_page=6):
         pages[reg_path(a, n, y)] = reg_detail(a, n, y, d, title, "n. 97/2020, n. 131/2023 e n. 142/2024" if (a, n) == ("IVASS", 38) else None)
     for n, y, d, desc in provvs:
         pages[provv_path(n, y)] = provv_detail(n, y, d, desc)
+    pages.update(notice_pages())
     return pages
 
 

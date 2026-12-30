@@ -10,5 +10,27 @@
   "PROVV-ISVAP-981": {
     "primary_topic": "life_products",
     "note": "Contratti dell'art. 30 del d.lgs. 174/1995, il decreto sull'assicurazione diretta sulla vita"
+  },
+  "REG-IVASS-5": {
+    "primary_topic": "aml",
+    "secondary_topics": [
+      "insurance_distribution"
+    ],
+    "note": "Adeguata verifica della clientela e registrazione: obblighi antiriciclaggio, anche per gli intermediari"
+  },
+  "REG-IVASS-21": {
+    "primary_topic": "reporting",
+    "secondary_topics": [],
+    "note": "Informativa all'IVASS ai fini di stabilità finanziaria (Financial Stability Reporting): segnalazione, non informativa al contraente"
+  },
+  "REG-ISVAP-12": {
+    "primary_topic": "nonlife_covers",
+    "secondary_topics": [],
+    "note": "Riguarda il ramo assistenza, non la r.c. auto"
+  },
+  "LM-2014-lm-04-29": {
+    "primary_topic": "nonlife_covers",
+    "secondary_topics": [],
+    "note": "Fondo di garanzia per le vittime della caccia, non della strada"
   }
 }

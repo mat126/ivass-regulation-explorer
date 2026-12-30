@@ -6,7 +6,8 @@
 python scripts/update.py --full --cache data/cache
 ```
 
-It reads about 28 listing pages and about 280 act pages, 5 seconds apart (about 25 minutes),
+It reads about 28 listing pages and about 280 act pages, 5 seconds apart (about 25 minutes), the
+lists and pages of consultations and letters (about 425 requests, 35 minutes),
 then the PDF of each act (about 270 PDFs, another 25-30 minutes; see *PDF excerpts* below).
 `--cache` keeps pages and PDFs in `data/cache/` (not versioned), so that a second run, for
 example after changing a parser or the extractor, does not download them again.
@@ -23,10 +24,29 @@ python scripts/update.py
 2. Downloads the pages of the new acts and of the regulations they amend (their consolidated
    text changes).
 3. Reads the PDFs of the acts without an excerpt or whose document changed (see below).
-4. Classifies and exports the whole catalogue. This step is deterministic and quick.
+4. Reads page 1 of the lists of consultations and letters (the next ones while there is something
+   new), then the pages of the new entries and of the consultations of the last three years still
+   without an outcome.
+5. Classifies and exports the whole catalogue. This step is deterministic and quick.
 
-`data/history/runs.json` records only the runs that added acts or read PDFs, so a run with
+`data/history/runs.json` records only the runs that added documents, read PDFs or found an outcome, so a run with
 nothing new changes nothing that matters to Git.
+
+## Consultations and letters to the market
+
+The first `python scripts/update.py` after version 0.3.0 finds none in the catalogue and reads both
+lists in full: about 40 list pages and 385 pages of single entries. Use `--cache data/cache`: if the
+run is interrupted, the next one starts from the pages already downloaded. Nothing is written until
+the end. After it, check in `reports/update_<date>.md`:
+
+- the topics, and the entries "to review" (corrections go in `data/overrides/overrides.json`);
+- the consultations whose outcome names an act that is not in the catalogue;
+- the warnings: list pages with fewer entries than expected (an address the parser does not know),
+  the same number twice, pages missing on the site.
+
+Keys: `PC-5-2026` (numbered consultation), `PC-2018-reg-38-epc` (older ones, known only by the page of
+the outcome), `LM-2026-lm-01-10-2026-imprese-vigilate` (letter: year and address). For the pages of an
+outcome the date is that of the outcome.
 
 ## PDF excerpts
 
@@ -79,8 +99,8 @@ residues, not invented content.
 `.github/workflows/update.yml` runs on weekday mornings (06:47 UTC) and can be started by hand
 from Actions -> Update from IVASS -> Run workflow (tick *full* for the first build).
 
-- **Normal run:** it runs the tests, then `update.py`, and commits only when there are new acts
-  or new PDF excerpts. The first run after version 0.2.0 reads all the PDFs (about 30 minutes).
+- **Normal run:** it runs the tests, then `update.py`, and commits only when there are new documents,
+  outcomes of consultations or new PDF excerpts. The first run after version 0.2.0 reads all the PDFs (about 30 minutes).
 - **Requests refused** (HTTP 429/503 after the retries, or 403): the run ends with a warning
   and changes nothing. In that case run `update.py` from a computer that reaches the site and
   push the result.

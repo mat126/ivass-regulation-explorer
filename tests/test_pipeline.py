@@ -36,8 +36,8 @@ def test_update_reads_only_what_is_new(temp_repo):
     f = FakeFetcher(build_site(provvs=provvs))
     s = run_pipeline(temp_repo, f, now="2026-12-23T07:00:00+00:00", log=quiet)
     assert s["new_keys"] == ["PROVV-IVASS-180"]
-    # first page of each listing + new act page + page of the amended regulation
-    assert f.requests == 4
+    # first page of each of the four listings + new act page + page of the amended regulation
+    assert f.requests == 6
     by = {a["key"]: a for a in _catalog(temp_repo)["acts"]}
     assert by["PROVV-IVASS-180"]["primary_topic"] == "governance"
     assert "PROVV-IVASS-180" in by["REG-IVASS-38"]["amended_by"]
@@ -51,7 +51,7 @@ def test_update_without_news_adds_no_run(temp_repo):
     run_pipeline(temp_repo, FakeFetcher(build_site()), now=NOW, log=quiet)
     f = FakeFetcher(build_site())
     s = run_pipeline(temp_repo, f, now="2026-12-23T07:00:00+00:00", log=quiet)
-    assert s["new_keys"] == [] and f.requests == 2
+    assert s["new_keys"] == [] and f.requests == 4       # first page of each listing
     assert len(json.loads((temp_repo / "data/history/runs.json").read_text())) == 1
 
 

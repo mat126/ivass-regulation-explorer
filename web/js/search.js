@@ -9,7 +9,9 @@
     "del dell della delle dello di e ed gli i il in la le lo ma ne nei negli nel nell nella nelle nello non " +
     "o od per piu po quale quali quella quelle quelli quello questa queste questi questo se si sia sono " +
     "su sul sull sulla sulle sullo sui sugli tra fra un una uno l d dall all n art").split(" "));
-  const ID_RE = /^\s*(?:(reg|regolamento|provv|provvedimento)\.?\s*)?(?:(ivass|isvap)\s*)?(?:n\.?\s*)?(\d{1,4})(?:\s*\/\s*(\d{4}))?\s*$/i;
+  const ID_RE = /^\s*(?:(reg|regolamento|provv|provvedimento|consultazione)\.?\s*)?(?:(ivass|isvap)\s*)?(?:n\.?\s*)?(\d{1,4})(?:\s*\/\s*(\d{4}))?\s*$/i;
+
+  const NOTICE_WEIGHT = 0.45;     // consultations and letters rank below the acts on the same words
 
   function fold(text) { return (text || "").normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase(); }
   function stem(t) { return t.length > 4 && "aeio".includes(t[t.length - 1]) ? t.slice(0, -1) : t; }
@@ -28,6 +30,7 @@
   }
 
   function docText(a) {
+    if (a.label) return `${a.label} ${a.authority} ${a.year || ""}\n${a.title || ""}\n${a.summary || ""}`;   // consultations and letters
     const kind = a.kind === "regolamento" ? "regolamento" : "provvedimento";
     const expl = (a.explanation && a.explanation.it) || "";
     return `${kind} ${a.authority} ${a.number} ${a.year || ""}\n${a.title || ""}\n${expl}\n${excerptText(a)}`;
@@ -77,7 +80,7 @@
     return n == null ? idx : idx.slice(0, n);
   }
 
-  const KINDS = { reg: "regolamento", regolamento: "regolamento", provv: "provvedimento", provvedimento: "provvedimento" };
+  const KINDS = { reg: "regolamento", regolamento: "regolamento", provv: "provvedimento", provvedimento: "provvedimento", consultazione: "consultazione" };
 
   class ActSearch {
     constructor(acts, opts) { this.acts = acts; this.bm25 = new BM25(acts.map((a) => tokenize(docText(a))), opts); }
@@ -93,11 +96,13 @@
         const hits = [];
         this.acts.forEach((a, i) => {
           if (a.number === p.number && (!p.kind || a.kind === p.kind) && (!p.authority || a.authority === p.authority)
-              && (!p.year || a.year === p.year)) hits.push(i);
+              && (!p.year || (a.number_year || a.year) === p.year)) hits.push(i);
         });
         if (hits.length) return { indices: hits, idMatch: true };
       }
-      return { indices: rank(this.bm25.scores(tokenize(query))), idMatch: false };
+      const scores = this.bm25.scores(tokenize(query));
+      this.acts.forEach((a, i) => { if (a.label) scores[i] *= NOTICE_WEIGHT; });
+      return { indices: rank(scores), idMatch: false };
     }
   }
 

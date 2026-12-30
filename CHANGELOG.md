@@ -1,6 +1,25 @@
 # Changelog
 
-## Unreleased
+## 0.3.0 - 2026-12-30 (consultations and letters to the market)
+
+- **Public consultations and letters to the market** in the same catalogue and page, from the two IVASS
+  lists (`ivass_reg/notices.py`): new filters by type and by state of the consultation, links between a
+  consultation and its final act, between a letter and the regulations it names, a panel in the
+  dashboard, outcomes in the "what's new" page, both kinds in `novita.js` and in the search.
+- The regulations and the provvedimenti are processed as before: on the published catalogue of
+  269 acts no field and no topic changes (`test_acts_do_not_change`). Extra keywords for the new kinds are
+  kept apart (`notices` in `config/keywords_it.json`).
+- In the search, consultations and letters rank below the acts on the same words (weight 0.45).
+- The first update reads all the pages of the new kinds (about 425 requests, 35 minutes); they are
+  counted in the report and not listed one by one as news. A page missing on the site (404) does not
+  stop the update; more than one in ten does.
+- After the first complete run (153 consultations, 232 letters): the "Sintesi" of IVASS is read where it
+  really is on the page; a cited act must have the stated year ("Regolamento IVASS 36/2011" is the ISVAP
+  one); more keywords (43 entries had no topic); pages are read again, from the cache, when their parser changes.
+- Topic corrected by hand for three regulations: IVASS 5/2014 (AML), IVASS 21/2016 (reporting) and
+  ISVAP 12/2008 (non-life covers).
+- `web/js/consultations.js`: state of a consultation, same logic as `state()` in Python (parity test).
+- The charts by year and month still count only regulations and provvedimenti.
 
 - `web/assets/data/novita.js`: latest news in the format shared by the tools (`docs/news_format.md`),
   written at every update; `scripts/write_news.py` rebuilds it from the data already there.

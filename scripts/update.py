@@ -64,6 +64,9 @@ def main(argv=None):
     new = s["new_keys"]
     print(f"Acts in the catalogue: {s['counts']['acts']} (regolamenti {s['counts']['regolamenti']}, "
           f"provvedimenti {s['counts']['provvedimenti']}); new: {len(new)}; requests: {fetcher.requests}")
+    print(f"Consultations: {s['counts']['consultazioni']}; letters to the market: {s['counts']['lettere']}"
+          + (f"; added for the first time: {s['run']['added']}" if s["run"]["added"] else "")
+          + (f"; new outcomes: {', '.join(s['run']['outcomes'])}" if s["run"]["outcomes"] else ""))
     for k in new[:30]:
         print(f"  + {k}")
     ex = s["run"].get("excerpts")
@@ -74,7 +77,7 @@ def main(argv=None):
     if c:
         print(f"Acts with excerpt: {c['ok']}; no text in the PDF: {c['no_text']}; no PDF: {c['no_pdf']}; "
               f"errors: {c['error']}; not yet read: {c['missing']}")
-    changed = bool(new) or s["run"]["mode"] == "full" or s.get("excerpts_changed")
+    changed = bool(new) or s["run"]["mode"] == "full" or s.get("excerpts_changed") or s.get("notices_changed")
     write_outputs({"new_acts": len(new), "changed": "true" if changed else "false"})
     return 0
 

@@ -309,5 +309,29 @@
       "pending": 0,
       "skipped": null
     }
+  },
+  {
+    "run_at": "2026-12-30T14:30:09+00:00",
+    "mode": "update",
+    "new": [],
+    "acts_total": 654,
+    "requests": 427,
+    "pipeline_version": "0.3.0",
+    "classification_version": "0.1.2",
+    "excerpts": {
+      "extracted": 0,
+      "from_cache": 0,
+      "errors": 0,
+      "pending": 0,
+      "skipped": null
+    },
+    "added": {
+      "consultazione": 153,
+      "lettera": 232
+    },
+    "short_pages": {},
+    "double_entries": [],
+    "pages_not_found": [],
+    "outcomes": []
   }
 ]

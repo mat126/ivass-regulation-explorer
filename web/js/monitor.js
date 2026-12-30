@@ -8,7 +8,7 @@
   function actRow(a) {
     return h("div", { class: "change" },
       h("div", { class: "card-top" },
-        h("span", { class: "badge " + (a.kind === "regolamento" ? "kind-reg" : "kind-provv"), text: App.kindLabel(a.kind) }),
+        h("span", { class: "badge " + App.kindClass(a.kind), text: App.kindLabel(a.kind) }),
         h("a", { class: "qa-id", href: "#act/" + encodeURIComponent(a.key) }, App.actLabel(a)),
         h("span", { text: fmtDate(a.date) }),
         h("span", { class: "topic-chip", text: App.topicLabel(a.primary_topic) }),
@@ -26,7 +26,13 @@
       return h("div", { class: "panel", style: "margin-bottom:14px" },
         h("h2", null, t("mon_run", { date: fmtDate(r.run_at.slice(0, 10)) }), " · ",
           first ? t("mon_first", { n: fmtNum(r.acts_total) }) : (acts.length ? t("mon_new", { n: fmtNum(acts.length) }) : t("mon_none"))),
-        first ? null : h("div", { class: "change-list" }, acts.map(actRow)));
+        r.added && Object.keys(r.added).length && !first ? h("p", { text: t("mon_added") + " " +
+          Object.entries(r.added).map(([k, n]) => `${t("kinds_" + k).toLowerCase()} (${fmtNum(n)})`).join(", ") + "." }) : null,
+        first ? null : h("div", { class: "change-list" }, acts.map(actRow)),
+        (r.outcomes || []).length ? h("h3", { text: t("mon_outcomes") }) : null,
+        h("div", { class: "change-list" }, (r.outcomes || []).map((k) => App.byKey.get(k)).filter(Boolean).map((a) => h("div", { class: "change" },
+          h("a", { href: "#act/" + encodeURIComponent(a.key) }, App.actLabel(a)),
+          (a.final_acts || []).map((k) => App.byKey.get(k)).filter(Boolean).flatMap((x) => [" → ", h("a", { href: "#act/" + encodeURIComponent(x.key) }, App.actLabel(x))])))));
     });
     const recent = App.acts.slice().sort((a, b) => (b.date || "").localeCompare(a.date || "")).slice(0, 10);
     sec.replaceChildren(
