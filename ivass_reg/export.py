@@ -7,6 +7,7 @@ from pathlib import Path
 
 from . import __version__
 from .documents import excerpt_counts
+from .news import write_news
 
 WEB_FIELDS = ["key", "kind", "authority", "number", "date", "year", "month", "title", "url",
               "gu_number", "gu_date", "last_updated", "documents", "amends", "amends_unresolved",
@@ -135,7 +136,9 @@ def write_outputs(repo: Path, cfg, acts: list[dict], runs: list[dict], run: dict
     write_json(processed / "catalog.json", {"generated_at": now, "pipeline_version": cfg.settings["pipeline_version"],
                                             "counts": counts(acts), "acts": acts})
     write_json(repo / "data" / "history" / "runs.json", runs)
-    write_web_data(repo / "web" / "assets" / "data" / "catalog_data.js", web_data(cfg, acts, runs, now))
+    web_file = repo / "web" / "assets" / "data" / "catalog_data.js"
+    write_web_data(web_file, web_data(cfg, acts, runs, now))
+    write_news(web_file)
     write_excel(processed / "catalog.xlsx", cfg, acts)
     report = None
     ex = run.get("excerpts") or {}

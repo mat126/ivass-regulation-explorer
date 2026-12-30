@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- `web/assets/data/novita.js`: latest news in the format shared by the tools (`docs/news_format.md`),
+  written at every update; `scripts/write_news.py` rebuilds it from the data already there.
+
 - `pyproject.toml`: licence as an SPDX string (`license = "MIT"`, `license-files`), setuptools
   77 or later. The table form `{text = "MIT"}` is deprecated and setuptools stops accepting it
   from 18 February 2027, which would break the installs in the workflows.
