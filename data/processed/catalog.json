@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:30:02+00:00",
+  "generated_at": "2026-12-31T14:55:08+00:00",
   "pipeline_version": "0.3.0",
   "counts": {
     "acts": 269,
@@ -63,7 +63,7 @@
       "title": "Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2027 ai fini della determinazione del contributo di vigilanza sull'attività di assicurazione e riassicurazione",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-179/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -132,7 +132,7 @@
       "title": "Provvedimento recante i parametri di calibrazione degli incentivi/penalizzazioni di cui all'art. 6 del Provvedimento IVASS n. 79 del 14 novembre 2018",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-177/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -230,11 +230,11 @@
       "heading": "Lettera al mercato del 25 novembre 2026",
       "label": "Lettera al mercato del 25/11/2026",
       "label_en": "Letter to the market of 2026-11-25",
-      "title": "La Lettera al mercato illustra le modalità di presentazione all'Istituto degli impegni \"preventivi\" (articolo 188-bis del CAP) e degli impegni \"post-contestazione\" (articolo 328-bis del CAP), con allegati i relativi formulari",
+      "title": "Indicazioni sulle modalità di presentazione all'Istituto di impegni ai sensi degli artt. 188-bis e 328-bis del D. Lgs. 209/2005 (CAP)",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2026/lm-25-11-2026-impegni/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 25/11/2026",
@@ -267,11 +267,12 @@
       "cites": [],
       "primary_topic": "ivass_procedures",
       "secondary_topics": [],
-      "classification_score": 0.7,
+      "classification_score": 0.91,
       "classification_method": "keywords",
       "classification_evidence": {
         "ivass_procedures": [
-          "strong: modalita di presentazione all istituto degli impegni"
+          "strong: presentazione all istituto di impegni ai sensi",
+          "strong: modalita di presentazione all istituto di impegni"
         ]
       },
       "review_required": false,
@@ -288,7 +289,7 @@
       "title": "Provvedimento recante modifiche al Regolamento IVASS n. 7/2014 in materia di procedimenti amministrativi dell'IVASS",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-176/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [
         "REG-IVASS-7"
@@ -390,7 +391,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2026/lm-01-10-2026-imprese-vigilate/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 01/10/2026",
@@ -444,7 +445,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2026/lm-01-10-2026-imprese-see/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 01/10/2026",
@@ -493,7 +494,7 @@
       "title": "Modifiche e integrazioni al Regolamento IVASS n. 36/2017, come modificato dai Provv. IVASS nn. 135/2023 e 150/2024: nuovi contenuti e termini per l'invio dei flussi sulle polizze a copertura dei rischi catastrofali e a copertura della r.c. sanitaria",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-175/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [
         "REG-IVASS-36"
@@ -588,7 +589,7 @@
       "title": "Regolamento relativo al modello di relazione in tema di repressione delle frodi di cui all'art. 30, comma 1, del decreto-legge 24 gennaio 2012 n. 1, convertito con modificazioni in legge 24 marzo 2012, n. 27.",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2026/n59/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -736,7 +737,7 @@
       "title": "Modifiche al regolamento concernente gli schemi per il bilancio delle imprese di assicurazione e di riassicurazione che sono tenute all'adozione dei principi contabili internazionali",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv.172/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -904,7 +905,7 @@
       "title": "Provvedimento recante le modifiche e integrazioni al regolamento n. 55 dell'11 aprile 2024 recante disposizioni in materia di trasmissione digitalizzata delle informazioni anagrafiche",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-171/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [
         "REG-IVASS-55"
@@ -1001,7 +1002,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/pubbliche-consultazioni/2026/pc_5_2026/index.html",
       "deadline": "2026-08-24",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 5/2026",
@@ -1081,7 +1082,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/pubbliche-consultazioni/2026/pc_4_2026/index.html",
       "deadline": "2026-05-10",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 4/2026",
@@ -1156,7 +1157,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/pubbliche-consultazioni/2026/pc_3_2026/index.html",
       "deadline": "2026-06-08",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 3/2026",
@@ -1286,7 +1287,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/pubbliche-consultazioni/2026/pc_2_2026/index.html",
       "deadline": "2026-05-22",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 2/2026",
@@ -1393,11 +1394,11 @@
       "heading": "Lettera al mercato del 9 marzo 2026",
       "label": "Lettera al mercato del 09/03/2026",
       "label_en": "Letter to the market of 2026-03-09",
-      "title": "Adempimenti per l'invio all'IVASS delle segnalazioni statistiche e di vigilanza con data di riferimento 2026 o da trasmettere nel 2026 tramite l'infrastruttura Infostat",
+      "title": "Segnalazioni statistiche e di vigilanza - tempistica e modalità operative per la comunicazione delle informazioni.",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2026/lm-segnal.stat.vig.-09-03-2026/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 9/03/2026",
@@ -1423,13 +1424,12 @@
       "cites": [],
       "primary_topic": "reporting",
       "secondary_topics": [],
-      "classification_score": 0.9505,
+      "classification_score": 0.835,
       "classification_method": "keywords",
       "classification_evidence": {
         "reporting": [
           "strong: segnalazioni statistich",
-          "medium: segnalazion",
-          "strong: infostat"
+          "medium: segnalazion"
         ]
       },
       "review_required": false,
@@ -1446,7 +1446,7 @@
       "title": "Regolamento concernente le informazioni aggiuntive dell'attestazione di sinistralità pregressa di cui alla Sez. F, Allegato Reg. (UE) 2024/1855, i criteri di individuazione e le regole evolutive della classe di merito di conversione universale",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2026/n58/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -1581,7 +1581,7 @@
       "title": "Regolamento IVASS concernente l'attuazione delle disposizioni di cui alla legge 30 dicembre 2025, n. 199, relative alla facoltà di valutare i titoli non durevoli in base al valore risultante dall'ultimo bilancio annuale",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2026/n57/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -1700,7 +1700,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2026/lm-catna-23-01-2026/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 23/01/2026",
@@ -1750,7 +1750,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/pubbliche-consultazioni/2026/pc_1_2026/index.html",
       "deadline": "2026-02-05",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 1/2026",
@@ -1810,7 +1810,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/esiti-pubb-cons/2026/epc-doc-n-9-2024-oblio-oncologico/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 9/2024",
@@ -1917,7 +1917,7 @@
       "title": "Provvedimento recante modifiche e integrazioni ai Regolamenti IVASS nn. 40/2018 e 41/2018 in materia di diritto all'oblio oncologico",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2026/provv-169/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [
         "REG-IVASS-40",
@@ -2060,7 +2060,7 @@
       "title": "Provvedimento recante i parametri di calibrazione degli incentivi/penalizzazioni di cui all'art. 6 del Provvedimento IVASS n. 79 del 14 novembre 2018",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2025/provv-168/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -2157,7 +2157,7 @@
       "title": "Fissazione dell'aliquota per il calcolo degli oneri di gestione da dedursi dai premi assicurativi incassati nell'esercizio 2026 ai fini della determinazione del contributo di vigilanza sull'attività di assicurazione e riassicurazione",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2025/provv-166/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -2231,7 +2231,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/esiti-pubb-cons/2025/epc-doc-3-2025-provv.-163-aas/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 3/2025",
@@ -2349,7 +2349,7 @@
       "title": "Provvedimento IVASS n. 164/2025 recante modifiche al Regolamento IVASS n. 7/2014 in materia di procedimenti amministrativi dell'IVASS",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/normativi-provv/2025/provv_164/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [
         "REG-IVASS-7"
@@ -2598,11 +2598,11 @@
       "heading": "Lettera al mercato del 24 novembre 2025",
       "label": "Lettera al mercato del 24/11/2025",
       "label_en": "Letter to the market of 2025-11-24",
-      "title": "Polizze Dormienti - avviso sulle nuove modalità di accesso alla Piattaforma Digitale Nazionale Dati (PDND) ai fini della verifica dell'esistenza in vita degli assicurati",
+      "title": "Polizze Dormienti - Avviso nuove procedure richiesta voucher PDND",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2025/lm-24-11-2025/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 24/11/2025",
@@ -2620,15 +2620,10 @@
       "letters": [],
       "cites": [],
       "primary_topic": "consumer_protection",
-      "secondary_topics": [
-        "reporting"
-      ],
+      "secondary_topics": [],
       "classification_score": 0.91,
       "classification_method": "keywords",
       "classification_evidence": {
-        "reporting": [
-          "medium: dati"
-        ],
         "consumer_protection": [
           "strong: polizze dormienti",
           "strong: dormienti"
@@ -2653,7 +2648,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2025/lm-28-10-2025-imprese-vigilate/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 28/10/2025",
@@ -2707,7 +2702,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2025/lm-28-10-2025-imprese-see/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 28/10/2025",
@@ -2761,7 +2756,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/pubb-cons/2025/02-pc/index.html",
       "deadline": "2025-09-22",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 2/2025",
@@ -2829,7 +2824,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2025/lm-06-08-2025/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 06/08/2025",
@@ -2886,7 +2881,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/lettere/2025/lm-30-05-2025/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Lettera al mercato del 30/05/2025",
@@ -2945,7 +2940,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/esiti-pubb-cons/2025/epc-doc-n-1-2025-arbitro/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 1/2025",
@@ -3058,7 +3053,7 @@
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/esiti-pubb-cons/2025/epc-doc-n-6-2024/index.html",
       "deadline": null,
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "documents": [
         {
           "label": "Documento di consultazione n. 6/2024",
@@ -3126,7 +3121,7 @@
       "title": "Regolamento concernente la disciplina del certificato di assicurazione e del modulo di denuncia di sinistro",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2025/n56/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -5886,7 +5881,7 @@
       "title": "Regolamento recante disposizioni in materia di trasmissione digitalizzata delle informazioni anagrafiche di cui agli art. 190 e 190-bis del d.lgs. 7 settembre 2005, n. 209 - Codice delle Assicurazioni Private e successive modificazioni e integrazioni.",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2024/n55/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -8895,7 +8890,7 @@
       "title": "Regolamento recante la disciplina dei procedimenti per l'adozione degli atti regolamentari e generali dell'IVASS di cui all'articolo 23 della legge 28 dicembre 2005, n. 262",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n54/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -9448,7 +9443,7 @@
       "title": "Regolamento in materia di utilizzo di incaricati esterni per l'attività di mistery shopping",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n53/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -9573,7 +9568,7 @@
       "title": "Il Regolamento sulle modalità attuative e applicative delle disposizioni concernenti la facoltà di valutare i titoli non durevoli in base al valore risultante dall'ultimo bilancio annuale, ai sensi del D.L. n. 73/2022",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n52/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -10099,7 +10094,7 @@
       "title": "Il Regolamento disciplina le modalità di funzionamento del servizio di comparazione informativa on line sulle tariffe r.c. auto denominato PREVENTIVASS",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n51/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
@@ -10733,7 +10728,7 @@
       "title": "Il Regolamento reca disposizioni relative alla comunicazione all'IVASS di dati e informazioni sui premi danni raccolti dalle imprese attraverso i singoli intermediari e tramite attività direzionale",
       "url": "https://www.ivass.it/normativa/nazionale/secondaria-ivass/regolamenti/2022/n50/index.html",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "listed": true,
       "amends": [],
       "amends_unresolved": [],
